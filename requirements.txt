@@ -1,0 +1,10 @@
+torch
+segmentation-models-pytorch
+safetensors
+huggingface_hub
+numpy
+scipy
+rasterio
+shapely
+pyproj
+global-land-mask

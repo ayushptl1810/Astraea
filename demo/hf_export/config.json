@@ -1,0 +1,8 @@
+{
+  "encoder_name": "resnet34",
+  "in_channels": 2,
+  "classes": 1,
+  "tile_size": 512,
+  "db_min": -35.0,
+  "db_max": 5.0
+}
