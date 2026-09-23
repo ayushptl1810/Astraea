@@ -1,0 +1,11 @@
+.env
+.DS_Store
+__pycache__/
+data/
+
+# Large binaries: raw Sentinel-1 products (re-download from ASF), processed scenes, model weights (on Hugging Face)
+*.SAFE/
+*.zip
+*.tif
+*.tiff
+*.safetensors

@@ -56,6 +56,10 @@ _NOISE_VECTOR_RE = re.compile(
     r"<line>(\d+)</line>\s*<pixel count=\"\d+\">([^<]+)</pixel>\s*"
     r"<noiseLut count=\"\d+\">([^<]+)</noiseLut>"
 )
+_NOISE_RANGE_VECTOR_RE = re.compile(
+    r"<line>(\d+)</line>\s*<pixel count=\"\d+\">([^<]+)</pixel>\s*"
+    r"<noiseRangeLut count=\"\d+\">([^<]+)</noiseRangeLut>"
+)
 _ACQ_RE = re.compile(r"_(\d{8}T\d{6})_\d{8}T\d{6}_")
 
 
@@ -98,7 +102,13 @@ def _sigma_nought_lut(safe_dir: str, polarization: str) -> tuple[np.ndarray, lis
 
 def _noise_lut(safe_dir: str, polarization: str) -> tuple[np.ndarray, list[np.ndarray], list[np.ndarray]]:
     matches = glob.glob(os.path.join(safe_dir, "annotation", "calibration", f"noise-*-{polarization.lower()}-*.xml"))
-    return _parse_vectors(matches, _NOISE_VECTOR_RE, "noise")
+    try:
+        return _parse_vectors(matches, _NOISE_VECTOR_RE, "noise")
+    except ValueError:
+        # ESA products use both the legacy noiseVector/noiseLut form and the
+        # newer noiseRangeVector/noiseRangeLut form.  They carry the same LUT
+        # information; only the XML element names differ.
+        return _parse_vectors(matches, _NOISE_RANGE_VECTOR_RE, "noise")
 
 
 def _interp_lut(

@@ -1,0 +1,10 @@
+opendrift
+numpy
+pandas
+xarray
+netCDF4
+scipy
+shapely>=2
+pyproj
+rasterio
+pytest
