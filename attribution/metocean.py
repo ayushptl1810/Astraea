@@ -32,6 +32,24 @@ def cf_wind(ds: xr.Dataset) -> xr.Dataset:
     return ds
 
 
+def cf_waves(ds: xr.Dataset) -> xr.Dataset:
+    """Normalize ERA5 ``swh`` to a stable CF-labelled wave dataset.
+
+    ERA5's combined wind-wave and swell variable is exposed by CDS/eccodes as
+    ``swh``.  It is kept under that source name so the cached file remains
+    faithful to the download, while the CF standard name makes its meaning
+    explicit to downstream response code.
+    """
+    if "valid_time" in ds.coords:
+        ds = ds.rename({"valid_time": "time"})
+    ds = ds.drop_vars([variable for variable in ("number", "expver") if variable in ds.variables])
+    if "swh" not in ds:
+        raise ValueError("ERA5 wave dataset does not contain the expected swh variable")
+    ds["swh"].attrs["standard_name"] = "sea_surface_wave_significant_height"
+    ds["swh"].attrs.setdefault("units", "m")
+    return ds
+
+
 def fetch_currents(bbox, t_start, t_end, path, dataset_id=CMEMS_DATASET) -> str:
     if os.path.exists(path):
         return path
@@ -79,6 +97,36 @@ def fetch_wind(bbox, t_start, t_end, path) -> str:
     )
     with xr.open_dataset(raw) as ds:
         cf_wind(ds.load()).to_netcdf(path)
+    os.remove(raw)
+    return path
+
+
+def fetch_waves(bbox, t_start, t_end, path) -> str:
+    """Fetch ERA5 significant combined wave height into a cached NetCDF file."""
+    if os.path.exists(path):
+        return path
+    import cdsapi
+
+    days = pd.date_range(t_start.normalize(), t_end.normalize(), freq="D")
+    raw = path + ".raw.nc"
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    cdsapi.Client().retrieve(
+        "reanalysis-era5-single-levels",
+        {
+            "product_type": ["reanalysis"],
+            "variable": ["significant_height_of_combined_wind_waves_and_swell"],
+            "year": sorted({f"{day.year}" for day in days}),
+            "month": sorted({f"{day.month:02d}" for day in days}),
+            "day": sorted({f"{day.day:02d}" for day in days}),
+            "time": [f"{hour:02d}:00" for hour in range(24)],
+            "area": [bbox[3], bbox[0], bbox[1], bbox[2]],
+            "data_format": "netcdf",
+            "download_format": "unarchived",
+        },
+        raw,
+    )
+    with xr.open_dataset(raw) as ds:
+        cf_waves(ds.load()).to_netcdf(path)
     os.remove(raw)
     return path
 
