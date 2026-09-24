@@ -19,6 +19,7 @@ from spill_detection.geometry import extract_features, footprint_wgs84
 from spill_detection.model import load_model
 from spill_detection.package import build_output
 from spill_detection.postprocess import clean_mask
+from spill_detection.quality import accepted_features, assess_detection_quality
 from spill_detection.stitching import stitch_tiles
 from spill_detection.tiling import tile_scene
 
@@ -51,9 +52,9 @@ def run(input_path: str, output_path: str, device: str = "cpu", detection_time: 
     # detections near any land/no-coverage boundary (prob_map > threshold is always
     # False for NaN, so it fails quiet, not loud). Fill for model input, then re-null
     # afterward so masked regions can never produce a "detection" either way.
-    valid = ~np.isnan(img[:, :, 0])
+    valid = ~np.isnan(img).any(axis=2)
     img_filled = np.nan_to_num(img, nan=loaded.db_min)
-    tiles, padded_shape = tile_scene(img_filled, tile_size=loaded.tile_size)
+    tiles, padded_shape = tile_scene(img_filled, tile_size=loaded.tile_size, pad_value=loaded.db_min)
 
     tile_probs = []
     with torch.no_grad():
@@ -67,12 +68,20 @@ def run(input_path: str, output_path: str, device: str = "cpu", detection_time: 
     prob_map = np.where(valid, prob_map, 0.0)
     mask = clean_mask(prob_map)
     features = extract_features(mask, prob_map, transform, crs)
+    quality = assess_detection_quality(features, mask, valid, img, db_min=loaded.db_min)
+    output_features = accepted_features(features, quality)
     footprint = footprint_wgs84(valid, transform, crs)
-    output = build_output(features, acquired, source=input_path, scene_footprint=footprint)
+    output = build_output(
+        output_features,
+        acquired,
+        source=input_path,
+        scene_footprint=footprint,
+        quality=quality,
+    )
 
     with open(output_path, "w") as f:
         json.dump(output, f, indent=2)
-    print(f"{len(features)} feature(s) -> {output_path}")
+    print(f"{len(output_features)} feature(s) -> {output_path} (quality={quality['status']})")
 
 
 if __name__ == "__main__":

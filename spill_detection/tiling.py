@@ -12,7 +12,9 @@ class Tile:
     x: int
 
 
-def tile_scene(img: np.ndarray, tile_size: int = 512, overlap: int = 64) -> tuple[list[Tile], tuple[int, int]]:
+def tile_scene(
+    img: np.ndarray, tile_size: int = 512, overlap: int = 64, pad_value: float = 0.0
+) -> tuple[list[Tile], tuple[int, int]]:
     """img: (H, W, C). Returns tiles plus the padded (H, W) they were cut from —
     stitch_tiles() needs that padded shape to place tiles back correctly."""
     stride = tile_size - overlap
@@ -21,7 +23,7 @@ def tile_scene(img: np.ndarray, tile_size: int = 512, overlap: int = 64) -> tupl
     # pad so the last tile in each row/col is a full tile_size, not a ragged remainder
     pad_h = max(0, tile_size - h) or (stride - (h - tile_size) % stride) % stride
     pad_w = max(0, tile_size - w) or (stride - (w - tile_size) % stride) % stride
-    padded = np.pad(img, ((0, pad_h), (0, pad_w), (0, 0)))
+    padded = np.pad(img, ((0, pad_h), (0, pad_w), (0, 0)), constant_values=pad_value)
     padded_h, padded_w = padded.shape[:2]
 
     tiles = [

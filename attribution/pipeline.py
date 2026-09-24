@@ -45,6 +45,7 @@ def run(
     output = {
         "incident_id": None,
         "detection_time": detection_time.isoformat(),
+        "stage1_quality": feature_collection.get("quality"),
         "config": asdict(cfg),
         "metocean": metocean_label,
         "calibration": CALIBRATION,
@@ -56,7 +57,12 @@ def run(
 
     polygons = [shape(feature["geometry"]) for feature in feature_collection.get("features", [])]
     if not polygons:
-        disclosures.append("Stage 1 reported no slick; nothing to attribute.")
+        quality = feature_collection.get("quality", {})
+        if quality.get("status") == "low_confidence":
+            reasons = ", ".join(quality.get("reasons", [])) or "quality gate"
+            disclosures.append(f"Stage 1 withheld low-confidence geometry ({reasons}); nothing to attribute.")
+        else:
+            disclosures.append("Stage 1 reported no slick; nothing to attribute.")
         return _finish(output, out_dir, None, started)
 
     slick = unary_union(polygons)
@@ -165,6 +171,7 @@ def run_scene(
     scene = {
         "detection_time": detection_time.isoformat(),
         "source": feature_collection.get("source"),
+        "stage1_quality": feature_collection.get("quality"),
         "cluster_gap_m": cfg.cluster_gap_m,
         "n_blobs": len(features),
         "metocean": metocean_label,
@@ -172,7 +179,14 @@ def run_scene(
         "disclosures": [],
     }
     if not clusters:
-        scene["disclosures"].append("Stage 1 reported no slick; nothing to attribute.")
+        quality = feature_collection.get("quality", {})
+        if quality.get("status") == "low_confidence":
+            reasons = ", ".join(quality.get("reasons", [])) or "quality gate"
+            scene["disclosures"].append(
+                f"Stage 1 withheld low-confidence geometry ({reasons}); nothing to attribute."
+            )
+        else:
+            scene["disclosures"].append("Stage 1 reported no slick; nothing to attribute.")
         return _write_scene(scene, out_dir)
     if len(clusters) > 1:
         scene["disclosures"].append(

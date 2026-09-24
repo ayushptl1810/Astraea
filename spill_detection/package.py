@@ -9,12 +9,14 @@ def build_output(
     detection_time: datetime,
     source: str,
     scene_footprint: dict[str, Any],
+    quality: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     return {
         "type": "FeatureCollection",
         "detection_time": detection_time.isoformat(),
         "source": source,
         "scene_footprint": scene_footprint,
+        "quality": quality or {"status": "unvalidated"},
         "features": [
             {
                 "type": "Feature",
