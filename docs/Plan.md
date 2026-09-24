@@ -22,6 +22,17 @@ Status legend: `[ ]` not researched · `[~]` researching · `[x]` finalized
 
 - [x] **Stage 2/4/5 — REDESIGNED: Forward-Simulate-Per-AIS-Candidate Bayesian Attribution**
   (replaces old separate "backward hindcast -> AIS filter -> score" 3-stage sequence)
+  **BUILT 2026-09-23** in `attribution/`. Spec: `docs/superpowers/specs/Stage2_Spec.md`. Plan: `docs/superpowers/plans/2026-09-23-stage2-attribution.md`.
+  - Verified: 28 tests pass. The planted-culprit twin experiment gives culprit #1 in 9/10 runs, release time recovered 9/10, no confident false accusation 9/10, and runs in ~7 s. Real Stage 1 outputs (Chennai, Kuwait) run through end to end.
+  - Multi-blob scenes: blobs within 2.5 km form one incident, and each incident is attributed separately (Kuwait → 17 incidents, Chennai → 1).
+  - Pending: real CMEMS/ERA5 run (needs accounts).
+  - **Primary demo: Chennai / Ennore 2017** (India EEZ, vessel collision). Kuwait 2017 is the secondary, not-a-vessel case.
+  - Implementation choices vs the design below:
+    - one batched OpenDrift run for all candidates (100k particles over 48 h ≈ 16 s), so the coarse-to-fine Option 2 and the BOSouL surrogate were not needed;
+    - scoring is a precision/recall F1 of simulated particles vs the observed slick;
+    - an explicit "none of these vessels" hypothesis;
+    - behaviour flags count only for physically plausible vessels;
+    - vessels are labelled "suspect" only at posterior ≥ 0.8, otherwise "possible source". A single SAR snapshot cannot rule out innocent vessels that crossed the drift path, so the output reports that ambiguity rather than hiding it.
 
   Why redesigned: backward Lagrangian integration is mathematically ill-posed (errors amplify going backward; confirmed by Deepwater Horizon validation showing tens-of-% error even forward). Deep research (2026-09-21) into how other domains solve this exact inverse-attribution problem confirms: nuclear source-term estimation (Fukushima/Chernobyl), USCG SAROPS, and oil-spill-specific literature all converge on forward-simulation + Bayesian scoring instead of backward integration. Critically: we have a FINITE candidate set (AIS vessels), not an unconstrained field to search — forward-per-candidate is the correct shape for that.
   Precedent: Longépé et al. 2015 (Marine Pollution Bulletin) did exactly this, headed toward operational use in EMSA's CleanSeaNet. No peer SIH26143 team found mentions this — real differentiation vs common "backward-then-filter" pattern all 7 peer repos use.
@@ -126,7 +137,9 @@ Status legend: `[ ]` not researched · `[~]` researching · `[x]` finalized
 ## Risks & open items (not yet resolved — check before final build/demo)
 - **Stage 6 (interface) completely unresearched** — only a one-line placeholder exists. Needs its own pass.
 - **No MVP/cut-line decided** — plan now spans 6 stages + 5 USPs, fairly wide scope. Haven't done a "if only 48h, what's cut first" pass. Do this before hackathon time pressure forces the decision badly.
-- **Stage 2/4/5 (attribution engine) is the highest-risk, highest-effort bucket** — architecturally validated by research, but zero of it has been built/tested yet. This is where schedule risk actually concentrates.
+- **Stage 2/4/5 (attribution engine)** — built and verified on synthetic data (2026-09-23). Remaining risks:
+  - real-metocean behaviour is untested until the CMEMS/CDS accounts exist;
+  - posteriors are heuristic, not calibrated.
 - **ICG region count unresolved** (3 vs 5 regions, conflicting sources) — resolve via clean primary fetch (indiancoastguard.gov.in blocked by cert error every attempt this session, try `curl -k` or alternate path) before hardcoding into station-overlay feature.
 - **SIMA (SIMA/NEBA) scoring matrix not yet accessed** — confirmed real/named framework but only the qualitative framing page was read, not the full guideline PDF with actual decision-matrix mechanics. Needed before implementing 5f-a properly.
 - **GFW API is non-commercial-use-only** — fine for hackathon demo, would need a different license/agreement if this ever went beyond hackathon scope.
@@ -139,3 +152,4 @@ Notable per-repo ideas worth stealing: NEXE-sudo's explainable evidence rail + r
 
 ## Log
 - 2026-09-21: initial deep-research pass done (SAR detection SOTA, AIS attribution methods, drift modeling, competitive landscape). See conversation history.
+- 2026-09-23: Stage 1 completed. Stage 2 attribution built, with 28 tests and the twin-experiment acceptance passing. Demo switched to Chennai/Ennore 2017. Large binaries (raw SAFE, sigma0 GeoTIFFs, model weights) removed from git.

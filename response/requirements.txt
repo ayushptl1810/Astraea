@@ -1,0 +1,6 @@
+shapely>=2
+pyproj
+xarray
+pandas
+netCDF4
+pytest
