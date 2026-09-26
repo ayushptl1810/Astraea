@@ -3,7 +3,7 @@ import json
 import pandas as pd
 import pytest
 
-from attribution.ais_import import convert_file
+from backend.pipeline.attribution.ais_import import convert_file
 
 
 def test_convert_spire_positions_json_to_stage2_csv_and_metadata(tmp_path):

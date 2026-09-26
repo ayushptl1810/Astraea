@@ -1,5 +1,5 @@
-from attribution import posterior
-from attribution.config import Config
+from backend.pipeline.attribution import posterior
+from backend.pipeline.attribution.config import Config
 
 
 def _f(**flags):

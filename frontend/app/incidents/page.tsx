@@ -1,19 +1,12 @@
 import type { Metadata } from "next";
 
+import { IncidentWorkbench } from "@/components/IncidentWorkbench";
+
 export const metadata: Metadata = {
-  title: "Incident View | Astraea",
-  description: "The live incident map and evidence chain, in one place.",
+  title: "Incident Workbench | Astraea",
+  description: "The detection, attribution, forecast, and response chain on one living globe.",
 };
 
 export default function IncidentsPage() {
-  return (
-    <main className="placeholder-page">
-      <p className="section-label">INCIDENT VIEW</p>
-      <h1>The living globe is on its way.</h1>
-      <p>
-        This is where the detection, attribution, forecast, and response
-        pipeline comes together on a map. Check back soon.
-      </p>
-    </main>
-  );
+  return <IncidentWorkbench />;
 }

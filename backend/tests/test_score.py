@@ -2,8 +2,8 @@ import numpy as np
 import pytest
 from shapely.geometry import MultiPolygon, box
 
-from attribution.config import Config
-from attribution.score import Scorer
+from backend.pipeline.attribution.config import Config
+from backend.pipeline.attribution.score import Scorer
 
 
 SLICK = box(71.0, 19.0, 71.05, 19.03)

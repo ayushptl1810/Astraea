@@ -1,8 +1,8 @@
 import json
 
-from attribution import metocean
-from forecast import scene
-from forecast.config import ForecastConfig
+from backend.pipeline.attribution import metocean
+from backend.pipeline.forecast import scene
+from backend.pipeline.forecast.config import ForecastConfig
 
 
 FAST = ForecastConfig(horizons_h=(6,), n_particles_null=50)

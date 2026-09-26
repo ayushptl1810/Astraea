@@ -1,9 +1,9 @@
 import numpy as np
 import pandas as pd
 
-from attribution import metocean, simulate
-from attribution.candidates import Seeds
-from attribution.config import Config
+from backend.pipeline.attribution import metocean, simulate
+from backend.pipeline.attribution.candidates import Seeds
+from backend.pipeline.attribution.config import Config
 
 
 T = pd.Timestamp("2025-03-01T06:00Z")

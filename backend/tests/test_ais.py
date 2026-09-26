@@ -2,8 +2,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from attribution import ais
-from attribution.config import Config
+from backend.pipeline.attribution import ais
+from backend.pipeline.attribution.config import Config
 
 
 CSV = """MMSI,BaseDateTime,LAT,LON,SOG,COG,Heading,VesselName,IMO,VesselType,Length

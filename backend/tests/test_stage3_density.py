@@ -1,8 +1,8 @@
 import numpy as np
 from shapely.geometry import Point, shape
 
-from forecast.config import ForecastConfig
-from forecast.density import DensityGrid
+from backend.pipeline.forecast.config import ForecastConfig
+from backend.pipeline.forecast.density import DensityGrid
 
 
 def test_grid_covers_all_components_not_just_the_largest():

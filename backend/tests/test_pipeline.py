@@ -2,8 +2,8 @@ import json
 
 import pandas as pd
 
-from attribution import metocean, pipeline, synthetic
-from attribution.config import Config
+from backend.pipeline.attribution import metocean, pipeline, synthetic
+from backend.pipeline.attribution.config import Config
 
 
 FAST = Config(max_age_h=36, n_particles=20)

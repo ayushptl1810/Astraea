@@ -1,0 +1,157 @@
+"""Glue real metocean NetCDF values into the pure response tactic engine."""
+
+from __future__ import annotations
+
+import json
+import math
+import os
+
+import pandas as pd
+import xarray as xr
+from shapely.geometry import shape
+
+from backend.pipeline.response.tactics import recommend
+
+NEAREST_WINDOW_DEG = 0.5  # fallback averaging window when the nearest cell is land-masked
+METOCEAN_PAD_DEG = 0.5
+
+
+def _window_mean(field: xr.DataArray, longitude: float, latitude: float) -> float:
+    lon = next(name for name in ("longitude", "lon") if name in field.coords)
+    lat = next(name for name in ("latitude", "lat") if name in field.coords)
+    near = field.where(
+        (abs(field[lon] - longitude) <= NEAREST_WINDOW_DEG)
+        & (abs(field[lat] - latitude) <= NEAREST_WINDOW_DEG)
+    )
+    return float(near.mean(skipna=True).item())
+
+
+def _sample(
+    path: str,
+    variables: tuple[str, ...],
+    longitude: float,
+    latitude: float,
+    at_time=None,
+) -> float:
+    with xr.open_dataset(path) as dataset:
+        if "valid_time" in dataset.coords and "time" not in dataset.coords:
+            dataset = dataset.rename({"valid_time": "time"})
+        if at_time is not None and "time" in dataset.coords:
+            timestamp = pd.Timestamp(at_time)
+            if timestamp.tzinfo is not None:
+                timestamp = timestamp.tz_convert("UTC").tz_localize(None)
+            dataset = dataset.sel(time=timestamp, method="nearest")
+        if "depth" in dataset.coords:
+            dataset = dataset.sel(depth=0, method="nearest")
+        variable = next((name for name in variables if name in dataset), None)
+        if variable is None:
+            raise ValueError(f"none of {variables!r} found in {path}")
+        field = dataset[variable]
+        point = field
+        for coordinate, value in (("longitude", longitude), ("lon", longitude), ("latitude", latitude), ("lat", latitude)):
+            if coordinate in point.coords:
+                point = point.sel({coordinate: value}, method="nearest")
+        value = float(point.squeeze(drop=True).item())
+        if math.isnan(value):  # coastal slick: nearest grid cell is land in ERA5/CMEMS
+            value = _window_mean(field, longitude, latitude)
+    return value
+
+
+def sample_conditions(
+    wind_path: str,
+    wave_path: str,
+    current_path: str,
+    longitude: float,
+    latitude: float,
+    at_time=None,
+) -> dict:
+    """Wind, wave and current magnitudes at a point; ValueError if any is missing."""
+
+    wind_u = _sample(wind_path, ("u10", "10m_u_component_of_wind"), longitude, latitude, at_time)
+    wind_v = _sample(wind_path, ("v10", "10m_v_component_of_wind"), longitude, latitude, at_time)
+    wave_height = _sample(wave_path, ("swh", "significant_wave_height"), longitude, latitude, at_time)
+    current_u = _sample(current_path, ("uo", "x_sea_water_velocity"), longitude, latitude, at_time)
+    current_v = _sample(current_path, ("vo", "y_sea_water_velocity"), longitude, latitude, at_time)
+    conditions = {
+        "wind_speed_ms": math.hypot(wind_u, wind_v),
+        "wave_height_m": wave_height,
+        "current_speed_ms": math.hypot(current_u, current_v),
+    }
+    missing = [name for name, value in conditions.items() if math.isnan(value)]
+    if missing:
+        raise ValueError(f"no sea-surface values near the slick for {', '.join(missing)}")
+    return {name: round(value, 3) for name, value in conditions.items()}
+
+
+def recommend_from_metocean(
+    wind_path: str,
+    wave_path: str,
+    current_path: str,
+    longitude: float,
+    latitude: float,
+    at_time=None,
+    oil_viscosity_cst: float | None = None,
+) -> list[dict]:
+    """Recommend tactics from cached wind, wave, and current fields.
+
+    The response engine remains explicit-number and deterministic. This helper
+    samples the nearest grid cell/time from the NetCDF files produced by the
+    existing ERA5/CMEMS fetchers, then computes vector magnitudes before
+    delegating to :func:`response.tactics.recommend`.
+    """
+    conditions = sample_conditions(wind_path, wave_path, current_path, longitude, latitude, at_time)
+    return recommend(**conditions, oil_viscosity_cst=oil_viscosity_cst)
+
+
+def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None = None) -> dict:
+    """USP 5 for one incident: sea state at the slick, viable tactics, ICG authority.
+
+    Wind/current reuse Stage 2's cached ERA5/CMEMS files when present; waves
+    are fetched from ERA5. A metocean failure becomes a ``gaps`` entry and
+    leaves ``tactics`` null rather than failing the incident.
+    Raises ValueError when Stage 1 found no slick.
+    """
+
+    from backend.pipeline.attribution.metocean import fetch_currents, fetch_waves, fetch_wind
+    from backend.pipeline.response.ecological import slick_geometry
+    from backend.pipeline.response.icg_stations import region_for
+
+    centroid = shape(slick_geometry(os.path.join(incident_dir, "stage1.geojson"))).centroid
+    with open(os.path.join(incident_dir, "attribution.json")) as file:
+        attribution = json.load(file)
+    detection_time = pd.Timestamp(attribution["detection_time"])
+    incident_id = attribution.get("incident_id") or (
+        f"{detection_time:%Y%m%dT%H%M%S}_{centroid.y:.3f}_{centroid.x:.3f}"
+    )
+
+    gaps = []
+    authority = region_for(centroid.x, centroid.y)
+    if authority is None:
+        gaps.append("coordinating_authority: slick is outside Indian waters, no ICG region applies")
+
+    conditions = tactics = None
+    try:
+        bbox = (
+            centroid.x - METOCEAN_PAD_DEG,
+            centroid.y - METOCEAN_PAD_DEG,
+            centroid.x + METOCEAN_PAD_DEG,
+            centroid.y + METOCEAN_PAD_DEG,
+        )
+        t_start = detection_time - pd.Timedelta(days=1)
+        os.makedirs(cache_dir, exist_ok=True)
+        wind = fetch_wind(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_wind.nc"))
+        current = fetch_currents(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_cur.nc"))
+        waves = fetch_waves(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_waves.nc"))
+        conditions = sample_conditions(wind, waves, current, centroid.x, centroid.y, detection_time)
+        tactics = recommend(**conditions, oil_viscosity_cst=oil_viscosity_cst)
+    except Exception as error:  # surfaced in gaps, never silent
+        gaps.append(f"metocean: {type(error).__name__}: {error}")
+
+    return {
+        "location": {"longitude": round(centroid.x, 5), "latitude": round(centroid.y, 5)},
+        "at_time": detection_time.isoformat(),
+        "conditions": conditions,
+        "tactics": tactics,
+        "coordinating_authority": authority,
+        "gaps": gaps,
+    }

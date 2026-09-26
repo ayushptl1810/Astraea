@@ -2,8 +2,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from attribution import ais, synthetic
-from attribution.config import Config
+from backend.pipeline.attribution import ais, synthetic
+from backend.pipeline.attribution.config import Config
 
 
 T = pd.Timestamp("2025-03-01T06:00Z")

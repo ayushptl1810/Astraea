@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import xarray as xr
 
-from forecast import metocean
+from backend.pipeline.forecast import metocean
 
 
 def test_gfs_cycle_is_the_previous_completed_six_hour_cycle():

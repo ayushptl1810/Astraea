@@ -1,8 +1,8 @@
 import numpy as np
 import pandas as pd
 
-from attribution import candidates
-from attribution.config import Config
+from backend.pipeline.attribution import candidates
+from backend.pipeline.attribution.config import Config
 
 
 T = pd.Timestamp("2025-03-01T12:00Z")

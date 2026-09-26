@@ -8,8 +8,9 @@ export function SiteNav() {
       </Link>
 
       <nav className="site-nav-links" aria-label="Primary navigation">
-        <a href="/#capability">How it works</a>
-        <a href="/#evidence">Evidence chain</a>
+        <Link href="/#capability">How it works</Link>
+        <Link href="/#evidence">Evidence chain</Link>
+        <Link href="/case-files">Case files</Link>
         <Link className="site-nav-cta" href="/incidents">
           Incident view
         </Link>

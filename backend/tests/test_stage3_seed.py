@@ -2,8 +2,8 @@ import numpy as np
 import xarray as xr
 from shapely.geometry import Point, box
 
-from forecast import seed
-from forecast.config import ForecastConfig
+from backend.pipeline.forecast import seed
+from backend.pipeline.forecast.config import ForecastConfig
 
 
 SLICK = box(71.0, 19.0, 71.02, 19.01)

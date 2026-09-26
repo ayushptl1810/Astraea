@@ -5,9 +5,9 @@ import pandas as pd
 import xarray as xr
 from shapely.geometry import box
 
-from attribution import metocean
-from forecast import pipeline
-from forecast.config import ForecastConfig
+from backend.pipeline.attribution import metocean
+from backend.pipeline.forecast import pipeline
+from backend.pipeline.forecast.config import ForecastConfig
 
 
 FAST = ForecastConfig(horizons_h=(6, 12), n_particles_null=60)
@@ -166,7 +166,7 @@ def test_pipeline_writes_backtest_metadata_and_density_transform(tmp_path):
 
 
 def test_forecast_mode_uses_cmems_and_gfs_readers(monkeypatch):
-    from forecast import metocean as forecast_metocean
+    from backend.pipeline.forecast import metocean as forecast_metocean
 
     calls = []
     expected_readers = metocean.constant_readers()
@@ -189,12 +189,14 @@ def test_forecast_mode_uses_cmems_and_gfs_readers(monkeypatch):
     assert readers is expected_readers
     assert label == "cmems-forecast+gfs"
     assert effective_mode == "forecast"
-    assert calls and calls[0][0] == (70.5, 18.5, 71.52, 19.51)
+    # metocean box is sized by the farthest plausible drift over the horizon
+    assert calls and calls[0][0] == metocean.drift_bounds(SLICK, max(FAST.horizons_h))
+    assert calls[0][-1].endswith(f"_fwd{max(FAST.horizons_h):g}h")
     assert disclosures == []
 
 
 def test_forecast_mode_falls_back_to_reanalysis_when_live_source_fails(monkeypatch):
-    from forecast import metocean as forecast_metocean
+    from backend.pipeline.forecast import metocean as forecast_metocean
 
     monkeypatch.setattr(
         forecast_metocean,
@@ -225,12 +227,12 @@ def test_twin_forecast_stays_anchored_near_independent_continuation(tmp_path):
     import pandas as pd
     from shapely.geometry import Point, shape
 
-    from attribution import ais as attribution_ais
-    from attribution import candidates as attribution_candidates
-    from attribution import metocean as attribution_metocean
-    from attribution import simulate as attribution_simulate
-    from attribution.config import Config
-    from attribution.synthetic import NOMINAL_CURRENT, NOMINAL_WIND, T_TWIN, twin
+    from backend.pipeline.attribution import ais as attribution_ais
+    from backend.pipeline.attribution import candidates as attribution_candidates
+    from backend.pipeline.attribution import metocean as attribution_metocean
+    from backend.pipeline.attribution import simulate as attribution_simulate
+    from backend.pipeline.attribution.config import Config
+    from backend.pipeline.attribution.synthetic import NOMINAL_CURRENT, NOMINAL_WIND, T_TWIN, twin
 
     twin_dir = tmp_path / "twin"
     twin_result = twin(1, str(twin_dir), cfg=Config(max_age_h=36, n_particles=20))

@@ -1,8 +1,8 @@
 import json
 
-from attribution.config import Config
-from attribution.synthetic import twin
-from tracking.db import history, ingest, repeat_offenders
+from backend.pipeline.attribution.config import Config
+from backend.pipeline.attribution.synthetic import twin
+from backend.pipeline.tracking.db import history, ingest, repeat_offenders
 
 
 def _fabricate_incident(tmp_path, name, mmsi, posterior):

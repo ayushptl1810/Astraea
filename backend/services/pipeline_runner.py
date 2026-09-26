@@ -28,7 +28,7 @@ class PipelineError(RuntimeError):
 def _readers(options: PipelineOptions):
     if options.constant_current is None and options.constant_wind is None:
         return None, None
-    from attribution.metocean import constant_readers
+    from backend.pipeline.attribution.metocean import constant_readers
 
     readers = constant_readers(
         options.constant_current or (0.0, 0.0),
@@ -38,7 +38,7 @@ def _readers(options: PipelineOptions):
 
 
 def run_stage1(incident_dir: Path, device: str) -> None:
-    from spill_detection.pipeline import run
+    from backend.pipeline.spill_detection.pipeline import run
 
     sar_path = incident_dir / "input.tif"
     if not sar_path.is_file():
@@ -53,7 +53,7 @@ def run_stage2(incident_dir: Path, options: PipelineOptions) -> None:
         raise PipelineError("Stage 2 requires stage1.geojson")
     if not ais_path.is_file():
         raise PipelineError("Stage 2 requires ais.csv")
-    from attribution.pipeline import run
+    from backend.pipeline.attribution.pipeline import run
 
     readers, label = _readers(options)
     run(
@@ -68,7 +68,7 @@ def run_stage2(incident_dir: Path, options: PipelineOptions) -> None:
 def run_stage3(incident_dir: Path, options: PipelineOptions) -> None:
     if not (incident_dir / "attribution.json").is_file():
         raise PipelineError("Stage 3 requires attribution.json")
-    from forecast.pipeline import run_incident
+    from backend.pipeline.forecast.pipeline import run_incident
 
     readers, label = _readers(options)
     run_incident(
@@ -84,7 +84,7 @@ def run_tracking(incident_dir: Path, tracking_db: Path) -> None:
     attribution_path = incident_dir / "attribution.json"
     if not attribution_path.is_file():
         raise PipelineError("tracking requires attribution.json")
-    from tracking.db import ingest
+    from backend.pipeline.tracking.db import ingest
 
     with attribution_path.open() as file:
         attribution = json.load(file)
@@ -92,10 +92,36 @@ def run_tracking(incident_dir: Path, tracking_db: Path) -> None:
         ingest(str(tracking_db), str(attribution_path))
 
 
+def run_priority(incident_dir: Path) -> None:
+    from backend.pipeline.response.ecological import assess, slick_geometry
+
+    try:
+        geometry = slick_geometry(incident_dir / "stage1.geojson")
+    except ValueError:
+        return  # no slick detected, nothing to prioritise
+    result = assess(geometry, str(incident_dir / "ecology_sources.json"))
+    (incident_dir / "priority.json").write_text(json.dumps(result, indent=2))
+
+
+def run_response(incident_dir: Path) -> None:
+    if not (incident_dir / "attribution.json").is_file():
+        raise PipelineError("response requires attribution.json")
+    from backend.config import METOCEAN_ROOT
+    from backend.pipeline.response.ecological import slick_geometry
+    from backend.pipeline.response.pipeline import respond
+
+    try:
+        slick_geometry(incident_dir / "stage1.geojson")
+    except ValueError:
+        return  # no slick detected, nothing to respond to
+    result = respond(str(incident_dir), str(METOCEAN_ROOT))
+    (incident_dir / "tactics.json").write_text(json.dumps(result, indent=2))
+
+
 def run_evidence(incident_dir: Path, tracking_db: Path, options: PipelineOptions) -> None:
     if not (incident_dir / "attribution.json").is_file():
         raise PipelineError("evidence requires attribution.json")
-    from evidence.pipeline import run
+    from backend.pipeline.evidence.pipeline import run
 
     forecast_dir = incident_dir / "forecast"
     run(
@@ -143,6 +169,9 @@ def run_pipeline(
     if options.run_stage3:
         stage("stage3", lambda: run_stage3(incident_dir, options))
     if options.run_usps:
+        if (incident_dir / "stage1.geojson").is_file():
+            stage("priority", lambda: run_priority(incident_dir))
+            stage("response", lambda: run_response(incident_dir))
         stage("tracking", lambda: run_tracking(incident_dir, tracking_db))
         stage("evidence", lambda: run_evidence(incident_dir, tracking_db, options))
 

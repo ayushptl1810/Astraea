@@ -1,4 +1,4 @@
-from response.tactics import recommend
+from backend.pipeline.response.tactics import recommend
 
 
 def _tactics(wind, wave, current, viscosity=None):

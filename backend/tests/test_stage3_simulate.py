@@ -2,10 +2,10 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from attribution import metocean
-from forecast.config import ForecastConfig
-from forecast.seed import Mixture
-from forecast.simulate import run_forward
+from backend.pipeline.attribution import metocean
+from backend.pipeline.forecast.config import ForecastConfig
+from backend.pipeline.forecast.seed import Mixture
+from backend.pipeline.forecast.simulate import run_forward
 
 
 T = pd.Timestamp("2025-03-01T06:00Z")

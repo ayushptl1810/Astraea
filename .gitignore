@@ -1,7 +1,15 @@
 .env
 .DS_Store
 __pycache__/
-data/
+
+# Keep the small model manifest; weights and generated datasets remain local.
+!backend/data/
+backend/data/*
+!backend/data/models/
+backend/data/models/*
+!backend/data/models/hf_export/
+backend/data/models/hf_export/*
+!backend/data/models/hf_export/config.json
 
 # Large binaries: raw Sentinel-1 products (re-download from ASF), processed scenes, model weights (on Hugging Face)
 *.SAFE/
@@ -9,3 +17,6 @@ data/
 *.tif
 *.tiff
 *.safetensors
+frontend/public/Cesium/
+.playwright-mcp
+docs/

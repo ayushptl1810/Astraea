@@ -14,7 +14,7 @@ from pathlib import Path
 
 
 INCIDENT_ID = re.compile(r"^[0-9a-f]{32}$")
-STAGES = ("stage1", "stage2", "stage3", "tracking", "evidence")
+STAGES = ("stage1", "stage2", "stage3", "priority", "response", "tracking", "evidence")
 
 
 class IncidentNotFound(KeyError):

@@ -3,7 +3,7 @@ import pandas as pd
 import xarray as xr
 from opendrift.readers import reader_netCDF_CF_generic
 
-from attribution import metocean
+from backend.pipeline.attribution import metocean
 
 
 def test_constant_readers_provide_wind_and_current():
@@ -51,3 +51,24 @@ def test_fetch_skips_download_when_cached(tmp_path):
     assert metocean.fetch_currents((70, 18, 72, 20), timestamp, timestamp, str(path)) == str(path)
     assert metocean.fetch_wind((70, 18, 72, 20), timestamp, timestamp, str(path)) == str(path)
     assert metocean.fetch_waves((70, 18, 72, 20), timestamp, timestamp, str(path)) == str(path)
+
+
+def test_drift_bounds_cover_the_farthest_possible_drift():
+    from shapely.geometry import box
+
+    slick = box(-5.8, 46.0, -5.6, 46.1)
+    min_lon, min_lat, max_lon, max_lat = metocean.drift_bounds(slick, hours=48, max_speed_ms=0.6)
+    reach_km = 48 * 3600 * 0.6 / 1000  # 103.7 km
+    assert (max_lat - 46.1) * 111 >= reach_km and (46.0 - min_lat) * 111 >= reach_km
+    # longitude degrees are shorter at 46 N, so the pad in degrees must be wider
+    assert (max_lon - -5.6) > (max_lat - 46.1)
+    assert (max_lon - -5.6) * 111 * np.cos(np.radians(46.05)) >= reach_km
+
+
+def test_drift_bounds_grow_with_the_horizon():
+    from shapely.geometry import box
+
+    slick = box(9.4, 43.2, 9.5, 43.3)
+    short = metocean.drift_bounds(slick, hours=6)
+    long = metocean.drift_bounds(slick, hours=48)
+    assert long[0] < short[0] and long[2] > short[2]

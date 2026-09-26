@@ -1,7 +1,7 @@
 import json
 
-from services.incident_store import IncidentStore
-from services.pipeline_runner import PipelineOptions, run_pipeline
+from backend.services.incident_store import IncidentStore
+from backend.services.pipeline_runner import PipelineOptions, run_pipeline
 
 
 def test_pipeline_runner_calls_stage2_stage3_and_usp_in_order(tmp_path, monkeypatch):
@@ -38,10 +38,10 @@ def test_pipeline_runner_calls_stage2_stage3_and_usp_in_order(tmp_path, monkeypa
     def evidence(*args, **kwargs):
         calls.append("evidence")
 
-    monkeypatch.setattr("services.pipeline_runner.run_stage2", stage2)
-    monkeypatch.setattr("services.pipeline_runner.run_stage3", stage3)
-    monkeypatch.setattr("services.pipeline_runner.run_tracking", tracking)
-    monkeypatch.setattr("services.pipeline_runner.run_evidence", evidence)
+    monkeypatch.setattr("backend.services.pipeline_runner.run_stage2", stage2)
+    monkeypatch.setattr("backend.services.pipeline_runner.run_stage3", stage3)
+    monkeypatch.setattr("backend.services.pipeline_runner.run_tracking", tracking)
+    monkeypatch.setattr("backend.services.pipeline_runner.run_evidence", evidence)
 
     result = run_pipeline(
         incident_dir,
