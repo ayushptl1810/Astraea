@@ -18,6 +18,7 @@ _PATTERNS: tuple[tuple[str, str, str], ...] = (
     ("scene footprint from Stage 1", "no_scene_footprint", "info"),
     ("detections grouped into", "dense_traffic", "info"),
     ("Response data unavailable", "response_data_gap", "caveat"),
+    ("Optical confirmation unavailable", "optical_confirmation_unavailable", "caveat"),
 )
 
 

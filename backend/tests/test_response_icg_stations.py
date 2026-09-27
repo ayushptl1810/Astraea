@@ -1,6 +1,6 @@
 import pytest
 
-from backend.pipeline.response.icg_stations import coordinating_regions, region_for
+from backend.pipeline.response.icg_stations import coordinating_regions, cross_border_check, region_for
 
 
 @pytest.mark.parametrize(
@@ -45,3 +45,19 @@ def test_coast_guard_overlay_returns_copies():
     first = coordinating_regions()
     first[0]["region"] = "changed"
     assert coordinating_regions()[0]["region"] == "North-West"
+
+
+def test_cross_border_check_flags_sri_lanka():
+    result = cross_border_check([(80.5, 7.5)])  # inside Sri Lanka's box
+    assert result["country"] == "Sri Lanka"
+    assert result["sacep_notification"] is True
+
+
+def test_cross_border_check_none_when_all_points_indian():
+    assert cross_border_check([(72.8, 18.9), (80.3, 13.1)]) is None
+
+
+def test_cross_border_check_checks_every_point():
+    # first point is inside India, second drifts into Bangladesh's box
+    result = cross_border_check([(72.8, 18.9), (90.0, 21.5)])
+    assert result["country"] == "Bangladesh"

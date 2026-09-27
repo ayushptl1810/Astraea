@@ -103,6 +103,31 @@ def recommend_from_metocean(
     return recommend(**conditions, oil_viscosity_cst=oil_viscosity_cst)
 
 
+def _cross_border_points(incident_dir: str, centroid) -> list[tuple[float, float]]:
+    """Slick centroid plus the furthest forecast contour's extent, if a forecast exists.
+
+    Checking only the detection point misses a spill that drifts toward a
+    border after release; the furthest horizon's 0.5-probability contour is
+    the cheapest available proxy for "where it could end up."
+    """
+
+    points = [(centroid.x, centroid.y)]
+    forecast_path = os.path.join(incident_dir, "forecast", "forecast.json")
+    if not os.path.exists(forecast_path):
+        return points
+    with open(forecast_path) as file:
+        forecast = json.load(file)
+    horizons = forecast.get("horizons") or []
+    if not horizons:
+        return points
+    contour = (horizons[-1].get("contours") or {}).get("0.5")
+    if not contour:
+        return points
+    min_lon, min_lat, max_lon, max_lat = shape(contour).bounds
+    points.extend([(min_lon, min_lat), (min_lon, max_lat), (max_lon, min_lat), (max_lon, max_lat)])
+    return points
+
+
 def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None = None) -> dict:
     """USP 5 for one incident: sea state at the slick, viable tactics, ICG authority.
 
@@ -114,7 +139,7 @@ def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None =
 
     from backend.pipeline.attribution.metocean import fetch_currents, fetch_waves, fetch_wind
     from backend.pipeline.response.ecological import slick_geometry
-    from backend.pipeline.response.icg_stations import region_for
+    from backend.pipeline.response.icg_stations import cross_border_check, region_for
 
     centroid = shape(slick_geometry(os.path.join(incident_dir, "stage1.geojson"))).centroid
     with open(os.path.join(incident_dir, "attribution.json")) as file:
@@ -128,6 +153,7 @@ def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None =
     authority = region_for(centroid.x, centroid.y)
     if authority is None:
         gaps.append("coordinating_authority: slick is outside Indian waters, no ICG region applies")
+    cross_border = cross_border_check(_cross_border_points(incident_dir, centroid))
 
     conditions = tactics = None
     try:
@@ -153,5 +179,6 @@ def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None =
         "conditions": conditions,
         "tactics": tactics,
         "coordinating_authority": authority,
+        "cross_border": cross_border,
         "gaps": gaps,
     }

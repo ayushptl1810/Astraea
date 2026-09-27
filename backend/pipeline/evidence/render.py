@@ -41,8 +41,20 @@ def to_markdown(model: dict) -> str:
         f"- Satellite pass ID: {model['detection'].get('satellite_pass_id') or 'not on file'}",
         f"- Confidence range: {model['detection']['confidence_range']}",
         "",
-        "## Attribution",
     ])
+    optical = model.get("optical_confirmation")
+    if optical is not None:
+        lines.append("## Optical confirmation (Sentinel-2)")
+        if optical["status"] in ("unavailable", "not_applicable"):
+            lines.append(f"- {optical['status']}: {optical.get('reason')}")
+        else:
+            lines.append(
+                f"- {optical['status']} — scene {optical['scene_id']} ({optical['scene_time']}), "
+                f"cloud cover {optical.get('scene_cloud_cover_pct')}%, "
+                f"relative NIR/RED dip {optical.get('relative_nir_red_dip')}"
+            )
+        lines.append("")
+    lines.append("## Attribution")
     null_hypothesis = model["attribution"].get("null_hypothesis") or {}
     lines.append(
         f"- Null hypothesis (none of these vessels): posterior {null_hypothesis.get('posterior')}"
@@ -121,6 +133,12 @@ def to_markdown(model: dict) -> str:
             )
         for item in tactics.get("tactics") or []:
             lines.append(f"- {item['tactic']}: {item['confidence']} ({item['source']})")
+        cross_border = tactics.get("cross_border")
+        if cross_border:
+            lines.append(
+                f"- Transboundary: drift forecast reaches {cross_border['country']} waters — "
+                f"SACEP regional notification triggered ({cross_border['authority']})"
+            )
 
     replay = model.get("replay")
     if replay is not None:

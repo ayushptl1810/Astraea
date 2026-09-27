@@ -2388,6 +2388,9 @@ a {
 .case-col h2 em[data-priority="medium"], .case-section h2 em[data-priority="medium"] { color: var(--workbench-amber); font-style: normal; }
 .case-col h2 em[data-priority="low"], .case-section h2 em[data-priority="low"] { color: var(--accent); font-style: normal; }
 .case-note { color: var(--muted); font-family: var(--font-ui); font-size: 0.8rem; line-height: 1.5; }
+.case-note--alert { color: var(--workbench-amber); font-weight: 500; }
+.evidence-facts dd[data-status="confirmed"] { color: var(--accent); }
+.evidence-facts dd[data-status="unavailable"] { color: var(--quiet); }
 .case-table { width: 100%; border-collapse: collapse; font-family: var(--font-ui); font-size: 0.82rem; }
 .case-table th { text-align: left; color: var(--quiet); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.68rem; padding: 0.4rem 0.5rem 0.4rem 0; border-bottom: 1px solid var(--workbench-line); }
 .case-table td { padding: 0.45rem 0.5rem 0.45rem 0; border-bottom: 1px solid var(--workbench-line-soft); color: var(--text); overflow-wrap: anywhere; }

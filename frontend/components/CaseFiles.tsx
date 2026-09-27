@@ -16,6 +16,11 @@ type Evidence = {
   incident_id: string;
   scope_disclaimer: string;
   detection: { detection_time: string; n_blobs: number; total_area_km2: number };
+  optical_confirmation: {
+    status: "confirmed" | "inconclusive" | "unavailable" | "not_applicable";
+    reason?: string;
+    scene_id?: string;
+  } | null;
   attribution: { ranking: Candidate[]; null_hypothesis: { posterior: number } | null };
   uncertainty: { calibration_note: string };
 };
@@ -33,6 +38,7 @@ type Tactics = {
   conditions: { wind_speed_ms: number; wave_height_m: number; current_speed_ms: number } | null;
   tactics: Array<{ tactic: string; confidence: string; source: string }> | null;
   coordinating_authority: { region: string; headquarters: string } | null;
+  cross_border: { country: string; authority: string; sacep_notification: boolean } | null;
 };
 
 type CaseData = { scene: IncidentScene; evidence: Evidence; priority: Priority; tactics: Tactics };
@@ -157,6 +163,15 @@ export function CaseFiles() {
             <div><dt>Slick detected</dt><dd>{evidence.detection.total_area_km2} km² · {evidence.detection.n_blobs} {evidence.detection.n_blobs === 1 ? "piece" : "pieces"}</dd></div>
             <div><dt>SAR pass</dt><dd>{new Date(evidence.detection.detection_time).toUTCString()}</dd></div>
             <div><dt>None of these vessels</dt><dd>{pct(evidence.attribution.null_hypothesis?.posterior ?? 0)}</dd></div>
+            {evidence.optical_confirmation && evidence.optical_confirmation.status !== "not_applicable" && (
+              <div>
+                <dt>Optical corroboration (S2)</dt>
+                <dd data-status={evidence.optical_confirmation.status}>
+                  {words(evidence.optical_confirmation.status)}
+                  {evidence.optical_confirmation.reason && ` — ${evidence.optical_confirmation.reason}`}
+                </dd>
+              </div>
+            )}
           </dl>
           <table className="case-table">
             <thead><tr><th>Vessel</th><th>MMSI</th><th>Weight</th><th>Label</th></tr></thead>
@@ -183,6 +198,12 @@ export function CaseFiles() {
               ? `Coordinating authority: Indian Coast Guard ${tactics.coordinating_authority.region} (${tactics.coordinating_authority.headquarters}).`
               : "No Indian Coast Guard region applies: this incident is outside Indian waters."}
           </p>
+          {tactics.cross_border && (
+            <p className="case-note case-note--alert">
+              Drift reaches {tactics.cross_border.country}&apos;s waters: SACEP regional notification triggered
+              ({tactics.cross_border.authority}).
+            </p>
+          )}
         </div>
       </section>
 

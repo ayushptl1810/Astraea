@@ -92,6 +92,24 @@ def run_tracking(incident_dir: Path, tracking_db: Path) -> None:
         ingest(str(tracking_db), str(attribution_path))
 
 
+def run_optical_confirm(incident_dir: Path) -> None:
+    """USP 1: independent Sentinel-2 corroboration, never blocks the pipeline."""
+
+    import pandas as pd
+
+    from backend.pipeline.response.ecological import slick_geometry
+    from backend.pipeline.spill_detection.optical_confirm import confirm
+
+    try:
+        slick_geometry(incident_dir / "stage1.geojson")
+    except ValueError:
+        return  # no slick detected, nothing to corroborate
+    with (incident_dir / "attribution.json").open() as file:
+        detection_time = pd.Timestamp(json.load(file)["detection_time"])
+    result = confirm(str(incident_dir / "stage1.geojson"), detection_time)
+    (incident_dir / "optical_confirmation.json").write_text(json.dumps(result, indent=2))
+
+
 def run_priority(incident_dir: Path) -> None:
     from backend.pipeline.response.ecological import assess, slick_geometry
 
@@ -172,6 +190,7 @@ def run_pipeline(
         if (incident_dir / "stage1.geojson").is_file():
             stage("priority", lambda: run_priority(incident_dir))
             stage("response", lambda: run_response(incident_dir))
+            stage("optical_confirm", lambda: run_optical_confirm(incident_dir))
         stage("tracking", lambda: run_tracking(incident_dir, tracking_db))
         stage("evidence", lambda: run_evidence(incident_dir, tracking_db, options))
 

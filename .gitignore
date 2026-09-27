@@ -19,4 +19,4 @@ backend/data/models/hf_export/*
 *.safetensors
 frontend/public/Cesium/
 .playwright-mcp
-docs/
+docs/superpowers

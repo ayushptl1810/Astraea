@@ -125,12 +125,17 @@ def build(
         path = os.path.join(incident_dir, name)
         response[key] = _read_json(path) if os.path.exists(path) else None
 
+    optical_path = os.path.join(incident_dir, "optical_confirmation.json")
+    optical_confirmation = _read_json(optical_path) if os.path.exists(optical_path) else None
+
     raw_disclosures = list(attribution.get("disclosures", []))
     if forecast is not None:
         raw_disclosures.extend(forecast.get("disclosures", []))
     for result in response.values():
         for gap in (result or {}).get("gaps", []):
             raw_disclosures.append(f"Response data unavailable — {gap}")
+    if optical_confirmation and optical_confirmation["status"] == "unavailable":
+        raw_disclosures.append(f"Optical confirmation unavailable — {optical_confirmation.get('reason')}")
     disclosures = classify(raw_disclosures)
     method = detector_method((stage1.get("quality") or {}).get("detector"))
     if method is not None:
@@ -166,6 +171,7 @@ def build(
         "provenance": _provenance(incident_dir),
         "detection": _detection_record(stage1, attribution),
         "detection_map": _detection_map(stage1),
+        "optical_confirmation": optical_confirmation,
         "attribution": {
             "ranking": attribution.get("ranking", []),
             "null_hypothesis": attribution.get("null_hypothesis"),
