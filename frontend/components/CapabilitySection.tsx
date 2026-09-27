@@ -1,5 +1,7 @@
 import Image from "next/image";
 
+import { ThreadsBackdrop } from "@/components/SectionBackdrops";
+
 const stages = [
   {
     key: "detect",
@@ -51,6 +53,7 @@ export function CapabilitySection() {
   return (
     <section className="capability-section" id="capability">
       <div className="capability-header">
+        <ThreadsBackdrop />
         <p className="section-label">HOW ASTRAEA WORKS</p>
         <h2>Four systems, one evidence chain.</h2>
       </div>

@@ -136,6 +136,26 @@ def test_fishing_sums_flags_and_sends_bearer(monkeypatch):
     assert seen["body"]["geojson"]["type"] == "Polygon"
 
 
+def test_fishing_aggregates_hotspot_cells_by_rounded_position(monkeypatch):
+    def fake(url, data=None, headers=None):
+        return {
+            "entries": [
+                {
+                    "public-global-fishing-effort:v3.0": [
+                        {"flag": "IND", "hours": 5.0, "vesselIDs": 1, "lat": 18.001, "lon": 70.001},
+                        {"flag": "LKA", "hours": 3.0, "vesselIDs": 1, "lat": 18.002, "lon": 70.002},
+                        {"flag": "IND", "hours": 2.0, "vesselIDs": 1, "lat": 19.5, "lon": 71.5},
+                    ]
+                }
+            ]
+        }
+
+    monkeypatch.setattr(ecological, "_http_json", fake)
+    fishing = fetch_fishing(SLICK, token="t")
+    assert fishing["hotspots"][0] == {"lat": 18.0, "lon": 70.0, "hours": 8.0}
+    assert fishing["hotspots"][1] == {"lat": 19.5, "lon": 71.5, "hours": 2.0}
+
+
 def test_assess_reports_failed_source_as_gap_and_retries_only_it(tmp_path, monkeypatch):
     calls = []
     monkeypatch.setattr(ecological, "fetch_protected_areas", lambda bbox: calls.append("pa") or AREAS)

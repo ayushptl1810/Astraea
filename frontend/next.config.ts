@@ -15,6 +15,14 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // public/ files default to max-age=0; these don't change between deploys.
+  async headers() {
+    const cache = [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }];
+    return [
+      { source: "/Cesium/:path*", headers: cache },
+      { source: "/media/:path*", headers: cache },
+    ];
+  },
   webpack: (config, { isServer }) => {
     if (!isServer) {
       config.plugins.push(

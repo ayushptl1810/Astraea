@@ -1,27 +1,23 @@
-import Image from "next/image";
+import Link from "next/link";
+
+import { TideBackdrop } from "@/components/SectionBackdrops";
 
 export function ClosingSection() {
   return (
     <section className="closing-section" aria-labelledby="closing-heading">
       <div className="closing-panel">
-        <Image
-          src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1600&q=80"
-          alt="Earth's oceans and clouds seen from space"
-          fill
-          sizes="(max-width: 1240px) 100vw, 1240px"
-          className="closing-image"
-        />
+        <TideBackdrop />
         <div className="closing-scrim" aria-hidden="true" />
 
         <div className="closing-content">
           <h2 id="closing-heading">See the chain on a living globe.</h2>
           <p>
-            The homepage starts the question. The incident view lets you
-            follow it across the map, frame by frame.
+            Replay a real spill hour by hour: the slick on the Sentinel-1
+            scene, the drift traced back to its source, and where it heads next.
           </p>
-          <a className="closing-cta" href="/incidents">
+          <Link className="closing-cta" href="/incidents">
             Open incident view
-          </a>
+          </Link>
         </div>
       </div>
     </section>

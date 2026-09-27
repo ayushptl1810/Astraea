@@ -1,15 +1,15 @@
 import { CapabilitySection } from "@/components/CapabilitySection";
-import { CinematicSequence } from "@/components/CinematicSequence";
 import { ClosingSection } from "@/components/ClosingSection";
-import { EvidenceSection } from "@/components/EvidenceSection";
+import { Hero } from "@/components/Hero";
+import { UspSection } from "@/components/UspSection";
 
 export default function Home() {
   return (
     <main className="landing-page">
-      <CinematicSequence />
+      <Hero />
       <section className="story-shell">
         <CapabilitySection />
-        <EvidenceSection />
+        <UspSection />
         <ClosingSection />
       </section>
     </main>

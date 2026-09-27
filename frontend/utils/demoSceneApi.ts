@@ -42,11 +42,32 @@ export async function fetchRepeatOffenders<T>(signal?: AbortSignal): Promise<T[]
   return payload.repeat_offenders;
 }
 
-export async function fetchDemoScenes(signal?: AbortSignal): Promise<IncidentScene[]> {
+let catalog: Promise<IncidentScene[]> | null = null;
+
+/**
+ * The scene catalog (~0.9 MB), fetched once per session and shared by every page, so
+ * switching between the incident view and case files doesn't download it again.
+ * A full reload refreshes it. `signal` only detaches the caller; the shared request continues.
+ */
+export function fetchDemoScenes(signal?: AbortSignal): Promise<IncidentScene[]> {
+  catalog ??= loadDemoScenes().catch((error: unknown) => {
+    catalog = null; // let the next caller retry
+    throw error;
+  });
+  const shared = catalog;
+  if (!signal) return shared;
+  return new Promise((resolve, reject) => {
+    const abort = () => reject(new DOMException("Aborted", "AbortError"));
+    if (signal.aborted) return abort();
+    signal.addEventListener("abort", abort, { once: true });
+    shared.then(resolve, reject).finally(() => signal.removeEventListener("abort", abort));
+  });
+}
+
+async function loadDemoScenes(): Promise<IncidentScene[]> {
   const response = await fetch(`${backendUrl()}/api/v1/demo-scenes`, {
     cache: "no-store",
     headers: apiHeaders(),
-    signal,
   });
 
   if (!response.ok) {

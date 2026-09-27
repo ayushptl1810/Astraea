@@ -19,6 +19,12 @@ export type PipelinePriorityArea = {
   polygons: GeoPoint[][];
 };
 
+export type FishingHotspot = {
+  lat: number;
+  lon: number;
+  hours: number;
+};
+
 export type RealVessel = {
   id: string;
   mmsi: string;

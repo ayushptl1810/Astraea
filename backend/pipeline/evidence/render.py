@@ -1,30 +1,66 @@
 """Canonical, diffable Markdown rendering for an evidence model."""
 
 
+REGULATORY_FRAMING = (
+    "This packet is formatted as a causation-evidence exhibit for a claim under India's "
+    "National Oil Spill Disaster Contingency Plan (NOS-DCP), the Merchant Shipping Act 1958 "
+    "(implementing the Civil Liability Convention 1969/1992 and the 1992 Fund Convention), "
+    "and MARPOL Annex I. It packages the detection, attribution, timeline, and uncertainty "
+    "evidence a real claim requires to show a spill occurred and who caused it. It is not a "
+    "legal filing, a liability determination, or an economic-loss valuation. Per port-level "
+    "Oil Spill Contingency Plans issued under NOS-DCP, claims for compensation are prepared "
+    "per the IOPC Funds Claims Manual and forwarded to the Director General of Shipping, "
+    "Mumbai, with a copy to the local Coast Guard."
+)
+
+
 def to_markdown(model: dict) -> str:
+    disclosures = model.get("uncertainty", {}).get("disclosures", [])
+    is_synthetic = any(item.get("category") == "synthetic_fixture" for item in disclosures)
     lines = [
         f"# Evidence Packet — {model['incident_id']}",
         f"*Generated {model['generated_at']}*",
+    ]
+    if is_synthetic:
+        lines.extend([
+            "",
+            "> SIMULATED DATA NOTICE: vessel AIS tracks in this packet are a synthetic harness, "
+            "not observed traffic. Do not present as evidence of vessel identity or position.",
+        ])
+    lines.extend([
         "",
         f"> {model['scope_disclaimer']}",
+        "",
+        "## Regulatory framing",
+        f"- {REGULATORY_FRAMING}",
         "",
         "## Detection",
         f"- Detection time: {model['detection']['detection_time']}",
         f"- Blobs detected: {model['detection']['n_blobs']} (total {model['detection']['total_area_km2']} km²)",
         f"- Source scene: {model['detection']['source_scene']}",
+        f"- Satellite pass ID: {model['detection'].get('satellite_pass_id') or 'not on file'}",
         f"- Confidence range: {model['detection']['confidence_range']}",
         "",
         "## Attribution",
-    ]
+    ])
     null_hypothesis = model["attribution"].get("null_hypothesis") or {}
     lines.append(
         f"- Null hypothesis (none of these vessels): posterior {null_hypothesis.get('posterior')}"
     )
     for item in model["attribution"].get("ranking", []):
         lines.append(
-            f"- MMSI {item['mmsi']} ({item.get('name')}): "
+            f"- MMSI {item['mmsi']} / IMO {item.get('imo') or 'unknown'} ({item.get('name')}): "
             f"posterior {item['posterior']} — {item.get('label')}"
         )
+        evidence = item.get("evidence") or {}
+        priors = evidence.get("prior_terms") or {}
+        if evidence or priors:
+            lines.append(
+                f"  - fit {evidence.get('fit')} (precision {evidence.get('precision')}, "
+                f"recall {evidence.get('recall')}); priors: proximity/trajectory fit above, "
+                f"AIS gap {priors.get('ais_gap')}, speed drop {priors.get('speed_drop')}, "
+                f"course deviation {priors.get('course_dev')}, vessel type {priors.get('type')}"
+            )
 
     lines.extend(["", "## Timeline"])
     for window in model["timeline"].get("candidate_windows", []):
@@ -111,4 +147,21 @@ def to_markdown(model: dict) -> str:
         )
 
     lines.extend(["", "## Scope", f"- {model['scope_disclaimer']}"])
+
+    provenance = model.get("provenance") or []
+    if provenance:
+        lines.extend(["", "## Chain of custody"])
+        for item in provenance:
+            lines.append(f"- {item['file']} ({item['bytes']} bytes): sha256 {item['sha256']}")
+
+    lines.extend(
+        [
+            "",
+            "## Certification",
+            f"- Document ID: {model['incident_id']}-{model['generated_at']}",
+            "- This packet was compiled automatically from the pipeline artifacts listed under "
+            "Chain of custody. It is an investigative aid, not a certified survey or a legal "
+            "determination of liability.",
+        ]
+    )
     return "\n".join(lines) + "\n"

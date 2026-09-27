@@ -9,6 +9,7 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 
 # Support both `uvicorn backend.main:app` from the repository root and
 # `uvicorn main:app` when the shell is already inside backend/.
@@ -57,6 +58,8 @@ def create_app(storage_root: str | Path | None = None) -> FastAPI:
         allow_headers=["*"],
     )
     app.middleware("http")(api_key_middleware)
+    # The scene catalog is ~0.9 MB of JSON; gzip cuts it several-fold on the wire.
+    app.add_middleware(GZipMiddleware, minimum_size=1024)
 
     app.include_router(health.router)
     app.include_router(demo_scenes.router)

@@ -212,6 +212,9 @@ def fetch_species(bbox: tuple[float, float, float, float]) -> dict:
 # --- Source 3: Global Fishing Watch fishing effort -------------------------
 
 
+FISHING_HOTSPOT_LIMIT = 40
+
+
 def fetch_fishing(geometry, token: str | None = None) -> dict:
     api_token = token or os.environ.get("GFW_TOKEN")
     if not api_token:
@@ -222,7 +225,9 @@ def fetch_fishing(geometry, token: str | None = None) -> dict:
         {
             "spatial-resolution": "LOW",
             "temporal-resolution": "ENTIRE",
-            "spatial-aggregation": "true",
+            # Un-aggregated so each row carries a grid cell's lat/lon, not just a
+            # per-flag total — that's what lets the map plot fishing hotspots.
+            "spatial-aggregation": "false",
             "group-by": "FLAG",
             "datasets[0]": "public-global-fishing-effort:latest",
             "date-range": f"{start.isoformat()},{end.isoformat()}",
@@ -235,18 +240,29 @@ def fetch_fishing(geometry, token: str | None = None) -> dict:
         headers={"Authorization": f"Bearer {api_token}", "Content-Type": "application/json"},
     )
     by_flag: dict[str, dict] = {}
+    by_cell: dict[tuple[float, float], dict] = {}
     for entry in payload.get("entries", []):
         for rows in entry.values():
             for row in rows or []:
+                hours = float(row.get("hours") or 0.0)
                 flag = row.get("flag") or "UNK"
                 bucket = by_flag.setdefault(flag, {"flag": flag, "hours": 0.0, "vessels": 0})
-                bucket["hours"] += float(row.get("hours") or 0.0)
+                bucket["hours"] += hours
                 bucket["vessels"] += int(row.get("vesselIDs") or 0)
+
+                lat, lon = row.get("lat"), row.get("lon")
+                if lat is None or lon is None:
+                    continue
+                key = (round(float(lat), 2), round(float(lon), 2))
+                cell = by_cell.setdefault(key, {"lat": key[0], "lon": key[1], "hours": 0.0})
+                cell["hours"] += hours
     flags = sorted(by_flag.values(), key=lambda item: item["hours"], reverse=True)
+    hotspots = sorted(by_cell.values(), key=lambda item: item["hours"], reverse=True)
     return {
         "fishing_hours": round(sum(item["hours"] for item in flags), 1),
         "vessels": sum(item["vessels"] for item in flags),
         "top_flags": [{**item, "hours": round(item["hours"], 1)} for item in flags[:5]],
+        "hotspots": [{**item, "hours": round(item["hours"], 1)} for item in hotspots[:FISHING_HOTSPOT_LIMIT]],
         "window": f"{start.isoformat()}/{end.isoformat()}",
     }
 

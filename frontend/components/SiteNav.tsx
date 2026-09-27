@@ -9,7 +9,7 @@ export function SiteNav() {
 
       <nav className="site-nav-links" aria-label="Primary navigation">
         <Link href="/#capability">How it works</Link>
-        <Link href="/#evidence">Evidence chain</Link>
+        <Link href="/#why">Why Astraea</Link>
         <Link href="/case-files">Case files</Link>
         <Link className="site-nav-cta" href="/incidents">
           Incident view

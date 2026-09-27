@@ -351,7 +351,14 @@ export function CesiumGlobe({ hours, layers, scene }: CesiumGlobeProps) {
           shouldAnimate: false,
           timeline: false,
           terrainProvider: new Cesium.EllipsoidTerrainProvider(),
+          // Render only on change (camera, tiles, requestRender) instead of 60fps.
+          requestRenderMode: true,
+          maximumRenderTimeChange: Infinity,
+          // Camera looks straight down, so sky/sun/moon never show; skip loading them.
+          skyBox: false,
         });
+        if (viewer.scene.sun) viewer.scene.sun.show = false;
+        if (viewer.scene.moon) viewer.scene.moon.show = false;
 
         viewerRef.current = viewer;
         // Cesium's built-in credit strip is hidden here because the page keeps
@@ -970,6 +977,8 @@ export function CesiumGlobe({ hours, layers, scene }: CesiumGlobeProps) {
         extentEnvelopeRef.current.ellipse.semiMinorAxis =
           new Cesium.ConstantProperty(oilAxes.semiMinor * 1.7 * extentGrowth);
       }
+      // requestRenderMode: entity edits don't always schedule a frame on their own.
+      viewerRef.current?.scene.requestRender();
     });
   }, [hours, layers, scene]);
 
