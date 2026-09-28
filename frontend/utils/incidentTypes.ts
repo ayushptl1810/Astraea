@@ -76,6 +76,14 @@ export type PipelineSummary = {
   } | null;
 };
 
+/** `/incidents/{id}/tactics` artifact: sea state, viable response tactics, coordinating authority. */
+export type Tactics = {
+  conditions: { wind_speed_ms: number; wave_height_m: number; current_speed_ms: number } | null;
+  tactics: Array<{ tactic: string; confidence: string; source: string }> | null;
+  coordinating_authority: { region: string; headquarters: string } | null;
+  cross_border: { country: string; authority: string; sacep_notification: boolean } | null;
+};
+
 export type IncidentScene = {
   id: string;
   name: string;

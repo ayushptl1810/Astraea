@@ -9,7 +9,7 @@ import {
   fetchIncidentJson,
 } from "@/utils/demoSceneApi";
 import { PriorityOverlay } from "@/components/PriorityOverlay";
-import type { FishingHotspot, IncidentScene, PriorityArea } from "@/utils/incidentTypes";
+import type { FishingHotspot, IncidentScene, PriorityArea, Tactics } from "@/utils/incidentTypes";
 
 type Candidate = { mmsi: number; name: string | null; posterior: number; label: string };
 type Evidence = {
@@ -34,13 +34,6 @@ type Priority = {
   fishing: { fishing_hours: number; vessels: number; hotspots?: FishingHotspot[] } | null;
   sources?: Record<string, string>;
 };
-type Tactics = {
-  conditions: { wind_speed_ms: number; wave_height_m: number; current_speed_ms: number } | null;
-  tactics: Array<{ tactic: string; confidence: string; source: string }> | null;
-  coordinating_authority: { region: string; headquarters: string } | null;
-  cross_border: { country: string; authority: string; sacep_notification: boolean } | null;
-};
-
 type CaseData = { scene: IncidentScene; evidence: Evidence; priority: Priority; tactics: Tactics };
 
 const pct = (value: number) => `${(value * 100).toFixed(1)}%`;
