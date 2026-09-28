@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState, type ChangeEvent } from "react";
 
-import { CesiumGlobe } from "@/components/CesiumGlobe";
+import { IncidentMap } from "@/components/IncidentMap";
 import { DEFAULT_DEMO_SCENE_ID, fetchDemoScenes } from "@/utils/demoSceneApi";
 import type { IncidentScene } from "@/utils/incidentTypes";
 import {
@@ -13,7 +13,7 @@ import {
   TRACE_TICK_MS,
 } from "@/utils/replayTimeline";
 
-type LayerKey = "slick" | "forecast" | "vessels" | "protected";
+type LayerKey = "slick" | "forecast" | "vessels";
 
 const layerOptions: Array<{ id: LayerKey; label: string; color: string }> = [
   { id: "slick", label: "Documented slick", color: "lime" },
@@ -58,7 +58,6 @@ export function IncidentWorkbench() {
     // Stage 3 probability cells duplicate the moving particles; opt-in via Layers
     forecast: false,
     vessels: true,
-    protected: false,
   });
   const scene = scenes.find((candidate) => candidate.id === sceneId) ?? scenes[0];
 
@@ -233,9 +232,9 @@ export function IncidentWorkbench() {
         <section className="globe-panel" aria-label={`${scene.name} evidence replay`}>
           <div className="globe-panel-header"><div><p className="workbench-kicker">02 / {traceMode} TRACE FROM THE SPILL</p><h2 className="globe-question">Trace backward. Trace forward.</h2><p className="globe-story">{replayStory(scene, hours)}</p><div className="globe-trace-logic" aria-label="Trace direction"><span className="globe-trace-logic-item globe-trace-logic-item--back"><i /> BACKWARD / APPROACH</span><span className="globe-trace-logic-anchor"><i /> SPILL ANCHOR</span><span className="globe-trace-logic-item globe-trace-logic-item--forward"><i /> FORWARD / AFTER</span></div><p className="globe-coordinates">{scene.eventTime} &nbsp; / &nbsp; {scene.latitude} &nbsp; {scene.longitude}</p></div><div className="globe-panel-actions"><button className="workbench-run-button" type="button" onClick={() => { setHours(TRACE_START_HOURS); setIsPlaying(true); }}><span className="workbench-run-icon" aria-hidden="true">↻</span>Trace both ways</button><button className={`layer-toggle ${showLayers ? "is-active" : ""}`} type="button" onClick={() => setShowLayers((current) => !current)} aria-expanded={showLayers}><span className="layer-toggle-icon" aria-hidden="true">◌</span>Layers</button></div></div>
 
-          {showLayers && <div className="layer-popover"><p className="layer-popover-title">VISIBLE ON GLOBE</p>{layerOptions.map((layer) => <button className="layer-option" type="button" key={layer.id} onClick={() => toggleLayer(layer.id)} aria-pressed={layers[layer.id]}><span className={`layer-swatch layer-swatch--${layer.color}`} /><span>{layerLabel(layer.id, layer.label)}</span><span className={`layer-check ${layers[layer.id] ? "is-on" : ""}`}>{layers[layer.id] ? "✓" : ""}</span></button>)}</div>}
+          {showLayers && <div className="layer-popover"><p className="layer-popover-title">VISIBLE ON MAP</p>{layerOptions.map((layer) => <button className="layer-option" type="button" key={layer.id} onClick={() => toggleLayer(layer.id)} aria-pressed={layers[layer.id]}><span className={`layer-swatch layer-swatch--${layer.color}`} /><span>{layerLabel(layer.id, layer.label)}</span><span className={`layer-check ${layers[layer.id] ? "is-on" : ""}`}>{layers[layer.id] ? "✓" : ""}</span></button>)}</div>}
 
-          <div className="globe-stage"><CesiumGlobe hours={hours} layers={layers} scene={scene} /></div>
+          <div className="globe-stage"><IncidentMap hours={hours} layers={layers} scene={scene} /></div>
 
           <div className="globe-footer"><div className="simulation-readout simulation-readout--moment"><div className="readout-value">{formatReplayTime(hours)}</div><div className="readout-label">{traceMode} trace moment</div></div><div className="simulation-controls"><button className="play-button" type="button" onClick={handleReplayPlay} aria-label={isPlaying ? `Pause ${traceMode} trace` : `Play ${traceMode} trace`}>{isPlaying ? "Ⅱ" : "▶"}</button><div className="replay-slider-shell"><div className="replay-slider-meta"><span>TRACE {traceMode} POSITION / 2H STEPS</span><strong>{hours > 0 ? `+${hours}H` : `${hours}H`}</strong></div><input className="replay-slider" type="range" min={TRACE_START_HOURS} max={TRACE_END_HOURS} step={TRACE_STEP_HOURS} value={hours} onChange={handleReplayChange} aria-label={`Trace ${traceMode} position from 48 hours before to 48 hours after the spill in 2 hour steps`} /><div className="range-labels"><span>48H BEFORE</span><span>SPILL ANCHOR</span><span>48H AFTER</span></div></div></div><div className="simulation-readout simulation-readout--right"><div className="readout-value">{scene.extentMetric}</div><div className="readout-label">{extentLabel}</div></div></div>
         </section>

@@ -1585,7 +1585,7 @@ a {
   display: none;
 }
 
-.cesium-viewer-host {
+.globe-stage .cesium-viewer-host {
   position: absolute;
   z-index: 1;
   inset: 0;
@@ -1593,32 +1593,59 @@ a {
   background: #050809;
 }
 
-.cesium-viewer-host .cesium-viewer,
-.cesium-viewer-host .cesium-widget,
-.cesium-viewer-host .cesium-widget canvas {
-  width: 100%;
-  height: 100%;
-}
-
-.cesium-viewer-host .cesium-viewer,
-.cesium-viewer-host .cesium-widget {
-  position: absolute;
-  inset: 0;
-}
-
 .cesium-viewer-host canvas {
   filter: saturate(0.5) brightness(0.56) contrast(1.15);
 }
 
-.cesium-viewer-host .cesium-viewer-bottom {
+.cesium-viewer-host .maplibregl-ctrl-bottom-left,
+.cesium-viewer-host .maplibregl-ctrl-bottom-right,
+.cesium-viewer-host .maplibregl-ctrl-top-left,
+.cesium-viewer-host .maplibregl-ctrl-top-right {
   display: none;
 }
 
-.cesium-viewer-host .cesium-credit-text {
-  color: rgba(242, 242, 240, 0.48);
-  font-family: var(--font-ui);
-  font-size: 0.52rem;
+.im-ship {
+  position: relative;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
 }
+
+.im-ship-icon {
+  display: block;
+  transition: transform 0.15s linear;
+  filter: drop-shadow(0 0 2px rgba(5, 8, 9, 0.8));
+}
+
+.im-ship-label {
+  margin-left: 0.5rem;
+  padding: 0.18rem 0.4rem;
+  border: 1px solid rgba(199, 243, 107, 0.28);
+  background: rgba(5, 8, 9, 0.86);
+  color: var(--accent);
+  font-family: var(--font-ui);
+  font-size: 0.42rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.im-label {
+  padding: 0.18rem 0.4rem;
+  border: 1px solid rgba(242, 242, 240, 0.2);
+  background: rgba(5, 8, 9, 0.86);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 0.42rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.im-label--accent { border-color: rgba(199, 243, 107, 0.28); color: var(--accent); }
+.im-label--cyan { border-color: rgba(139, 230, 211, 0.28); color: var(--workbench-cyan); }
+.im-label--amber { border-color: rgba(255, 195, 107, 0.28); color: var(--workbench-amber); }
 
 .cesium-viewer-status,
 .map-attribution {
@@ -2010,7 +2037,7 @@ a {
   grid-template-columns: 8rem 1fr 8rem;
   gap: 1rem;
   align-items: end;
-  padding: 0 1.35rem 1.35rem;
+  padding: 0.9rem 1.35rem 1.35rem;
 }
 
 .simulation-readout--right { text-align: right; }
@@ -2418,15 +2445,17 @@ a {
 .priority-score[data-priority="low"] { border-color: var(--accent); color: var(--accent); }
 .priority-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(18rem, 0.65fr); gap: 1px; min-width: 0; background: var(--workbench-line-soft); }
 .priority-map { position: relative; min-height: 28rem; overflow: hidden; background: #050809; }
-.priority-map-host,
-.priority-map-host .cesium-viewer,
-.priority-map-host .cesium-widget,
-.priority-map-host .cesium-widget canvas { width: 100%; height: 100%; }
-.priority-map-host { position: absolute; inset: 0; }
-.priority-map-host .cesium-viewer,
-.priority-map-host .cesium-widget { position: absolute; inset: 0; }
+.priority-map .priority-map-host { position: absolute; inset: 0; }
+.priority-map-host .maplibregl-map { width: 100%; height: 100%; }
 .priority-map-host canvas { filter: saturate(0.5) brightness(0.58) contrast(1.12); }
-.priority-map-host .cesium-viewer-bottom { display: none; }
+.priority-map-host .maplibregl-ctrl-bottom-left,
+.priority-map-host .maplibregl-ctrl-bottom-right,
+.priority-map-host .maplibregl-ctrl-top-left,
+.priority-map-host .maplibregl-ctrl-top-right { display: none; }
+.po-label { padding: 0.16rem 0.36rem; border: 1px solid rgba(242, 242, 240, 0.2); background: rgba(7, 17, 15, 0.9); color: var(--text); font-family: var(--font-ui); font-size: 0.4rem; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; pointer-events: none; }
+.po-label--rose { border-color: var(--workbench-rose); color: var(--workbench-rose); }
+.po-label--amber { border-color: var(--workbench-amber); color: var(--workbench-amber); }
+.po-focus { width: 0.55rem; height: 0.55rem; border: 3px solid #07110f; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent); pointer-events: none; }
 .priority-map-heading,
 .priority-map-legend,
 .priority-map-status,

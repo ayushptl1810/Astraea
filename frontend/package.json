@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "mkdir -p public/Cesium && cp -r node_modules/cesium/Build/Cesium/Workers node_modules/cesium/Build/Cesium/ThirdParty node_modules/cesium/Build/Cesium/Assets node_modules/cesium/Build/Cesium/Widgets public/Cesium/",
-    "prebuild": "mkdir -p public/Cesium && cp -r node_modules/cesium/Build/Cesium/Workers node_modules/cesium/Build/Cesium/ThirdParty node_modules/cesium/Build/Cesium/Assets node_modules/cesium/Build/Cesium/Widgets public/Cesium/",
+    "predev": "mkdir -p public/maplibre && cp node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs node_modules/maplibre-gl/dist/maplibre-gl-shared.mjs public/maplibre/",
+    "prebuild": "mkdir -p public/maplibre && cp node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs node_modules/maplibre-gl/dist/maplibre-gl-shared.mjs public/maplibre/",
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@splinetool/runtime": "^2.0.58",
-    "cesium": "^1.145.0",
     "gsap": "^3.15.0",
+    "maplibre-gl": "^6.11.2",
     "next": "16.3.6",
     "ogl": "^1.0.11",
     "react": "19.2.8",

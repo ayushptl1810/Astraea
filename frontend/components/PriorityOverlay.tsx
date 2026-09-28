@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import type { Entity, Viewer } from "cesium";
-import "cesium/Build/Cesium/Widgets/widgets.css";
+import * as maplibregl from "maplibre-gl";
+import "maplibre-gl/dist/maplibre-gl.css";
 
 import type { FishingHotspot, GeoPoint, PriorityArea } from "@/utils/incidentTypes";
 
@@ -28,20 +28,25 @@ function significantHotspots(cells: FishingHotspot[]): FishingHotspot[] {
   return cells.filter((cell) => (maxHours > 0 ? cell.hours / maxHours : 0) >= FISHING_HEAT_MIN_WEIGHT);
 }
 
-function heatTexture(color: string): string {
-  const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">` +
-    `<defs><radialGradient id="g" cx="50%" cy="50%" r="50%">` +
-    `<stop offset="0%" stop-color="${color}" stop-opacity="0.85"/>` +
-    `<stop offset="60%" stop-color="${color}" stop-opacity="0.35"/>` +
-    `<stop offset="100%" stop-color="${color}" stop-opacity="0"/>` +
-    `</radialGradient></defs>` +
-    `<circle cx="50" cy="50" r="50" fill="url(#g)"/></svg>`;
-  return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
-}
-
-function degreesArray(points: GeoPoint[]) {
-  return points.flatMap(([longitude, latitude]) => [longitude, latitude]);
+// Rasterized directly on a canvas rather than as an SVG data URI: MapLibre's
+// loadImage() fetches+decodes via the browser's image pipeline, which some
+// browsers refuse for inline SVG data URIs ("source image could not be
+// decoded"). A canvas produces pixel data addImage() can use with no decode
+// step at all.
+function heatTexture(color: string): ImageData {
+  const canvas = document.createElement("canvas");
+  canvas.width = 100;
+  canvas.height = 100;
+  const ctx = canvas.getContext("2d")!;
+  const gradient = ctx.createRadialGradient(50, 50, 0, 50, 50, 50);
+  gradient.addColorStop(0, `${color}d9`); // ~0.85 alpha
+  gradient.addColorStop(0.6, `${color}59`); // ~0.35 alpha
+  gradient.addColorStop(1, `${color}00`);
+  ctx.fillStyle = gradient;
+  ctx.beginPath();
+  ctx.arc(50, 50, 50, 0, Math.PI * 2);
+  ctx.fill();
+  return ctx.getImageData(0, 0, 100, 100);
 }
 
 function areaRings(area: PriorityArea): GeoPoint[][] {
@@ -51,9 +56,7 @@ function areaRings(area: PriorityArea): GeoPoint[][] {
     );
   }
   return area.geometry.coordinates.flatMap((polygon) =>
-    polygon.map((ring) =>
-      ring.map(([longitude, latitude]) => [longitude, latitude] as GeoPoint),
-    ),
+    polygon.map((ring) => ring.map(([longitude, latitude]) => [longitude, latitude] as GeoPoint)),
   );
 }
 
@@ -69,188 +72,224 @@ function centerOf(points: GeoPoint[]): GeoPoint | undefined {
   return [longitude / points.length, latitude / points.length];
 }
 
+function closedRing(ring: GeoPoint[]): GeoPoint[] {
+  if (ring.length === 0) return ring;
+  const [firstLongitude, firstLatitude] = ring[0];
+  const [lastLongitude, lastLatitude] = ring[ring.length - 1];
+  if (firstLongitude === lastLongitude && firstLatitude === lastLatitude) return ring;
+  return [...ring, ring[0]];
+}
+
+function polygonFeature(ring: GeoPoint[], properties: Record<string, unknown>): GeoJSON.Feature {
+  return {
+    type: "Feature",
+    properties,
+    geometry: { type: "Polygon", coordinates: [closedRing(ring)] },
+  };
+}
+
+function makeLabelMarker(text: string, variant: "amber" | "rose") {
+  const element = document.createElement("div");
+  element.className = `po-label po-label--${variant}`;
+  element.textContent = text;
+  return new maplibregl.Marker({ element, anchor: "bottom" });
+}
+
+function makeFocusMarker() {
+  const element = document.createElement("div");
+  element.className = "po-focus";
+  return new maplibregl.Marker({ element, anchor: "center" });
+}
+
 export function PriorityOverlay({ areas, focus, slickPolygons, fishingHotspots = [] }: PriorityOverlayProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const viewerRef = useRef<Viewer | null>(null);
+  const mapRef = useRef<maplibregl.Map | null>(null);
+  const markersRef = useRef<maplibregl.Marker[]>([]);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
   useEffect(() => {
     let cancelled = false;
 
-    async function initialize() {
+    function initialize() {
       if (!containerRef.current) return;
 
       try {
-        window.CESIUM_BASE_URL = "/Cesium/";
-        const Cesium = await import("cesium");
-        if (cancelled || !containerRef.current) return;
+        // Next's webpack build can't resolve the module worker maplibre-gl
+        // creates via import.meta.url, so it's served as a static file
+        // instead (copied by the predev/prebuild npm scripts).
+        maplibregl.setWorkerUrl("/maplibre/maplibre-gl-worker.mjs");
 
-        const viewer = new Cesium.Viewer(containerRef.current, {
-          animation: false,
-          baseLayerPicker: false,
-          baseLayer: new Cesium.ImageryLayer(
-            new Cesium.UrlTemplateImageryProvider({
-              url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-              credit: "© Esri World Imagery",
-            }),
-          ),
-          fullscreenButton: false,
-          geocoder: false,
-          homeButton: false,
-          infoBox: false,
-          navigationHelpButton: false,
-          sceneModePicker: false,
-          selectionIndicator: false,
-          shouldAnimate: false,
-          timeline: false,
-          terrainProvider: new Cesium.EllipsoidTerrainProvider(),
-          // Render only on change (camera, tiles, requestRender) instead of 60fps.
-          requestRenderMode: true,
-          maximumRenderTimeChange: Infinity,
-          // Camera looks straight down, so sky/sun/moon never show; skip loading them.
-          skyBox: false,
-        });
-        if (viewer.scene.sun) viewer.scene.sun.show = false;
-        if (viewer.scene.moon) viewer.scene.moon.show = false;
-
-        viewerRef.current = viewer;
-        viewer.cesiumWidget.creditContainer.setAttribute("aria-hidden", "true");
-        viewer.cesiumWidget.creditContainer.setAttribute("style", "display:none");
-        viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#050809");
-        viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#092028");
-        viewer.scene.globe.enableLighting = false;
-        viewer.scene.fog.enabled = false;
-        if (viewer.scene.skyAtmosphere) viewer.scene.skyAtmosphere.show = true;
-        viewer.scene.postProcessStages.fxaa.enabled = true;
-
-        const entities: Entity[] = [];
-        const boundsPoints = [Cesium.Cartesian3.fromDegrees(...focus, 0)];
-
-        areas.forEach((area) => {
-          const rings = areaRings(area);
-          rings.forEach((ring, index) => {
-            if (ring.length < 4) return;
-            boundsPoints.push(...ring.map(([longitude, latitude]) => Cesium.Cartesian3.fromDegrees(longitude, latitude, 0)));
-            entities.push(viewer.entities.add({
-              name: `${area.name} protected area`,
-              polygon: {
-                hierarchy: new Cesium.PolygonHierarchy(Cesium.Cartesian3.fromDegreesArray(degreesArray(ring))),
-                height: 0,
-                material: Cesium.Color.fromCssColorString(area.overlaps ? "#f08d88" : "#ffc36b").withAlpha(area.overlaps ? 0.22 : 0.12),
-                outline: true,
-                outlineColor: Cesium.Color.fromCssColorString(area.overlaps ? "#f08d88" : "#ffc36b").withAlpha(0.9),
+        const map = new maplibregl.Map({
+          container: containerRef.current,
+          style: {
+            version: 8,
+            sources: {
+              esri: {
+                type: "raster",
+                tiles: [
+                  "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                ],
+                tileSize: 256,
+                attribution: "© Esri World Imagery",
               },
-            }));
-            if (index === 0) {
-              const labelPoint = centerOf(ring);
-              if (labelPoint) {
-                entities.push(viewer.entities.add({
-                  name: `${area.name} label`,
-                  position: Cesium.Cartesian3.fromDegrees(...labelPoint, 850),
-                  label: {
-                    backgroundColor: Cesium.Color.fromCssColorString("#07110f").withAlpha(0.9),
-                    fillColor: Cesium.Color.fromCssColorString(area.overlaps ? "#f08d88" : "#ffc36b"),
-                    font: "600 9px Satoshi, sans-serif",
-                    horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
-                    outlineColor: Cesium.Color.fromCssColorString("#07110f"),
-                    outlineWidth: 2,
-                    pixelOffset: new Cesium.Cartesian2(0, -8),
-                    showBackground: true,
-                    style: Cesium.LabelStyle.FILL_AND_OUTLINE,
-                    text: area.overlaps ? "SLICK OVERLAP" : "PROTECTED AREA",
-                  },
-                }));
-              }
+            },
+            layers: [
+              { id: "background", type: "background", paint: { "background-color": "#050809" } },
+              { id: "esri", type: "raster", source: "esri" },
+            ],
+          },
+          center: focus,
+          zoom: 9,
+          attributionControl: false,
+          dragRotate: false,
+          pitchWithRotate: false,
+          touchPitch: false,
+        });
+        mapRef.current = map;
+
+        map.on("error", (event: maplibregl.ErrorEvent) => {
+          console.error("MapLibre error", event.error);
+        });
+
+        map.once("load", () => {
+          if (cancelled) return;
+
+          const bounds = new maplibregl.LngLatBounds(focus, focus);
+
+          map.addSource("protected", {
+            type: "geojson",
+            data: {
+              type: "FeatureCollection",
+              features: areas.flatMap((area) =>
+                areaRings(area)
+                  .filter((ring) => ring.length >= 4)
+                  .map((ring) =>
+                    polygonFeature(ring, {
+                      fillColor: area.overlaps ? "#f08d88" : "#ffc36b",
+                      fillOpacity: area.overlaps ? 0.22 : 0.12,
+                      outlineColor: area.overlaps ? "#f08d88" : "#ffc36b",
+                    }),
+                  ),
+              ),
+            },
+          });
+          map.addLayer({
+            id: "protected-fill",
+            type: "fill",
+            source: "protected",
+            paint: { "fill-color": ["get", "fillColor"], "fill-opacity": ["get", "fillOpacity"] },
+          });
+          map.addLayer({
+            id: "protected-outline",
+            type: "line",
+            source: "protected",
+            paint: { "line-color": ["get", "outlineColor"], "line-opacity": 0.9, "line-width": 1.5 },
+          });
+
+          areas.forEach((area) => {
+            const rings = areaRings(area).filter((ring) => ring.length >= 4);
+            rings.forEach((ring) => ring.forEach((point) => bounds.extend(point)));
+            const labelPoint = rings[0] && centerOf(rings[0]);
+            if (labelPoint) {
+              const marker = makeLabelMarker(
+                area.overlaps ? "SLICK OVERLAP" : "PROTECTED AREA",
+                area.overlaps ? "rose" : "amber",
+              );
+              marker.setLngLat(labelPoint).addTo(map);
+              markersRef.current.push(marker);
             }
           });
-        });
 
-        slickPolygons.forEach((ring, index) => {
-          if (ring.length < 4) return;
-          boundsPoints.push(...ring.map(([longitude, latitude]) => Cesium.Cartesian3.fromDegrees(longitude, latitude, 30)));
-          entities.push(viewer.entities.add({
-            name: `Detected slick ${index + 1}`,
-            polygon: {
-              hierarchy: new Cesium.PolygonHierarchy(Cesium.Cartesian3.fromDegreesArray(degreesArray(ring))),
-              height: 30,
-              material: Cesium.Color.fromCssColorString("#080909").withAlpha(0.88),
-              outline: true,
-              outlineColor: Cesium.Color.fromCssColorString("#f08d88").withAlpha(1),
+          map.addSource("slick", {
+            type: "geojson",
+            data: {
+              type: "FeatureCollection",
+              features: slickPolygons.filter((ring) => ring.length >= 4).map((ring) => polygonFeature(ring, {})),
             },
-          }));
-        });
-
-        const shownHotspots = significantHotspots(fishingHotspots);
-        if (shownHotspots.length > 0) {
-          const maxHours = Math.max(...fishingHotspots.map((cell) => cell.hours));
-          const heatImage = heatTexture(FISHING_HEAT_COLOR);
-          shownHotspots.forEach((cell) => {
-            const weight = maxHours > 0 ? cell.hours / maxHours : 0;
-            const west = cell.lon - FISHING_HEAT_RADIUS_DEG;
-            const south = cell.lat - FISHING_HEAT_RADIUS_DEG;
-            const east = cell.lon + FISHING_HEAT_RADIUS_DEG;
-            const north = cell.lat + FISHING_HEAT_RADIUS_DEG;
-            boundsPoints.push(
-              Cesium.Cartesian3.fromDegrees(west, south, 0),
-              Cesium.Cartesian3.fromDegrees(east, north, 0),
-            );
-            entities.push(viewer.entities.add({
-              name: `Fishing effort ${cell.hours.toFixed(0)} h`,
-              position: Cesium.Cartesian3.fromDegrees(cell.lon, cell.lat, 0),
-              billboard: {
-                image: heatImage,
-                scale: 0.6 + weight * 0.9,
-                sizeInMeters: false,
-                verticalOrigin: Cesium.VerticalOrigin.CENTER,
-                horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
-                disableDepthTestDistance: Number.POSITIVE_INFINITY,
-              },
-            }));
           });
-        }
+          map.addLayer({
+            id: "slick-fill",
+            type: "fill",
+            source: "slick",
+            paint: { "fill-color": "#080909", "fill-opacity": 0.88 },
+          });
+          map.addLayer({
+            id: "slick-outline",
+            type: "line",
+            source: "slick",
+            paint: { "line-color": "#f08d88", "line-opacity": 1, "line-width": 1.5 },
+          });
+          slickPolygons.forEach((ring) => {
+            if (ring.length < 4) return;
+            ring.forEach((point) => bounds.extend(point));
+          });
 
-        entities.push(viewer.entities.add({
-          name: "Incident focus",
-          position: Cesium.Cartesian3.fromDegrees(...focus, 700),
-          point: {
-            color: Cesium.Color.fromCssColorString("#c7f36b"),
-            outlineColor: Cesium.Color.fromCssColorString("#07110f"),
-            outlineWidth: 3,
-            pixelSize: 7,
-          },
-        }));
+          const shownHotspots = significantHotspots(fishingHotspots);
+          if (shownHotspots.length > 0) {
+            const maxHours = Math.max(...fishingHotspots.map((cell) => cell.hours));
+            const heatImage = heatTexture(FISHING_HEAT_COLOR);
+            map.addSource("fishing", {
+              type: "geojson",
+              data: {
+                type: "FeatureCollection",
+                features: shownHotspots.map((cell) => ({
+                  type: "Feature",
+                  properties: {
+                    scale: 0.6 + (maxHours > 0 ? cell.hours / maxHours : 0) * 0.9,
+                  },
+                  geometry: { type: "Point", coordinates: [cell.lon, cell.lat] },
+                })),
+              },
+            });
+            if (!map.hasImage("heat")) map.addImage("heat", heatImage);
+            map.addLayer({
+              id: "fishing-heat",
+              type: "symbol",
+              source: "fishing",
+              layout: {
+                "icon-image": "heat",
+                "icon-size": ["get", "scale"],
+                "icon-allow-overlap": true,
+              },
+            });
+            shownHotspots.forEach((cell) => {
+              bounds.extend([cell.lon - FISHING_HEAT_RADIUS_DEG, cell.lat - FISHING_HEAT_RADIUS_DEG]);
+              bounds.extend([cell.lon + FISHING_HEAT_RADIUS_DEG, cell.lat + FISHING_HEAT_RADIUS_DEG]);
+            });
+          }
 
-        const bounds = Cesium.BoundingSphere.fromPoints(boundsPoints);
-        viewer.camera.flyToBoundingSphere(bounds, {
-          offset: new Cesium.HeadingPitchRange(
-            Cesium.Math.toRadians(0),
-            Cesium.Math.toRadians(-90),
-            Math.max(bounds.radius * 2.8, 12000),
-          ),
-          duration: 0.9,
-          easingFunction: Cesium.EasingFunction.QUADRATIC_IN_OUT,
+          const focusMarker = makeFocusMarker();
+          focusMarker.setLngLat(focus).addTo(map);
+          markersRef.current.push(focusMarker);
+
+          map.fitBounds(bounds, { padding: 72, maxZoom: 15, duration: 900 });
+
+          if (!cancelled) setStatus("ready");
         });
-
-        if (!cancelled) setStatus("ready");
       } catch (error) {
         console.error("Failed to initialize priority overlay", error);
         if (!cancelled) setStatus("error");
       }
     }
 
-    // Below the fold: don't pay for Cesium + a second WebGL context until it's near view.
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      void initialize();
-    }, { rootMargin: "400px" });
+    // Below the fold: don't pay for a second WebGL context until it's near view.
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        initialize();
+      },
+      { rootMargin: "400px" },
+    );
     if (containerRef.current) observer.observe(containerRef.current);
 
     return () => {
       cancelled = true;
       observer.disconnect();
-      viewerRef.current?.destroy();
-      viewerRef.current = null;
+      markersRef.current.forEach((marker) => marker.remove());
+      markersRef.current = [];
+      mapRef.current?.remove();
+      mapRef.current = null;
     };
   }, [areas, focus, slickPolygons, fishingHotspots]);
 
@@ -261,7 +300,7 @@ export function PriorityOverlay({ areas, focus, slickPolygons, fishingHotspots =
       <div className="priority-map-host" ref={containerRef} data-status={status} />
       {status !== "ready" && (
         <div className="priority-map-status">
-          <span />{status === "loading" ? "INITIALIZING PRIORITY OVERLAY" : "OVERLAY UNAVAILABLE"}
+          <span />{status === "loading" ? "LOADING PRIORITY OVERLAY" : "OVERLAY UNAVAILABLE"}
         </div>
       )}
       <div className="priority-map-heading">
