@@ -20,6 +20,7 @@ if str(REPOSITORY_ROOT) not in sys.path:
 from backend.api.routes import demo_scenes, health, incidents, response, results
 from backend.api.security import api_key_middleware
 from backend.config import INCIDENT_ROOT
+from backend.services.demo_seed import seed_demo_incidents
 from backend.services.incident_store import IncidentStore
 from backend.services.pipeline_runner import PipelineOrchestrator
 
@@ -27,6 +28,10 @@ from backend.services.pipeline_runner import PipelineOrchestrator
 def create_app(storage_root: str | Path | None = None) -> FastAPI:
     root = Path(storage_root or INCIDENT_ROOT)
     store = IncidentStore(root)
+    if storage_root is None:
+        # Only the real default store gets seeded — tests always pass an
+        # explicit tmp_path and expect a clean, unregistered store.
+        seed_demo_incidents(store)
     orchestrator = PipelineOrchestrator(store)
 
     @asynccontextmanager

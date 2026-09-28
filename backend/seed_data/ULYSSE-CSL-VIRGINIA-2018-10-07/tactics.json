@@ -1,0 +1,33 @@
+{
+  "location": {
+    "longitude": 9.24587,
+    "latitude": 43.3419
+  },
+  "at_time": "2018-10-08T17:21:45+00:00",
+  "conditions": {
+    "wind_speed_ms": 4.214,
+    "wave_height_m": 0.348,
+    "current_speed_ms": 0.054
+  },
+  "tactics": [
+    {
+      "tactic": "mechanical_recovery",
+      "confidence": "meets threshold",
+      "source": "NOAA ORR 'Characteristics of Response Strategies'; ITOPF TIP 5 (boom containment)"
+    },
+    {
+      "tactic": "dispersant",
+      "confidence": "marginal",
+      "source": "ITOPF TIP 4 (dispersants); NOAA ORR 'Characteristics of Response Strategies' (oil viscosity unknown, not checked)"
+    },
+    {
+      "tactic": "natural_attenuation",
+      "confidence": "not recommended",
+      "source": "ITOPF TIP 2 (weathering) (too slow to rely on for short-term response)"
+    }
+  ],
+  "coordinating_authority": null,
+  "gaps": [
+    "coordinating_authority: slick is outside Indian waters, no ICG region applies"
+  ]
+}

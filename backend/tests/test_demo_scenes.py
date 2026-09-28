@@ -43,7 +43,7 @@ def test_catalog_serves_both_scenes(tmp_path):
 
     assert response.status_code == 200
     scenes = response.json()["scenes"]
-    assert [scene["id"] for scene in scenes] == [GRANDE, ULYSSE]
+    assert [scene["id"] for scene in scenes] == [ULYSSE, GRANDE]
     for scene in scenes:
         backend = scene["backend"]
         assert backend["sarProductAvailable"] is True and backend["quicklookAvailable"] is True
@@ -85,7 +85,7 @@ def test_registered_run_replaces_drawn_slick_with_pipeline_output(tmp_path):
     app = create_app(tmp_path)
     incident_id = _register_fake_run(app)
 
-    scene = TestClient(app).get("/api/v1/demo-scenes").json()["scenes"][-1]
+    scene = TestClient(app).get("/api/v1/demo-scenes").json()["scenes"][0]
 
     pipeline = scene["pipeline"]
     assert pipeline["incidentId"] == incident_id
@@ -110,6 +110,6 @@ def test_hindcast_frames_are_served_when_present(tmp_path):
     }
     (app.state.incident_store.incident_dir(incident_id) / "hindcast.json").write_text(json.dumps(hindcast))
 
-    served = TestClient(app).get("/api/v1/demo-scenes").json()["scenes"][-1]["pipeline"]["hindcast"]
+    served = TestClient(app).get("/api/v1/demo-scenes").json()["scenes"][0]["pipeline"]["hindcast"]
     assert [f["hours"] for f in served["frames"]] == [-2, 0]
     assert served["reconnection"]["median_gap_km"] == 10.0
