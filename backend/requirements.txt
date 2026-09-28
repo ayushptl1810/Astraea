@@ -87,6 +87,7 @@ pyparsing==3.3.3
 pyproj==3.8.0
 pyshp==3.1.6
 pystac==1.15.2
+pystac-client==0.9.0
 pystac-core==1.15.2
 pystac-ext-classification==2.0.1
 pystac-ext-datacube==2.2.1
