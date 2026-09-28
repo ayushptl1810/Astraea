@@ -1,9 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function SiteNav() {
   return (
     <header className="site-nav">
       <Link className="site-nav-brand" href="/">
+        <Image src="/media/logo.png" alt="" width={44} height={44} className="site-nav-logo" priority />
         Astraea
       </Link>
 

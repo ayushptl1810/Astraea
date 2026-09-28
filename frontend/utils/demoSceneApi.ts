@@ -65,8 +65,9 @@ export function fetchDemoScenes(signal?: AbortSignal): Promise<IncidentScene[]> 
 }
 
 async function loadDemoScenes(): Promise<IncidentScene[]> {
+  // Server sends Cache-Control (10s max-age) for this endpoint; let the
+  // browser honor it instead of forcing a full refetch on every reload.
   const response = await fetch(`${backendUrl()}/api/v1/demo-scenes`, {
-    cache: "no-store",
     headers: apiHeaders(),
   });
 

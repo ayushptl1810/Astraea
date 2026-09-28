@@ -207,7 +207,7 @@ def _pipeline(scene_id: str, store) -> dict | None:
     """Pipeline outputs for the incident registered under this scene id, if any."""
     if store is None:
         return None
-    record = next((r for r in store.list(limit=10_000) if r.get("label") == scene_id), None)
+    record = store.find_by_label(scene_id)
     if record is None:
         return None
     root = store.incident_dir(record["incident_id"])
@@ -315,7 +315,8 @@ def list_demo_scenes(store=None) -> list[dict]:
 
 
 def get_demo_scene(scene_id: str, store=None) -> dict | None:
-    return next((scene for scene in list_demo_scenes(store) if scene["id"] == scene_id), None)
+    scene = next((scene for scene in _SCENES if scene["id"] == scene_id and not scene.get("hidden")), None)
+    return _scene_with_status(scene, store) if scene is not None else None
 
 
 def quicklook_path(scene_id: str) -> Path | None:

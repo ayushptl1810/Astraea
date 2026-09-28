@@ -33,6 +33,7 @@ class IncidentStore:
     def __init__(self, root: str | Path):
         self.root = Path(root).expanduser().resolve()
         self.root.mkdir(parents=True, exist_ok=True)
+        self._list_cache: list[dict] | None = None
 
     def _validate_id(self, incident_id: str) -> None:
         if not INCIDENT_ID.fullmatch(incident_id):
@@ -60,6 +61,7 @@ class IncidentStore:
             "error": None,
         }
         self._write_record(path, record)
+        self._list_cache = None
         return record
 
     def get(self, incident_id: str) -> dict:
@@ -73,6 +75,7 @@ class IncidentStore:
         record.update(changes)
         record["updated_at"] = _now()
         self._write_record(path, record)
+        self._list_cache = None
         return record
 
     def update_stage(self, incident_id: str, stage: str, status: str) -> dict:
@@ -108,12 +111,18 @@ class IncidentStore:
         return self.update(incident_id, artifacts=artifacts)
 
     def list(self, limit: int = 100) -> list[dict]:
-        records = []
-        for path in self.root.iterdir():
-            if path.is_dir() and INCIDENT_ID.fullmatch(path.name) and (path / "incident.json").is_file():
-                records.append(self.get(path.name))
-        records.sort(key=lambda item: item["created_at"], reverse=True)
-        return records[:limit]
+        if self._list_cache is None:
+            records = []
+            for path in self.root.iterdir():
+                if path.is_dir() and INCIDENT_ID.fullmatch(path.name) and (path / "incident.json").is_file():
+                    records.append(self.get(path.name))
+            records.sort(key=lambda item: item["created_at"], reverse=True)
+            self._list_cache = records
+        return self._list_cache[:limit]
+
+    def find_by_label(self, label: str) -> dict | None:
+        """O(1)-ish lookup once the list cache is warm; avoids scanning every incident."""
+        return next((record for record in self.list(limit=10_000) if record.get("label") == label), None)
 
     @staticmethod
     def _write_record(path: Path, record: dict) -> None:
