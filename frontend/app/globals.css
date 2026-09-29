@@ -2752,3 +2752,37 @@ a {
   bottom: -100%;
   opacity: 0.8;
 }
+
+.route-loader {
+  position: fixed;
+  z-index: 999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(5, 8, 9, 0.72);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.route-loader[data-visible="true"] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.route-loader-spinner {
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid rgba(199, 243, 107, 0.2);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: route-loader-spin 0.7s linear infinite;
+}
+
+@keyframes route-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

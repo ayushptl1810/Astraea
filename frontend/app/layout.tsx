@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { NavigationLoaderProvider } from "@/components/NavigationLoader";
 import { SiteNav } from "@/components/SiteNav";
 import { WarmRoutes } from "@/components/WarmRoutes";
 
@@ -40,9 +41,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-full">
-        <SiteNav />
-        <WarmRoutes />
-        {children}
+        <NavigationLoaderProvider>
+          <SiteNav />
+          <WarmRoutes />
+          {children}
+        </NavigationLoaderProvider>
       </body>
     </html>
   );

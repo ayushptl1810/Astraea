@@ -1,0 +1,23 @@
+{
+  "location": {
+    "longitude": -5.68028,
+    "latitude": 46.04141
+  },
+  "at_time": "2019-03-13T18:12:47+00:00",
+  "conditions": {
+    "wind_speed_ms": 11.873,
+    "wave_height_m": 5.977,
+    "current_speed_ms": 0.108
+  },
+  "tactics": [
+    {
+      "tactic": "natural_attenuation",
+      "confidence": "not recommended",
+      "source": "ITOPF TIP 2 (weathering) (too slow to rely on for short-term response)"
+    }
+  ],
+  "coordinating_authority": null,
+  "gaps": [
+    "coordinating_authority: slick is outside Indian waters, no ICG region applies"
+  ]
+}

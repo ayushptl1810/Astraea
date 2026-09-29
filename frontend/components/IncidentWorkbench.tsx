@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useState, type ChangeEvent } from "react";
 
 import { IncidentMap } from "@/components/IncidentMap";
+import { useNavigationLoader } from "@/components/NavigationLoader";
 import { DEFAULT_DEMO_SCENE_ID, fetchDemoScenes } from "@/utils/demoSceneApi";
 import type { IncidentScene } from "@/utils/incidentTypes";
 import {
@@ -60,21 +61,26 @@ export function IncidentWorkbench() {
     vessels: true,
   });
   const scene = scenes.find((candidate) => candidate.id === sceneId) ?? scenes[0];
+  const { start, finish } = useNavigationLoader();
 
   useEffect(() => {
+    start();
     const controller = new AbortController();
     fetchDemoScenes(controller.signal)
       .then((loadedScenes) => {
         setScenes(loadedScenes);
         setSceneId((current) => current || loadedScenes.find((scene) => scene.id === DEFAULT_DEMO_SCENE_ID)?.id || loadedScenes[0].id);
         setBackendState("ready");
+        finish();
       })
       .catch((error: unknown) => {
         if (error instanceof DOMException && error.name === "AbortError") return;
         setBackendError(error instanceof Error ? error.message : "Unable to reach the backend scene catalog.");
         setBackendState("error");
+        finish();
       });
     return () => controller.abort();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -111,7 +117,13 @@ export function IncidentWorkbench() {
     setIsPlaying(true);
   };
 
-  if (backendState !== "ready" || !scene) {
+  if (backendState === "loading" || !scene) {
+    // The global route spinner (NavigationLoader) covers this; no need for
+    // a second "waiting for backend" state to flash underneath it.
+    return null;
+  }
+
+  if (backendState !== "ready") {
     return (
       <main className="workbench-page workbench-page--backend-gate">
         <div className="workbench-topbar">
@@ -119,10 +131,11 @@ export function IncidentWorkbench() {
           <span className="workbench-live-pill"><span /> BACKEND REQUIRED</span>
         </div>
         <section className="backend-gate-card">
-          <p className="workbench-kicker">INCIDENT API / {backendState === "loading" ? "CONNECTING" : "UNAVAILABLE"}</p>
-          <h1>{backendState === "loading" ? "Loading the evidence catalog." : "Connect the backend to continue."}</h1>
-          <p>{backendState === "loading" ? "The replay is waiting for the backend-owned scene and SAR catalog." : "The frontend does not carry a fallback scene. Start the FastAPI service, then reload this page."}</p>
-          {backendState === "error" && <><code>cd backend &amp;&amp; uvicorn main:app --reload</code><small>{backendError}</small></>}
+          <p className="workbench-kicker">INCIDENT API / UNAVAILABLE</p>
+          <h1>Connect the backend to continue.</h1>
+          <p>The frontend does not carry a fallback scene. Start the FastAPI service, then reload this page.</p>
+          <code>cd backend &amp;&amp; uvicorn main:app --reload</code>
+          <small>{backendError}</small>
         </section>
       </main>
     );

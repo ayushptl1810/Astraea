@@ -15,7 +15,15 @@ from pathlib import Path
 from backend.services.incident_store import STAGES, IncidentStore
 
 SEED_ROOT = Path(__file__).resolve().parent.parent / "seed_data"
-ARTIFACTS = ("stage1.geojson", "hindcast.json", "attribution.json", "priority.json", "tactics.json", "forecast")
+ARTIFACTS = (
+    "stage1.geojson",
+    "hindcast.json",
+    "attribution.json",
+    "priority.json",
+    "tactics.json",
+    "forecast",
+    "evidence",
+)
 
 
 def seed_demo_incidents(store: IncidentStore) -> None:

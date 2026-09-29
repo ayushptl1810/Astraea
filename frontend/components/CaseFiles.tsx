@@ -8,6 +8,7 @@ import {
   fetchIncidentPdf,
   fetchIncidentJson,
 } from "@/utils/demoSceneApi";
+import { useNavigationLoader } from "@/components/NavigationLoader";
 import { PriorityOverlay } from "@/components/PriorityOverlay";
 import type { FishingHotspot, IncidentScene, PriorityArea, Tactics } from "@/utils/incidentTypes";
 
@@ -48,21 +49,30 @@ export function CaseFiles() {
   const [downloadState, setDownloadState] = useState<"idle" | "downloading" | "error">("idle");
   const [downloadError, setDownloadError] = useState("");
 
+  const { start, finish } = useNavigationLoader();
+
   useEffect(() => {
+    start();
     const controller = new AbortController();
     fetchDemoScenes(controller.signal)
       .then((scenes) => {
         const withRuns = scenes.filter((candidate) => candidate.pipeline);
         setCases(withRuns);
-        if (withRuns.length === 0) setState("empty");
-        else setSelectedId(withRuns.find((candidate) => candidate.id === DEFAULT_DEMO_SCENE_ID)?.id ?? withRuns[0].id);
+        if (withRuns.length === 0) {
+          setState("empty");
+          finish();
+        } else {
+          setSelectedId(withRuns.find((candidate) => candidate.id === DEFAULT_DEMO_SCENE_ID)?.id ?? withRuns[0].id);
+        }
       })
       .catch((reason: unknown) => {
         if (reason instanceof DOMException && reason.name === "AbortError") return;
         setError(reason instanceof Error ? reason.message : "Unable to reach the backend.");
         setState("error");
+        finish();
       });
     return () => controller.abort();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -78,20 +88,29 @@ export function CaseFiles() {
       ]);
       setData({ scene, evidence, priority, tactics });
       setState("ready");
+      finish();
     })().catch((reason: unknown) => {
       if (reason instanceof DOMException && reason.name === "AbortError") return;
       setError(reason instanceof Error ? reason.message : "Unable to reach the backend.");
       setState("error");
+      finish();
     });
     return () => controller.abort();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cases, selectedId]);
+
+  if (state === "loading") {
+    // The global route spinner (NavigationLoader) covers this; no need for
+    // a second "waiting for backend" state to flash underneath it.
+    return null;
+  }
 
   if (state !== "ready" || !data) {
     return (
       <main className="workbench-page workbench-page--backend-gate">
         <section className="backend-gate-card">
-          <p className="workbench-kicker">CASE FILES / {state === "loading" ? "CONNECTING" : state === "empty" ? "NO RUN" : "UNAVAILABLE"}</p>
-          <h1>{state === "loading" ? "Loading the case file." : state === "empty" ? "No pipeline run is registered yet." : "Connect the backend to continue."}</h1>
+          <p className="workbench-kicker">CASE FILES / {state === "empty" ? "NO RUN" : "UNAVAILABLE"}</p>
+          <h1>{state === "empty" ? "No pipeline run is registered yet." : "Connect the backend to continue."}</h1>
           {state === "error" && <><code>venv/bin/uvicorn backend.main:app --reload</code><small>{error}</small></>}
         </section>
       </main>

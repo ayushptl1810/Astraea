@@ -1,0 +1,307 @@
+{
+  "priority": "high",
+  "drivers": [
+    "8 IUCN-threatened species recorded nearby",
+    "2292 fishing hours in the last year"
+  ],
+  "nearest_protected_area": null,
+  "overlapping_protected_areas": [],
+  "species": {
+    "species_recorded": 77,
+    "threatened_count": 8,
+    "threatened": [
+      {
+        "name": "Carcharhinus longimanus",
+        "category": "CR",
+        "class": "Elasmobranchii",
+        "records": 1
+      },
+      {
+        "name": "Balaenoptera borealis",
+        "category": "EN",
+        "class": "Mammalia",
+        "records": 1
+      },
+      {
+        "name": "Trachurus trachurus",
+        "category": "VU",
+        "class": "Teleostei",
+        "records": 48
+      },
+      {
+        "name": "Balaenoptera physalus",
+        "category": "VU",
+        "class": "Mammalia",
+        "records": 10
+      },
+      {
+        "name": "Mola mola",
+        "category": "VU",
+        "class": "Teleostei",
+        "records": 2
+      },
+      {
+        "name": "Rissa tridactyla",
+        "category": "VU",
+        "class": "Aves",
+        "records": 2
+      },
+      {
+        "name": "Physeter macrocephalus",
+        "category": "VU",
+        "class": "Mammalia",
+        "records": 1
+      },
+      {
+        "name": "Dermochelys coriacea",
+        "category": "VU",
+        "class": null,
+        "records": 1
+      }
+    ]
+  },
+  "fishing": {
+    "fishing_hours": 2292.1,
+    "vessels": 1159,
+    "top_flags": [
+      {
+        "flag": "ESP",
+        "hours": 2098.4,
+        "vessels": 1065
+      },
+      {
+        "flag": "FRA",
+        "hours": 129.8,
+        "vessels": 77
+      },
+      {
+        "flag": "IRL",
+        "hours": 42.9,
+        "vessels": 14
+      },
+      {
+        "flag": "USA",
+        "hours": 21.0,
+        "vessels": 3
+      }
+    ],
+    "hotspots": [
+      {
+        "lat": 46.1,
+        "lon": -6.0,
+        "hours": 190.5
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.5,
+        "hours": 172.4
+      },
+      {
+        "lat": 46.2,
+        "lon": -6.0,
+        "hours": 172.0
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.9,
+        "hours": 129.5
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.4,
+        "hours": 125.3
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.9,
+        "hours": 117.3
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.6,
+        "hours": 115.2
+      },
+      {
+        "lat": 46.1,
+        "lon": -5.4,
+        "hours": 75.7
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.8,
+        "hours": 70.0
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.4,
+        "hours": 69.2
+      },
+      {
+        "lat": 46.1,
+        "lon": -5.5,
+        "hours": 65.5
+      },
+      {
+        "lat": 46.3,
+        "lon": -6.0,
+        "hours": 59.3
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.6,
+        "hours": 57.3
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.4,
+        "hours": 56.1
+      },
+      {
+        "lat": 46.1,
+        "lon": -5.9,
+        "hours": 49.6
+      },
+      {
+        "lat": 46.0,
+        "lon": -6.0,
+        "hours": 48.8
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.7,
+        "hours": 46.7
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.5,
+        "hours": 42.5
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.5,
+        "hours": 41.6
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.7,
+        "hours": 38.9
+      },
+      {
+        "lat": 45.9,
+        "lon": -6.0,
+        "hours": 38.1
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.8,
+        "hours": 34.4
+      },
+      {
+        "lat": 45.8,
+        "lon": -5.7,
+        "hours": 31.2
+      },
+      {
+        "lat": 46.3,
+        "lon": -5.3,
+        "hours": 30.9
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.9,
+        "hours": 28.6
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.8,
+        "hours": 28.2
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.9,
+        "hours": 27.8
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.7,
+        "hours": 27.2
+      },
+      {
+        "lat": 45.8,
+        "lon": -5.6,
+        "hours": 20.6
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.6,
+        "hours": 18.9
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.5,
+        "hours": 17.1
+      },
+      {
+        "lat": 46.2,
+        "lon": -5.3,
+        "hours": 16.7
+      },
+      {
+        "lat": 46.1,
+        "lon": -5.6,
+        "hours": 16.6
+      },
+      {
+        "lat": 45.8,
+        "lon": -6.0,
+        "hours": 15.7
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.6,
+        "hours": 15.5
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.8,
+        "hours": 15.1
+      },
+      {
+        "lat": 46.0,
+        "lon": -5.3,
+        "hours": 14.7
+      },
+      {
+        "lat": 46.1,
+        "lon": -5.3,
+        "hours": 14.5
+      },
+      {
+        "lat": 45.8,
+        "lon": -5.8,
+        "hours": 14.2
+      },
+      {
+        "lat": 45.9,
+        "lon": -5.4,
+        "hours": 13.6
+      }
+    ],
+    "window": "2025-09-22/2026-09-22"
+  },
+  "protected_areas": [],
+  "gaps": [
+    "protected_areas: RuntimeError: Overpass unavailable: The read operation timed out"
+  ],
+  "sources": {
+    "protected_areas": "OpenStreetMap (Overpass)",
+    "species": "OBIS (IUCN red-list categories)",
+    "fishing": "Global Fishing Watch apparent fishing effort (economic proxy)"
+  },
+  "bbox": [
+    -6.0322,
+    45.7371,
+    -5.3206,
+    46.3592
+  ]
+}
