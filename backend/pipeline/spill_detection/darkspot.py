@@ -34,6 +34,8 @@ SMOOTH_M = 100.0  # speckle smoothing length
 MIN_AREA_KM2 = 0.2
 MIN_CONTRAST_DB = 4.0  # median damping inside the candidate
 MIN_EDGE_DB = 1.5  # anomaly step across the boundary (sharpness)
+SHELTER_M = 2000.0  # ring around a candidate inspected for land
+MAX_SHELTER_FRAC = 0.15  # more land/no-data than this in the ring = sheltered water (harbours, lees), not a slick
 
 
 def _anomaly(vv_db: np.ndarray, valid: np.ndarray, res_m: float) -> np.ndarray:
@@ -47,8 +49,27 @@ def _anomaly(vv_db: np.ndarray, valid: np.ndarray, res_m: float) -> np.ndarray:
     return sm - bg[: sm.shape[0], : sm.shape[1]]
 
 
-def detect(vv_db: np.ndarray, valid: np.ndarray, res_m: float) -> tuple[np.ndarray, list[dict[str, Any]]]:
-    """Return (accepted mask, every candidate with its measurements and verdict)."""
+def _shelter_fraction(labels: np.ndarray, valid: np.ndarray, core: tuple, label: int, res_m: float) -> float:
+    """Share of the SHELTER_M ring around a candidate that is land or no-data.
+
+    Calm, enclosed water (harbours behind breakwaters, coastal lees) is dark in SAR without any oil.
+    An open-water slick, even a coastal one, is not enclosed, so its ring is mostly sea.
+    """
+    pad = max(1, int(SHELTER_M / res_m))
+    window = tuple(slice(max(s.start - pad, 0), s.stop + pad) for s in core)
+    blob = labels[window] == label
+    ring = (ndimage.distance_transform_edt(~blob) <= pad) & ~blob
+    return float((ring & ~valid[window]).sum() / max(int(ring.sum()), 1))
+
+
+def detect(
+    vv_db: np.ndarray, valid: np.ndarray, res_m: float, exclude: np.ndarray | None = None
+) -> tuple[np.ndarray, list[dict[str, Any]]]:
+    """Return (accepted mask, every candidate with its measurements and verdict).
+
+    ``exclude`` marks pixels next to mapped harbour structures (see harbours.py); a candidate
+    touching it is rejected as ``near_harbour_structure``.
+    """
     if not valid.any():
         return np.zeros(vv_db.shape, bool), []
     anomaly = _anomaly(vv_db, valid, res_m)
@@ -62,6 +83,7 @@ def detect(vv_db: np.ndarray, valid: np.ndarray, res_m: float) -> tuple[np.ndarr
     for label, sl in enumerate(ndimage.find_objects(labels), start=1):
         if sl is None:
             continue
+        core = sl
         sl = tuple(slice(max(s.start - 4, 0), s.stop + 4) for s in sl)  # room for boundary rings
         m = labels[sl] == label
         area = float(m.sum() * px_km2)
@@ -81,7 +103,13 @@ def detect(vv_db: np.ndarray, valid: np.ndarray, res_m: float) -> tuple[np.ndarr
             reasons.append("soft_edge")
         if (ndimage.binary_dilation(m, iterations=2) & ~v).any():
             reasons.append("touches_no_data")
+        shelter = _shelter_fraction(labels, valid, core, label, res_m)
+        if shelter > MAX_SHELTER_FRAC:
+            reasons.append("sheltered_by_land")
+        if exclude is not None and (exclude[sl] & m).any():
+            reasons.append("near_harbour_structure")
         candidates.append({
+            "shelter_frac": round(shelter, 2),
             "seed": (int(ys[0] + sl[0].start), int(xs[0] + sl[1].start)),
             "area_km2": round(area, 3),
             "contrast_db": round(contrast, 2),

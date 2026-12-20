@@ -29,11 +29,14 @@ class LoadedModel:
 
 
 def load_model(device: str = "cpu") -> LoadedModel:
-    repo_id = os.environ["HF_REPO_ID"]
-    token = os.environ.get("HF_TOKEN")  # unset is fine for a public repo
-
-    config_path = hf_hub_download(repo_id, "config.json", token=token)
-    weights_path = hf_hub_download(repo_id, "model.safetensors", token=token)
+    source = os.environ["HF_REPO_ID"]  # a Hugging Face repo id, or a local folder holding the export
+    if pathlib.Path(source).is_dir():
+        config_path = pathlib.Path(source) / "config.json"
+        weights_path = pathlib.Path(source) / "model.safetensors"
+    else:
+        token = os.environ.get("HF_TOKEN")  # unset is fine for a public repo
+        config_path = hf_hub_download(source, "config.json", token=token)
+        weights_path = hf_hub_download(source, "model.safetensors", token=token)
     config = json.loads(pathlib.Path(config_path).read_text())
 
     model = smp.Unet(

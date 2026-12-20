@@ -5,7 +5,15 @@ import numpy as np
 from backend.pipeline.attribution.config import Config
 
 
-def rank(best: dict[int, dict], features: dict[int, dict], cfg: Config) -> tuple[list[dict], float]:
+def rank(
+    best: dict[int, dict], features: dict[int, dict], cfg: Config, chance_fit: float | None = None
+) -> tuple[list[dict], float]:
+    """``chance_fit`` is the best fit any vessel reaches against displaced copies of the slick.
+
+    In dense traffic some vessel always lines up with a small slick by coincidence, so the
+    "no listed vessel" hypothesis must beat that level, not a fixed constant.
+    """
+    null_fit = max(cfg.null_fit, chance_fit or 0.0)
     mmsis = list(best)
     if not mmsis:
         return [], 1.0
@@ -19,7 +27,7 @@ def rank(best: dict[int, dict], features: dict[int, dict], cfg: Config) -> tuple
     priors = np.array([sum(term.values()) for term in terms])
     # vessel prior mass split over N so crowds of irrelevant vessels can't drown out the null
     log_vessel = np.log((1 - cfg.null_prior) / len(mmsis)) + fits / cfg.tau + priors
-    log_null = np.log(cfg.null_prior) + cfg.null_fit / cfg.tau
+    log_null = np.log(cfg.null_prior) + null_fit / cfg.tau
     scores = np.append(log_vessel, log_null)
     probabilities = np.exp(scores - scores.max())
     probabilities /= probabilities.sum()

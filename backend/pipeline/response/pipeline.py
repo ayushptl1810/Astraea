@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import math
 import os
+import threading
 
 import pandas as pd
 import xarray as xr
@@ -14,6 +15,27 @@ from backend.pipeline.response.tactics import recommend
 
 NEAREST_WINDOW_DEG = 0.5  # fallback averaging window when the nearest cell is land-masked
 METOCEAN_PAD_DEG = 0.5
+METOCEAN_TIMEOUT_S = 180  # ERA5 queue can stall for hours; fail into a gap instead of hanging
+
+
+def _within(seconds: float, function, *args):
+    """Run ``function`` but give up after ``seconds`` (the stuck request keeps running in a daemon thread)."""
+    box: dict = {}
+
+    def target() -> None:
+        try:
+            box["value"] = function(*args)
+        except BaseException as error:  # re-raised in the caller below
+            box["error"] = error
+
+    worker = threading.Thread(target=target, daemon=True)
+    worker.start()
+    worker.join(seconds)
+    if worker.is_alive():
+        raise TimeoutError(f"{function.__name__} still queued after {seconds:.0f}s")
+    if "error" in box:
+        raise box["error"]
+    return box["value"]
 
 
 def _window_mean(field: xr.DataArray, longitude: float, latitude: float) -> float:
@@ -128,6 +150,27 @@ def _cross_border_points(incident_dir: str, centroid) -> list[tuple[float, float
     return points
 
 
+def _covering(cache_dir: str, at_time, kind: str, point) -> str | None:
+    """A cached ``<time>_*_<kind>.nc`` (e.g. from Stage 2) whose grid and times already cover the slick."""
+    import glob
+
+    import xarray as xr
+
+    for path in sorted(glob.glob(os.path.join(cache_dir, f"{at_time:%Y%m%dT%H%M%S}_*_{kind}.nc"))):
+        try:
+            with xr.open_dataset(path) as ds:
+                inside = (
+                    float(ds.longitude.min()) <= point.x <= float(ds.longitude.max())
+                    and float(ds.latitude.min()) <= point.y <= float(ds.latitude.max())
+                    and pd.Timestamp(ds.time.min().values) <= at_time.tz_localize(None) <= pd.Timestamp(ds.time.max().values)
+                )
+        except Exception:
+            continue
+        if inside:
+            return path
+    return None
+
+
 def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None = None) -> dict:
     """USP 5 for one incident: sea state at the slick, viable tactics, ICG authority.
 
@@ -165,9 +208,11 @@ def respond(incident_dir: str, cache_dir: str, oil_viscosity_cst: float | None =
         )
         t_start = detection_time - pd.Timedelta(days=1)
         os.makedirs(cache_dir, exist_ok=True)
-        wind = fetch_wind(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_wind.nc"))
-        current = fetch_currents(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_cur.nc"))
-        waves = fetch_waves(bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_waves.nc"))
+        wind_path = os.path.join(cache_dir, f"{incident_id}_wind.nc")
+        current_path = os.path.join(cache_dir, f"{incident_id}_cur.nc")
+        wind = _within(METOCEAN_TIMEOUT_S, fetch_wind, bbox, t_start, detection_time, _covering(cache_dir, detection_time, "wind", centroid) or wind_path)
+        current = _within(METOCEAN_TIMEOUT_S, fetch_currents, bbox, t_start, detection_time, _covering(cache_dir, detection_time, "cur", centroid) or current_path)
+        waves = _within(METOCEAN_TIMEOUT_S, fetch_waves, bbox, t_start, detection_time, os.path.join(cache_dir, f"{incident_id}_waves.nc"))
         conditions = sample_conditions(wind, waves, current, centroid.x, centroid.y, detection_time)
         tactics = recommend(**conditions, oil_viscosity_cst=oil_viscosity_cst)
     except Exception as error:  # surfaced in gaps, never silent

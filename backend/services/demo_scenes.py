@@ -15,6 +15,8 @@ from shapely.geometry import shape
 
 from backend.config import SCENE_ROOT
 
+SEED_ROOT = Path(__file__).resolve().parent.parent / "seed_data"
+
 
 def _vessel(
     vessel_id: str,
@@ -86,6 +88,53 @@ _virginia_vessel = _vessel(
     "9289568",
     "Container ship",
     [_ulysse_focus, [9.477, 43.249], [9.475, 43.25]],
+)
+
+
+def _ais_vessel(vessel_id, mmsi, imo, vessel_type, path, posterior, label, *, selected=False):
+    """A vessel drawn from real NOAA AIS; ``posterior`` is the attribution result, not an assumption."""
+    return {
+        "id": vessel_id,
+        "mmsi": mmsi,
+        "imo": imo,
+        "type": vessel_type,
+        "selected": selected,
+        "posterior": posterior,
+        "label": label,
+        "releasePoint": path[-1] if path else [0, 0],
+        "releaseWindow": None,
+        "path": path,
+    }
+
+
+_hb_focus = [-117.981, 33.621]  # detected slick centroid; the pipeline break is not published as a point
+_hb_rotterdam = _ais_vessel(
+    "ROTTERDAM EXPRESS",
+    "211335760",
+    "9193317",
+    "Container ship (boarded by USCG; at anchor)",
+    [[-118.1158, 33.6552], [-118.115, 33.6534], [-118.1147, 33.6533], [-118.1151, 33.6528], [-118.1147, 33.654], [-118.115, 33.6529]],
+    9.2e-08,
+    "investigated by USCG; ranked 169 of 947",
+    selected=True,
+)
+_hb_top = _ais_vessel(
+    "MMSI 338347197",
+    "338347197",
+    "not reported",
+    "Pleasure craft",
+    [[-118.1876, 33.7582], [-118.0635, 33.69], [-118.0203, 33.6498], [-117.9942, 33.6356], [-118.0735, 33.6898], [-118.1876, 33.7582]],
+    0.0020,
+    "round trip to the slick; ranked 21 of 947",
+)
+_hb_makai = _ais_vessel(
+    "MAKAI",
+    "367548450",
+    "not reported",
+    "Pleasure craft",
+    [[-117.8945, 33.601], [-117.9792, 33.6297], [-117.9902, 33.6329], [-117.934, 33.6039], [-117.8944, 33.601]],
+    0.0030,
+    "ranked 16 of 947",
 )
 
 
@@ -183,6 +232,62 @@ _SCENES = [
             "boundary": "SAR SAFE is present; historical AIS and pipeline result artifacts are not bundled.",
         },
     },
+    {
+        "id": "HUNTINGTON-BEACH-2021-10-03",
+        "realAis": True,
+        "name": "Huntington Beach pipeline spill",
+        "region": "San Pedro Bay / Pacific Ocean, California",
+        "source": "Copernicus Sentinel-1B + NOAA MarineCadastre AIS",
+        "sourceLabel": "NOAA Incident News",
+        "sourceUrl": "https://incidentnews.noaa.gov/incident/10361",
+        "sourceStatus": "ESA / COPERNICUS · NOAA AIS",
+        "image": "/api/v1/demo-scenes/HUNTINGTON-BEACH-2021-10-03/quicklook",
+        "imageAlt": "Sentinel-1B quick-look over San Pedro Bay, California",
+        "displayTime": "03 Oct 2021 · 01:49 UTC",
+        "eventTime": "01 Oct 2021 · 23:10 UTC",
+        "latitude": "33.6210° N",
+        "longitude": "117.9810° W",
+        "focus": _hb_focus,
+        "sourceArrivalHour": -26.7,
+        "slickPath": [_hb_focus],
+        "slickAreaKm2": 0.3,
+        "extentMetric": "0.3 km²",
+        "footprintLabel": "detected slick (Stage 1 dark-spot)",
+        "productId": "S1B_IW_GRDH_1SDV_20211003T014952_20211003T015017_028965_0374DA_22F7",
+        "stage1Status": "slick feature(s) accepted",
+        "stage1Candidates": 60,
+        "stage1Accepted": 1,
+        "vesselCount": 947,
+        "aisRecords": 1261149,
+        "aisEvidenceLabel": "real NOAA AIS, 1,239 vessels, 30 Sep to 3 Oct 2021",
+        "selectedVessel": _hb_rotterdam["id"],
+        "mmsi": _hb_rotterdam["mmsi"],
+        "imo": _hb_rotterdam["imo"],
+        "vesselType": _hb_rotterdam["type"],
+        "lastPing": "at anchor, 13 km west of the slick",
+        "context": "A subsea pipeline off Huntington Beach was displaced by earlier anchor strikes and leaked from about 4:10 p.m. PDT on 1 Oct 2021. Sentinel-1B imaged the slick at 01:49 UTC on 3 Oct.",
+        "limitation": "Real AIS, but the cause was a pipeline displaced by earlier anchor drags, not a vessel discharge, so the correct answer is no listed vessel. The anchor-drag ships (MSC Danit, Beijing) are not in this AIS window. The slick is small and traffic is dense, so many vessels fit it by chance (chance fit 0.91): the no-vessel hypothesis takes 80% and the best vessel 3%. Harbour lookalikes are rejected by an OSM breakwater filter. Sea state at detection: wind 4.7 m/s (ERA5), waves 0.86 m (CMEMS), current 0.05 m/s.",
+        "finding": {
+            "headline": "No listed vessel is the source.",
+            "cardLabel": "ATTRIBUTION RESULT",
+            "cardName": "None of 947 listed vessels",
+            "cardMeta": "no-vessel hypothesis 80% · best vessel 3%",
+            "cardFoot": "Rotterdam Express (boarded by USCG) ranks 169th",
+            "releaseLabel": "PIPELINE LEAK (APPROX. POSITION)",
+            "story": "The leak alarm sounded about 27H before this SAR pass. The cause was a displaced pipeline, so no vessel is traced to the release; the slick position stands in for the break.",
+        },
+        "motionDisclosure": "No hindcast: the pipeline break location is not published as a point, so the slick position stands in for it.",
+        "vessels": [_hb_rotterdam, _hb_top, _hb_makai],
+        "selectedVesselData": _hb_rotterdam,
+        "backend": {
+            "sarProduct": "S1B_IW_GRDH_1SDV_20211003T014952_20211003T015017_028965_0374DA_22F7.SAFE",
+            "aisArtifact": None,
+            "stage1Artifact": None,
+            "forecastArtifact": None,
+            "mode": "catalog-only",
+            "boundary": "SAR SAFE is present; historical AIS and pipeline result artifacts are not bundled.",
+        },
+    },
 ]
 
 
@@ -273,7 +378,7 @@ def _scene_with_status(scene: dict, store=None) -> dict:
     backend = record["backend"]
     sar_root = SCENE_ROOT / backend["sarProduct"]
     backend["sarProductAvailable"] = sar_root.is_dir()
-    backend["quicklookAvailable"] = (sar_root / "preview" / "quick-look.png").is_file()
+    backend["quicklookAvailable"] = _quicklook_file(record) is not None
     backend["aisAvailable"] = bool(backend["aisArtifact"] and (SCENE_ROOT / backend["aisArtifact"]).is_file())
     pipeline = _pipeline(record["id"], store)
     record["pipeline"] = pipeline
@@ -305,7 +410,11 @@ def _scene_with_status(scene: dict, store=None) -> dict:
             mode="pipeline",
             stage1Artifact="stage1.geojson",
             forecastArtifact="forecast/forecast.json" if pipeline["forecast"] else None,
-            boundary="Slick, forecast, priority and tactics are pipeline outputs on the real SAR scene; vessel AIS is a synthetic harness.",
+            boundary=(
+                "Slick, forecast, priority and tactics are pipeline outputs on the real SAR scene; vessel AIS is real NOAA data."
+                if scene.get("realAis")
+                else "Slick, forecast, priority and tactics are pipeline outputs on the real SAR scene; vessel AIS is a synthetic harness."
+            ),
         )
     return record
 
@@ -319,9 +428,17 @@ def get_demo_scene(scene_id: str, store=None) -> dict | None:
     return _scene_with_status(scene, store) if scene is not None else None
 
 
+def _quicklook_file(scene: dict) -> Path | None:
+    """Full local scene preview if downloaded, else the small copy bundled with the seed."""
+    for candidate in (
+        SCENE_ROOT / scene["backend"]["sarProduct"] / "preview" / "quick-look.png",
+        SEED_ROOT / scene["id"] / "quicklook.png",
+    ):
+        if candidate.is_file():
+            return candidate
+    return None
+
+
 def quicklook_path(scene_id: str) -> Path | None:
     scene = get_demo_scene(scene_id)
-    if scene is None:
-        return None
-    candidate = SCENE_ROOT / scene["backend"]["sarProduct"] / "preview" / "quick-look.png"
-    return candidate if candidate.is_file() else None
+    return None if scene is None else _quicklook_file(scene)

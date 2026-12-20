@@ -33,6 +33,7 @@ function displayHours(hours: number) {
 }
 
 function replayStory(scene: IncidentScene, hours: number) {
+  if (scene.finding) return scene.finding.story;
   if (hours < scene.sourceArrivalHour) {
     return `Trace backward from the spill: ${scene.selectedVessel} approaches the predicted release zone; the source event is ${displayHours(scene.sourceArrivalHour - hours)}H away.`;
   }
@@ -182,7 +183,7 @@ export function IncidentWorkbench() {
       <section className="workbench-output-band" aria-label="Case finding">
         <div className="workbench-output-copy">
           <p className="workbench-kicker">CASE FINDING</p>
-          <h2>{scene.selectedVessel} is the documented source vessel.</h2>
+          <h2>{scene.finding?.headline ?? `${scene.selectedVessel} is the documented source vessel.`}</h2>
           <p>{scene.context}</p>
           <div className="finding-statuses" aria-label="Evidence status">
             <span><i aria-hidden="true" /> SAR scene loaded</span>
@@ -198,11 +199,11 @@ export function IncidentWorkbench() {
           <div className="timeline-row timeline-row--active"><span className="timeline-dot" /><div><strong>Attribution boundary visible</strong><small>{scene.limitation}</small></div></div>
         </div>
         <div className="candidate-card candidate-card--output">
-          <div className="candidate-card-top"><span>DOCUMENTED SOURCE VESSEL</span><span>SAR + CONTEXT</span></div>
-          <div className="candidate-name">{scene.selectedVessel}</div>
-          <div className="candidate-meta">MMSI {scene.mmsi}&nbsp;&nbsp;·&nbsp;&nbsp;{scene.vesselType}</div>
+          <div className="candidate-card-top"><span>{scene.finding?.cardLabel ?? "DOCUMENTED SOURCE VESSEL"}</span><span>SAR + CONTEXT</span></div>
+          <div className="candidate-name">{scene.finding?.cardName ?? scene.selectedVessel}</div>
+          <div className="candidate-meta">{scene.finding?.cardMeta ?? <>MMSI {scene.mmsi}&nbsp;&nbsp;·&nbsp;&nbsp;{scene.vesselType}</>}</div>
           <div className="candidate-bar"><span style={{ width: "100%" }} /></div>
-          <div className="candidate-foot"><span>Evidence window</span><strong>{scene.lastPing}</strong></div>
+          <div className="candidate-foot"><span>{scene.finding ? "Context" : "Evidence window"}</span><strong>{scene.finding?.cardFoot ?? scene.lastPing}</strong></div>
           <div className="scene-selector-wrap scene-selector-wrap--card">
             <label htmlFor="incident-scene">CHOOSE A DOCUMENTED SCENE</label>
             <select id="incident-scene" className="scene-selector" value={scene.id} onChange={(event) => { setSceneId(event.target.value); setHours(0); setIsPlaying(false); }}>

@@ -1,0 +1,3852 @@
+# Evidence Packet — 20211003T014952_33.621_-117.981
+*Generated 2026-12-20T17:08:12.853162+00:00*
+
+> Investigative evidence packet, not proof of liability.
+
+## Regulatory framing
+- This packet is formatted as a causation-evidence exhibit for a claim under India's National Oil Spill Disaster Contingency Plan (NOS-DCP), the Merchant Shipping Act 1958 (implementing the Civil Liability Convention 1969/1992 and the 1992 Fund Convention), and MARPOL Annex I. It packages the detection, attribution, timeline, and uncertainty evidence a real claim requires to show a spill occurred and who caused it. It is not a legal filing, a liability determination, or an economic-loss valuation. Per port-level Oil Spill Contingency Plans issued under NOS-DCP, claims for compensation are prepared per the IOPC Funds Claims Manual and forwarded to the Director General of Shipping, Mumbai, with a copy to the local Coast Guard.
+
+## Detection
+- Detection time: 2021-10-03T01:49:52+00:00
+- Blobs detected: 1 (total 0.331 km²)
+- Source scene: backend/data/real_cases/huntington-beach-2021/sigma0.tif
+- Satellite pass ID: not on file
+- Confidence range: None
+
+## Attribution
+- Null hypothesis (none of these vessels): posterior 0.7978102852527402
+- MMSI 338222231 / IMO unknown (SALESMANSHIP): posterior 0.030145974094415592 — possible source
+  - fit 1.0 (precision 1.0, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367720740 / IMO IMO0000000 (VESPER): posterior 0.030145974094415592 — possible source
+  - fit 1.0 (precision 1.0, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367468470 / IMO unknown (ISLAND TIME): posterior 0.018284457555165848 — possible source
+  - fit 1.0 (precision 1.0, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.0, vessel type 0.0
+- MMSI 338353395 / IMO IMO0000000 (OASIS VI): posterior 0.009923843282520394 — possible source
+  - fit 0.888888888888889 (precision 0.8, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367321470 / IMO unknown (GAELFORCE): posterior 0.008843967565412133 — possible source
+  - fit 0.9473684210526316 (precision 0.9, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368006050 / IMO unknown (MALLIKA): posterior 0.008636966184073093 — possible source
+  - fit 0.8750000000000001 (precision 0.7777777777777778, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338345509 / IMO IMO0000000 (GRAY PEARL): posterior 0.007397134587856089 — possible source
+  - fit 0.859504132231405 (precision 0.8, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367727860 / IMO IMO0000000 (FOLLOWING SEA): posterior 0.005375832544483416 — possible source
+  - fit 0.8275862068965518 (precision 0.8, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338033594 / IMO IMO0000000 (TREASURE): posterior 0.0051621104752153195 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338353394 / IMO IMO0000000 (OASIS V): posterior 0.0051621104752153195 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338363417 / IMO IMO0000000 (WHAT WERE WE THINKIN): posterior 0.0051621104752153195 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338400079 / IMO IMO0000000 (BLACK GOLD): posterior 0.0051621104752153195 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 368210670 / IMO IMO0000000 (MARLIN MAGIN): posterior 0.0051621104752153195 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367770240 / IMO unknown (CLAUDE-II): posterior 0.004928034731228727 — possible source
+  - fit 0.888888888888889 (precision 0.8, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338182576 / IMO unknown (HEADS OR TAILS): posterior 0.004079813942511323 — possible source
+  - fit 0.8 (precision 0.6666666666666666, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367548450 / IMO unknown (MAKAI): posterior 0.0030418728761442662 — possible source
+  - fit 0.7706422018348624 (precision 0.7, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367623980 / IMO unknown (CORK'N OFF): posterior 0.0030418728761442662 — possible source
+  - fit 0.7706422018348624 (precision 0.7, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367676070 / IMO unknown (TUAMOTU): posterior 0.0025634281985396166 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368149710 / IMO IMO0000000 (SECOND WIND): posterior 0.0025634281985396166 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338125218 / IMO unknown (BIANCA): posterior 0.0020259756460544133 — possible source
+  - fit 0.8 (precision 0.6666666666666666, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338347197 / IMO IMO0000000 (338347197): posterior 0.002005254551830273 — possible source
+  - fit 0.7289719626168225 (precision 0.6, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338347057 / IMO IMO0000000 (ALEXANDRIA IV): posterior 0.0019714684236094154 — possible source
+  - fit 0.7272727272727273 (precision 0.5714285714285714, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338392038 / IMO IMO0000000 (ALLURE): posterior 0.0017313622526160255 — possible source
+  - fit 0.7142857142857143 (precision 0.5555555555555556, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338397875 / IMO IMO0000000 (FIN HUNTER II): posterior 0.0017313622526160255 — possible source
+  - fit 0.7142857142857143 (precision 0.5555555555555556, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367691660 / IMO unknown (BIBI): posterior 0.0014893787360831363 — possible source
+  - fit 0.7692307692307693 (precision 0.625, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367036960 / IMO unknown (MOJO): posterior 0.0014449528647848223 — possible source
+  - fit 0.6962025316455697 (precision 0.625, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338356245 / IMO unknown (EGBAR): posterior 0.0013351195219096302 — possible source
+  - fit 0.9082969432314411 (precision 0.8888888888888888, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338380021 / IMO IMO0000000 (ANEJO): posterior 0.0012288163451631099 — possible source
+  - fit 0.7499999999999999 (precision 0.6, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367163340 / IMO unknown (MEHETABEL): posterior 0.0012288163451631099 — possible source
+  - fit 0.7499999999999999 (precision 0.6, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367399740 / IMO unknown (TRANQUILO): posterior 0.0012288163451631099 — possible source
+  - fit 0.7499999999999999 (precision 0.6, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338155973 / IMO unknown (T/T NSN): posterior 0.0011518225370386816 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338238365 / IMO unknown (SEAERO): posterior 0.0010995931787960902 — possible source
+  - fit 0.888888888888889 (precision 0.8, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 244710934 / IMO IMO0000000 (BLAUWE KREEFT): posterior 0.0010754272792906244 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338330262 / IMO IMO0000000 (THE SHED): posterior 0.0010754272792906244 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367712710 / IMO IMO0000000 (ST KATHERINE): posterior 0.0009184453499780686 — possible source
+  - fit 0.650887573964497 (precision 0.5555555555555556, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 368030420 / IMO IMO0000000 (FRANCES): posterior 0.0008944981228354317 — possible source
+  - fit 0.7982456140350878 (precision 0.7, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338353348 / IMO IMO0000000 (SEXXXY MESS): posterior 0.0008597690501883081 — possible source
+  - fit 0.7142857142857143 (precision 0.5555555555555556, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338179205 / IMO unknown (GAIL-ANNE): posterior 0.0006720672353824439 — possible source
+  - fit 0.689655172413793 (precision 0.6666666666666666, recall 0.7142857142857143); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338179266 / IMO IMO0000000 (INXS): posterior 0.0006439704357814244 — possible source
+  - fit 0.6153846153846153 (precision 0.4444444444444444, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338223624 / IMO IMO0000000 (REEL ENERGY): posterior 0.0005903549447407696 — possible source
+  - fit 0.6766917293233083 (precision 0.7142857142857143, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338175473 / IMO unknown (KATIE A): posterior 0.0005719781444691456 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338310616 / IMO IMO0000000 (CATALYST): posterior 0.0005719781444691456 — possible source
+  - fit 0.8235294117647058 (precision 0.7, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338156658 / IMO unknown (LADY ANGELINA): posterior 0.0005340413821921036 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338316792 / IMO IMO0000000 (SPACE): posterior 0.0005340413821921036 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338330992 / IMO IMO0000000 (TOW BIZZ II): posterior 0.0005340413821921036 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368123940 / IMO IMO0000000 (REVE D'O): posterior 0.0005340413821921036 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338217739 / IMO unknown (DL5621AA): posterior 0.00048225273262057387 — possible source
+  - fit 0.5864661654135338 (precision 0.42857142857142855, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338149432 / IMO unknown (MOBILLITY): posterior 0.0004520562703609398 — possible source
+  - fit 0.65 (precision 0.5, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338162651 / IMO unknown (QUICK DECISION): posterior 0.0004520562703609398 — possible source
+  - fit 0.8 (precision 0.6666666666666666, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367312850 / IMO IMO0000000 (MICK): posterior 0.00044743276928825674 — possible source
+  - fit 0.7289719626168225 (precision 0.6, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338388562 / IMO IMO0000000 (UNHINGED): posterior 0.0004149227582955985 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338390278 / IMO IMO0000000 (COMFORTABLY): posterior 0.0004149227582955985 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367652650 / IMO unknown (TWO HARBORS): posterior 0.0004149227582955985 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338254766 / IMO IMO0000000 (BEIJO II): posterior 0.0003669422627588247 — possible source
+  - fit 0.5591397849462365 (precision 0.4, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 319086100 / IMO unknown (BOUNTY HUNTER): posterior 0.0002437540207701529 — possible source
+  - fit 0.588235294117647 (precision 0.5, recall 0.7142857142857143); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338326832 / IMO IMO0000000 (DOMANI TEDNER): posterior 0.0002399602610561072 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 368082510 / IMO IMO0000000 (EL SUENO): posterior 0.0002399602610561072 — possible source
+  - fit 0.6666666666666666 (precision 0.5, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367559470 / IMO unknown (AQUADISIAC): posterior 0.0002060445439781893 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368112610 / IMO IMO0000000 (CHIRON 39): posterior 0.0002060445439781893 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367795790 / IMO unknown (FLYINGFICHE II): posterior 0.00020312197568397576 — possible source
+  - fit 0.5 (precision 0.3333333333333333, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338396035 / IMO IMO0000000 (AQUASITION): posterior 0.00018483564806536456 — possible source
+  - fit 0.4905660377358491 (precision 0.3333333333333333, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338228058 / IMO unknown (WOMAN IN THE WAVES): posterior 0.00013826764722002348 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338680000 / IMO unknown (NORDIC STAR): posterior 0.00013826764722002348 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367547310 / IMO unknown (ULTRA PACIFIC): posterior 0.00013826764722002348 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 368042980 / IMO IMO0000000 (ONO): posterior 0.00011654192837562678 — possible source
+  - fit 0.4444444444444445 (precision 0.4, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338233446 / IMO unknown (EIGHTY PROOF): posterior 0.00010520511567289289 — possible source
+  - fit 0.4342105263157895 (precision 0.3, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338145832 / IMO unknown (HAPPY DAYS): posterior 0.00010086738800173847 — possible source
+  - fit 0.5 (precision 0.3333333333333333, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 366983980 / IMO unknown (INVADER): posterior 9.638514753939221e-05 — possible source
+  - fit 0.5454545454545454 (precision 0.375, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368048740 / IMO IMO0000000 (SEA KEEPER): posterior 9.258178150772504e-05 — possible source
+  - fit 0.5714285714285715 (precision 0.4, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338231624 / IMO IMO0000000 (STEELROD): posterior 9.178666644602116e-05 — possible source
+  - fit 0.4905660377358491 (precision 0.3333333333333333, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367158550 / IMO unknown (WESTERN PRIDE): posterior 9.178666644602116e-05 — possible source
+  - fit 0.4905660377358491 (precision 0.3333333333333333, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367546320 / IMO unknown (OCEAN DEFENDER): posterior 8.467383702471102e-05 — possible source
+  - fit 0.5625000000000001 (precision 0.5, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338317292 / IMO IMO0000000 (CLASSY LADY): posterior 8.18758858546037e-05 — possible source
+  - fit 0.5591397849462365 (precision 0.4, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367450790 / IMO unknown (IMAGINE): posterior 7.516524954025504e-05 — possible source
+  - fit 0.47058823529411764 (precision 0.4, recall 0.5714285714285714); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338377026 / IMO IMO0000000 (VELOCITY): posterior 7.330711916619209e-05 — possible source
+  - fit 0.4680851063829786 (precision 0.3333333333333333, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338186393 / IMO unknown (T/T INVICTUS 2): posterior 7.140387350027746e-05 — possible source
+  - fit 0.5454545454545455 (precision 0.4, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 368190720 / IMO IMO0000000 (SOLACE): posterior 6.866168159927871e-05 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338228516 / IMO unknown (REFUGE): posterior 6.402420464808329e-05 — possible source
+  - fit 0.4545454545454545 (precision 0.3333333333333333, recall 0.7142857142857143); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338336066 / IMO IMO0000000 (A PALE HORSE): posterior 6.383313529103023e-05 — possible source
+  - fit 0.5342465753424657 (precision 0.375, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367488450 / IMO unknown (THE ONE): posterior 6.335098055129364e-05 — possible source
+  - fit 0.45348837209302323 (precision 0.3, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367799570 / IMO unknown (THE STANDARD): posterior 6.335098055129364e-05 — possible source
+  - fit 0.45348837209302323 (precision 0.3, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367573720 / IMO unknown (ISOLA): posterior 5.787300890684725e-05 — possible source
+  - fit 0.4444444444444444 (precision 0.3, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368090620 / IMO IMO0000000 (ALURE): posterior 5.787300890684725e-05 — possible source
+  - fit 0.4444444444444445 (precision 0.2857142857142857, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 538070708 / IMO unknown (CIELO MARE): posterior 5.787300890684725e-05 — possible source
+  - fit 0.4444444444444444 (precision 0.3, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338338114 / IMO IMO0000000 (ZIMMER): posterior 4.232227373683975e-05 — possible source
+  - fit 0.4931506849315069 (precision 0.4, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338364031 / IMO IMO0000000 (TOPAZ): posterior 4.16454150373893e-05 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367464150 / IMO unknown (WHITE LIGHT): posterior 4.16454150373893e-05 — possible source
+  - fit 0.4615384615384615 (precision 0.3, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367760290 / IMO unknown (FIREBOAT 15): posterior 4.063849438382419e-05 — possible source
+  - fit 0.4090909090909091 (precision 0.3, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368121190 / IMO unknown (ASSIST SEAL BEACH): posterior 3.8364785606867456e-05 — possible source
+  - fit 0.33333333333333337 (precision 0.2, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338239389 / IMO IMO0000000 (BACKLASH): posterior 3.71070383305026e-05 — possible source
+  - fit 0.4 (precision 0.3333333333333333, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338383928 / IMO IMO0000000 (DIGNITY): posterior 3.475185297257315e-05 — possible source
+  - fit 0.3934426229508196 (precision 0.3, recall 0.5714285714285714); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338321972 / IMO IMO0000000 (PALLADIO): posterior 2.554996463053867e-05 — possible source
+  - fit 0.29268292682926833 (precision 0.2222222222222222, recall 0.42857142857142855); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338181757 / IMO unknown (THE 19TH HOLE): posterior 2.4306158171984717e-05 — possible source
+  - fit 0.5076923076923078 (precision 0.375, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338313036 / IMO IMO0000000 (IOS): posterior 2.3178344794469205e-05 — possible source
+  - fit 0.35294117647058826 (precision 0.2222222222222222, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 366918910 / IMO unknown (CLIFFORD A BARNES): posterior 2.3178344794469205e-05 — possible source
+  - fit 0.35294117647058826 (precision 0.2222222222222222, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338380563 / IMO IMO0000000 (STINGER): posterior 2.2506556438581716e-05 — possible source
+  - fit 0.4 (precision 0.3333333333333333, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394511 / IMO IMO0000000 (YEAH BUOY): posterior 2.2506556438581716e-05 — possible source
+  - fit 0.4 (precision 0.3333333333333333, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338034287 / IMO IMO0000000 (TITUS): posterior 2.172304314391498e-05 — possible source
+  - fit 0.3464566929133858 (precision 0.2222222222222222, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367320870 / IMO unknown (ANDIAMO): posterior 1.9051388715478586e-05 — possible source
+  - fit 0.3333333333333333 (precision 0.25, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338921000 / IMO IMO9177325 (CG GEORGE COBB): posterior 1.8264255612159175e-05 — possible source
+  - fit 0.32911392405063294 (precision 0.2, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 538005806 / IMO IMO9721891 (MARLIN APATITE): posterior 1.7756819281165195e-05 — possible source
+  - fit 0.29629629629629634 (precision 0.2, recall 0.5714285714285714); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.3
+- MMSI 338345162 / IMO IMO0000000 (STARLIGHT): posterior 1.4058376759236288e-05 — possible source
+  - fit 0.3529411764705882 (precision 0.3, recall 0.42857142857142855); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338354382 / IMO IMO0000000 (SEACLUSION): posterior 1.183367784646918e-05 — possible source
+  - fit 0.28571428571428575 (precision 0.2, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338398526 / IMO IMO0000000 (BEAUTIFUL LIFE): posterior 1.183367784646918e-05 — possible source
+  - fit 0.2857142857142857 (precision 0.16666666666666666, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368069570 / IMO IMO0000000 (CHERRY): posterior 1.183367784646918e-05 — possible source
+  - fit 0.28571428571428575 (precision 0.2, recall 0.5); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338398675 / IMO IMO0000000 (None): posterior 1.1555251366041046e-05 — possible source
+  - fit 0.33333333333333337 (precision 0.2, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 236000990 / IMO IMO0000000 (TATU): posterior 1.1077831005603073e-05 — possible source
+  - fit 0.32911392405063294 (precision 0.2, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367676990 / IMO unknown (NEVER SAY NEVER): posterior 1.1077831005603073e-05 — possible source
+  - fit 0.32911392405063294 (precision 0.2, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338425335 / IMO IMO0000000 (WISE GUY): posterior 1.0522677513624835e-05 — possible source
+  - fit 0.27397260273972607 (precision 0.2222222222222222, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367371520 / IMO unknown (GAN EDEN): posterior 8.827829972069252e-06 — possible source
+  - fit 0.25641025641025644 (precision 0.2, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368190990 / IMO IMO0000000 (ISLAND GIRL): posterior 8.560340756520512e-06 — possible source
+  - fit 0.3333333333333333 (precision 0.25, recall 0.5); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338404427 / IMO IMO0000000 (WATER TRIBE): posterior 7.961968189262002e-06 — possible source
+  - fit 0.32608695652173914 (precision 0.3, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 338336818 / IMO IMO0000000 (ISLAND FOX): posterior 7.867861173060794e-06 — possible source
+  - fit 0.24489795918367344 (precision 0.14285714285714285, recall 0.8571428571428571); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338116397 / IMO unknown (RAPALLO): posterior 7.039020322108568e-06 — possible source
+  - fit 0.23376623376623376 (precision 0.14285714285714285, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368134270 / IMO IMO0000000 (FAST EXIT II): posterior 5.874784679911595e-06 — possible source
+  - fit 0.21568627450980393 (precision 0.125, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338109181 / IMO unknown (VENTURE): posterior 5.579336273558516e-06 — possible source
+  - fit 0.2105263157894737 (precision 0.16666666666666666, recall 0.2857142857142857); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 367348670 / IMO unknown (DAUNTLESS): posterior 5.511461978637541e-06 — possible source
+  - fit 0.20930232558139536 (precision 0.125, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338213694 / IMO unknown (E-TICKET): posterior 5.380450901094354e-06 — possible source
+  - fit 0.20689655172413796 (precision 0.2, recall 0.21428571428571427); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338300994 / IMO unknown (THE J'S SEA): posterior 5.380450901094354e-06 — possible source
+  - fit 0.20689655172413796 (precision 0.2, recall 0.21428571428571427); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 368153440 / IMO IMO0000000 (SISTER HOOK): posterior 5.231107373522736e-06 — possible source
+  - fit 0.20408163265306123 (precision 0.14285714285714285, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.5, vessel type 0.0
+- MMSI 338238542 / IMO unknown (ADVENTURE): posterior 3.803907722058436e-06 — possible source
+  - fit 0.2222222222222222 (precision 0.125, recall 1.0); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338219371 / IMO IMO0000000 (SEATTLE): posterior 3.720308756993945e-06 — possible source
+  - fit 0.25 (precision 0.3, recall 0.21428571428571427); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.7, course deviation 0.5, vessel type 0.0
+- MMSI 367565270 / IMO unknown (GOLDEN BOY II): posterior 3.3428706698841237e-06 — possible source
+  - fit 0.20930232558139536 (precision 0.125, recall 0.6428571428571429); priors: proximity/trajectory fit above, AIS gap 1.5, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338243148 / IMO IMO0000000 (FISHBONES): posterior 6.444934103452972e-07 — possible source
+  - fit 0.19469026548672566 (precision 0.1111111111111111, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367385920 / IMO unknown (TALL GRASS): posterior 6.444934103452972e-07 — possible source
+  - fit 0.19469026548672566 (precision 0.1111111111111111, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368182570 / IMO unknown (SHOGUN): posterior 6.444934103452972e-07 — possible source
+  - fit 0.19469026548672566 (precision 0.1111111111111111, recall 0.7857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367689860 / IMO unknown (POTESTA): posterior 6.178982795895057e-07 — possible source
+  - fit 0.19047619047619047 (precision 0.14285714285714285, recall 0.2857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368168980 / IMO IMO0000000 (AQUATA): posterior 6.178982795895057e-07 — possible source
+  - fit 0.19047619047619047 (precision 0.14285714285714285, recall 0.2857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338107334 / IMO IMO0000000 (OVERKILL): posterior 5.911247389178204e-07 — possible source
+  - fit 0.18604651162790697 (precision 0.1111111111111111, recall 0.5714285714285714); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338181008 / IMO unknown (JANICE O): posterior 5.860550896890905e-07 — possible source
+  - fit 0.18518518518518517 (precision 0.125, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338164079 / IMO unknown (KNOT WORK): posterior 5.666510947789046e-07 — possible source
+  - fit 0.18181818181818182 (precision 0.25, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367526120 / IMO unknown (BURNING DAYLIGHT): posterior 5.666510947789046e-07 — possible source
+  - fit 0.18181818181818182 (precision 0.1, recall 1.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367691350 / IMO IMO0000000 (ANDIAMO): posterior 5.666510947789046e-07 — possible source
+  - fit 0.18181818181818182 (precision 0.25, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367427670 / IMO unknown (MAGNA CARTA): posterior 5.595413882036608e-07 — possible source
+  - fit 0.18055555555555555 (precision 0.1, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368167990 / IMO IMO0000000 (IT'S ALL GOOD): posterior 5.595413882036608e-07 — possible source
+  - fit 0.18055555555555555 (precision 0.1, recall 0.9285714285714286); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215125000 / IMO IMO9780859 (CMA CGM A. LINCOLN): posterior 5.316300793573671e-07 — possible source
+  - fit 0.1754385964912281 (precision 0.1, recall 0.7142857142857143); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368052730 / IMO IMO0000000 (MARILEE): posterior 5.009354233419929e-07 — possible source
+  - fit 0.1694915254237288 (precision 0.1111111111111111, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338143515 / IMO unknown (SLIPPERY SUE): posterior 4.869827052807864e-07 — possible source
+  - fit 0.16666666666666669 (precision 0.1, recall 0.5); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338400989 / IMO IMO0000000 (HOPELESS ASSET): posterior 4.869827052807864e-07 — possible source
+  - fit 0.16666666666666669 (precision 0.1, recall 0.5); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 370320000 / IMO IMO9380271 (COSCO NAGOYA): posterior 4.869827052807864e-07 — possible source
+  - fit 0.16666666666666669 (precision 0.1, recall 0.5); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367625790 / IMO unknown (LADY K): posterior 4.460849083807714e-07 — possible source
+  - fit 0.15789473684210525 (precision 0.125, recall 0.21428571428571427); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338160718 / IMO IMO0000000 (BAD DEBT): posterior 4.38807992645325e-07 — possible source
+  - fit 0.15625 (precision 0.1, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367740030 / IMO unknown (NEWPORT LEGACY): posterior 4.38807992645325e-07 — possible source
+  - fit 0.15625 (precision 0.1, recall 0.35714285714285715); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477139800 / IMO IMO9792656 (SINOTRANS BANGKOK): posterior 4.046584688282555e-07 — possible source
+  - fit 0.14814814814814817 (precision 0.1, recall 0.2857142857142857); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338327055 / IMO IMO0000000 (LE REVE): posterior 3.596740866885526e-07 — possible source
+  - fit 0.13636363636363638 (precision 0.1, recall 0.21428571428571427); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366745460 / IMO IMO0000000 (RESCUE BOAT 127): posterior 3.210387855260229e-07 — possible source
+  - fit 0.125 (precision 0.1111111111111111, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338368323 / IMO IMO0000000 (GREY LIGHT): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338385737 / IMO IMO0000000 (WEPA!!!): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338388155 / IMO IMO0000000 (PESCA DE ORO): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367016050 / IMO unknown (MAKO): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367698890 / IMO unknown (FIREBOAT 20): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368104230 / IMO IMO0000000 (ODYSSEY): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368117160 / IMO IMO0000000 (GOOD JU JU): posterior 2.9827996676402486e-07 — possible source
+  - fit 0.11764705882352941 (precision 0.1, recall 0.14285714285714285); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338201733 / IMO unknown (AQUA THERAPY): posterior 2.500252575639594e-07 — possible source
+  - fit 0.1 (precision 0.16666666666666666, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338218673 / IMO unknown (BOUNTY): posterior 2.500252575639594e-07 — possible source
+  - fit 0.1 (precision 0.16666666666666666, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338303696 / IMO IMO0000000 (DARK SIDE): posterior 2.500252575639594e-07 — possible source
+  - fit 0.1 (precision 0.16666666666666666, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368127670 / IMO IMO0000000 (PELIGROSO): posterior 2.500252575639594e-07 — possible source
+  - fit 0.1 (precision 0.16666666666666666, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338396102 / IMO IMO0000000 (VALENTINA): posterior 2.38398321718691e-07 — possible source
+  - fit 0.09523809523809523 (precision 0.14285714285714285, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367189840 / IMO unknown (ESOTERIC): posterior 2.38398321718691e-07 — possible source
+  - fit 0.09523809523809523 (precision 0.14285714285714285, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367395330 / IMO unknown (THE LAST HURRAH): posterior 2.38398321718691e-07 — possible source
+  - fit 0.09523809523809523 (precision 0.14285714285714285, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367678390 / IMO unknown (EL TIGRE): posterior 2.38398321718691e-07 — possible source
+  - fit 0.09523809523809523 (precision 0.14285714285714285, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367783220 / IMO IMO8980268 (BAD COMPANY): posterior 2.2829824177030825e-07 — possible source
+  - fit 0.09090909090909091 (precision 0.125, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394371 / IMO IMO0000000 (BYPASS): posterior 2.1945060223130205e-07 — possible source
+  - fit 0.08695652173913043 (precision 0.1111111111111111, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367766470 / IMO unknown (PARADISE.CALM): posterior 2.1945060223130205e-07 — possible source
+  - fit 0.08695652173913043 (precision 0.1111111111111111, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366740660 / IMO unknown (ICON): posterior 2.1164181128896014e-07 — possible source
+  - fit 0.08333333333333333 (precision 0.1, recall 0.07142857142857142); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 33821234 / IMO IMO0000000 (DESERVED DESIRE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 209795000 / IMO IMO9450595 (SYNERGY KEELUNG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 211327410 / IMO IMO9193290 (TOKYO EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 211335760 / IMO IMO9193317 (ROTTERDAM EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215165000 / IMO IMO9351139 (CMA CGM VIRGINIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215192000 / IMO IMO9410753 (CMA  CGM  CALLISTO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215197000 / IMO IMO9780847 (CMA CGM G.WASHINGTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215251000 / IMO IMO7433115 (OPTIMA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 215347000 / IMO IMO9839923 (CMA CGM PANAMA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 218441000 / IMO IMO9461427 (MSC LIVORNO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 219155000 / IMO IMO9458080 (MAERSK EVORA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 219196000 / IMO IMO9313917 (SEAGO FELIXSTOWE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 229394000 / IMO IMO9694555 (CMA CGM LEKKI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 229961000 / IMO IMO9700122 (ARABELLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 232018900 / IMO IMO9725158 (HYUNDAI NEPTUNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 232024772 / IMO IMO9725110 (HYUNDAI EARTH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 235076283 / IMO IMO9453999 (PARAMOUNT HYDRA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 235102678 / IMO IMO9604160 (EVER LIBERAL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 235102679 / IMO IMO9629079 (EVER LISSOME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 249414000 / IMO IMO9389681 (ZIM SAO PAOLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 249666000 / IMO IMO9404314 (CELEBRITY ECLIPSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 255806029 / IMO IMO9778117 (MSC NITYA B): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 255806072 / IMO IMO9320037 (AS COLUMBIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 255806335 / IMO IMO9857169 (MSC ARIES): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 255806338 / IMO IMO9857183 (MSC AURIGA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 255806502 / IMO IMO9793947 (MSC SIYA B): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 256989000 / IMO IMO9327798 (LOS ANGELES TRADER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 265798200 / IMO IMO0000000 (GALEFORCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 266282000 / IMO IMO9377494 (ANIARA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 303200000 / IMO IMO7819498 (TAURUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 303352000 / IMO IMO9295220 (PRESIDENT EISENHOWER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 303849000 / IMO IMO8302416 (HENRY J KAISER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 308717000 / IMO IMO9138094 (SHEILA ANN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 310327000 / IMO IMO9104005 (GRAND PRINCESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 311000111 / IMO IMO9665736 (PEGASUS VOYAGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 311000112 / IMO IMO9665748 (POLARIS VOYAGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 311000742 / IMO IMO9834466 (SINGAPORE VOYAGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 311492000 / IMO IMO9228344 (SERENADE OF THE SEAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 311603000 / IMO IMO9273076 (NAT GEO ORION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 316022394 / IMO IMO0000000 (QISMAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319127100 / IMO unknown (FRONT ROW): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319147800 / IMO IMO9787936 (DALI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319167300 / IMO IMO0000000 (SALLY CLAIRE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319219200 / IMO IMO9356713 (ONE TRITON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319247000 / IMO unknown (SYMMETRY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319707000 / IMO unknown (SHARON ANN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 319863000 / IMO IMO1009481 (EMINENCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338002098 / IMO IMO0000000 (RIGEL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338003172 / IMO IMO0000000 (SPELLBOUND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338004801 / IMO unknown (LA DAME ARGENTEE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338010097 / IMO IMO0000000 (MACONDO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338010616 / IMO IMO0000000 (APHRODISIAC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338031941 / IMO unknown (TOWBOATUS NEWPORT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338032241 / IMO IMO0000000 (JUS' PUCKIN' AROUND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338041699 / IMO IMO0000000 (SENIA JADE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338053214 / IMO unknown (CHIRON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338055661 / IMO IMO0000000 (STARR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338058815 / IMO IMO0000000 (FELICITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338060204 / IMO unknown (SOUNDINGS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338067371 / IMO IMO0000000 (RTIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338067800 / IMO IMO0000000 (PEZ FINDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338068521 / IMO IMO0000000 (GOOD VIBRATIONS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338081579 / IMO IMO0000000 (MALIKA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338083011 / IMO unknown (OFFLINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338084175 / IMO unknown (LA SIRENA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338087117 / IMO unknown (ALTAIR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338089676 / IMO IMO0000000 (CHAMPAGNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338092107 / IMO IMO0000000 (HAMMER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338093719 / IMO unknown (LA FIREBOAT 1): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338093828 / IMO unknown (LA FIREBOAT 5): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338094919 / IMO unknown (SWEET MELISSA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338095126 / IMO unknown (HULA MAMA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338098732 / IMO unknown (IKAROS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338100018 / IMO unknown (MARE'ZIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338106627 / IMO unknown (PERFECT LOVE III): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338106647 / IMO unknown (LA VIE EN ROSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338107818 / IMO unknown (SEA DELIGHT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338108106 / IMO unknown (NAOS 400): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338108231 / IMO unknown (LIQUID LIABILITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338108493 / IMO IMO0000000 (CHARISMA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338108662 / IMO unknown (CASTIGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338115994 / IMO unknown (TOP HAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338116961 / IMO unknown (BALMY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338118674 / IMO unknown (BAYWATCH 19): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338120363 / IMO unknown (BOTANY BAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338120738 / IMO IMO0000000 (PER AMORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338123935 / IMO unknown (THE FLYING DUTCHMAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338127501 / IMO unknown (SERENITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338128365 / IMO unknown (HOLKULE'A): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338128375 / IMO unknown (MISS SEPTEMBER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338130192 / IMO unknown (CLASS ACTION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338131199 / IMO unknown (R/V CHALLENGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338131454 / IMO unknown (FIREBOAT 110): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338133532 / IMO IMO0000000 (CHINA CAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338135844 / IMO IMO0000000 (GALLIVANT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338137334 / IMO unknown (SEALILY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338138147 / IMO unknown (KING FISH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338139535 / IMO IMO0000000 (CAST AWAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338139723 / IMO unknown (VANISHING GIRL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338140515 / IMO IMO0000000 (COMANCHE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338142675 / IMO unknown (NUEVO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338142866 / IMO unknown (JUBILEE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338144592 / IMO unknown (PATTYWAGON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145686 / IMO unknown (BAYWATCH 11): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145691 / IMO unknown (BAYWATCH 12): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145694 / IMO unknown (BAYWATCH 15): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145695 / IMO unknown (BAYWATCH 16): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145697 / IMO unknown (BAYWATCH 18): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338145698 / IMO unknown (FIREBOAT 310): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338146692 / IMO unknown (DREAMER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338147343 / IMO IMO0000000 (JEAN GREY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338148873 / IMO unknown (CAZADOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338153627 / IMO IMO0000000 (DULCINEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338155798 / IMO unknown (TOWBOATUS ISTHMUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338155803 / IMO unknown (TOWBOAT US AVALON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338159691 / IMO IMO0000000 (ANNY BELLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338159837 / IMO IMO0000000 (PACIFIC SUNSET): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338160457 / IMO unknown (OPUS TWO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338161249 / IMO IMO0000000 (DULCE BRISA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338161281 / IMO unknown (POINT FERMIN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338162425 / IMO IMO0000000 (CHELSEA SKYE  TWO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338163002 / IMO IMO0000000 (SV DAWN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338165676 / IMO IMO0000000 (LOYNES): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338167544 / IMO unknown (TRANQUILITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338167955 / IMO unknown (BULL PEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338168135 / IMO IMO0000000 (ISLAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338169044 / IMO IMO7634939 (BREANNA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338169328 / IMO unknown (O'CEANANIGANS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338170298 / IMO unknown (BOUNTIFUL BLESSINGS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338170547 / IMO unknown (JUSTIFIED IV): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338172029 / IMO unknown (GOTTA GO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338174439 / IMO unknown (ANN-ELYSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338174777 / IMO unknown (SARA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338177481 / IMO unknown (CINDERELLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338180011 / IMO IMO0000000 (ANGLER MANAGEMENT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338181167 / IMO unknown (BUCKET LIST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338181288 / IMO unknown (SQUID INC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338183593 / IMO IMO0000000 (CALYPSO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338184024 / IMO unknown (HUCKLEBERRY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338184371 / IMO unknown (VIBRIO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338185679 / IMO IMO0000000 (GRIF): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338185756 / IMO unknown (HATTITUDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338186088 / IMO unknown (CLOUDBURST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338186376 / IMO IMO0000000 (O DARK 30): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338187752 / IMO unknown (MUDANZAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338190325 / IMO unknown (PARADISE II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338192696 / IMO IMO0000000 (WANDERER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338194954 / IMO unknown (ANUENUE II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338196375 / IMO IMO0000000 (OSPREY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338197083 / IMO IMO0000000 (FUGA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338200813 / IMO unknown (TO LIFE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338201527 / IMO unknown (ST. SOMEWHERE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338204125 / IMO IMO0000000 (LADY BARBARA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338204396 / IMO unknown (HAPPINESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338206407 / IMO unknown (MILKY WAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338207261 / IMO IMO0000000 (TRUE GRIT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338207912 / IMO unknown (SEREINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208108 / IMO unknown (FISHAHOLIC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208173 / IMO unknown (DOLPHIN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208221 / IMO unknown (BREATHE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208224 / IMO unknown (LIFE IS GRAND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208464 / IMO IMO0000000 (KESTREL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338208967 / IMO unknown (ANEJO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338209202 / IMO unknown (GEORGIA GAYLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338209606 / IMO unknown (TELESTO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338210443 / IMO unknown (ALTITUDE ADJUSTMENT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338210474 / IMO unknown (FANDANGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338210835 / IMO unknown (MOJITO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338211221 / IMO IMO0000000 (THE SHERMAN BOAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338211696 / IMO unknown (DIGITAL DETOX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338212055 / IMO unknown (SE N HIDE II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338213723 / IMO unknown (BUCKET LIST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338213838 / IMO unknown (CF3588RX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338216763 / IMO unknown (THE G SEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338217339 / IMO unknown (SLEEPER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338218142 / IMO unknown (ARIE LUX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338218237 / IMO unknown (MENTAL FLOSS II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338218665 / IMO IMO0000000 (CHIEF): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338219272 / IMO unknown (SOJOURNER II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338219386 / IMO IMO0000000 (ARIEF): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338219395 / IMO IMO0000000 (ZE GIRLS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338219524 / IMO unknown (ALWAYS MISS BEHAVEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338223365 / IMO unknown (REFLECTIONS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338224785 / IMO IMO0000000 (CITY LIGHTS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338225409 / IMO unknown (SWEET FREEDOM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338225947 / IMO unknown (BELLS' CROFT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338226056 / IMO unknown (DON'T STOP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338226153 / IMO unknown (MISS GWEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338226227 / IMO unknown (FIGHTING IRISH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338226823 / IMO IMO0000000 (WARRIOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338226906 / IMO unknown (ALETA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338227246 / IMO unknown (QUALITY TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338227269 / IMO unknown (PILUT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338228367 / IMO IMO0000000 (MY REVENGE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338228403 / IMO IMO0000000 (MAD CRAB): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338228692 / IMO unknown (SOLSTICE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338229302 / IMO unknown (NAUTICAL SMILE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338229581 / IMO unknown (PERFECT MATCH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338230906 / IMO IMO0000000 (JOLLY RODGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338232506 / IMO IMO0000000 (SERENDIPITER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338236803 / IMO IMO0000000 (FUSION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338236902 / IMO IMO0000000 (PHASE 8): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338237068 / IMO IMO0000000 (NORTHWIND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338237293 / IMO unknown (SEA ROVER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338238296 / IMO IMO0000000 (MALOLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338239156 / IMO IMO0000000 (CONTROLLED CHAOS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338240395 / IMO unknown (TIDAL WAVE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338240893 / IMO IMO0000000 (PEBBLE TOAD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338241094 / IMO IMO0000000 (MYSTIC SEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338241104 / IMO IMO0000000 (GYPSY MOON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338241559 / IMO unknown (HAPPY DAYS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338241831 / IMO IMO0000000 (CABRILLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338244418 / IMO IMO0000000 (LUG NUT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338247729 / IMO IMO0000000 (SEQUEL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338247851 / IMO IMO0000000 (GO TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338249576 / IMO IMO0000000 (DREAM WEAVER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338250356 / IMO IMO0000000 (BUENA VIDA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338252856 / IMO unknown (ENDEAVOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338301498 / IMO IMO0000000 (BARE FOOTIN'): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338303738 / IMO IMO0000000 (MEIRA LUNA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338304048 / IMO IMO0000000 (RUMRUNNER 3): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338304692 / IMO IMO0000000 (SECOND WIND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338305604 / IMO IMO0000000 (PENALTY BOX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338307941 / IMO IMO0000000 (ISLAND GIRL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338310229 / IMO IMO0000000 (KITE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338310725 / IMO IMO0000000 (WAHOO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338310827 / IMO IMO0000000 (JAWS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338310836 / IMO IMO0000000 (MON CALAMARI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338311935 / IMO IMO0000000 (SEAFOX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338312617 / IMO IMO0000000 (CROWN JEWELL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338313039 / IMO IMO0000000 (SON OF SEA SEA WRITE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338313696 / IMO IMO0000000 (QUERENCIA DOS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338314431 / IMO IMO0000000 (CHEROKEE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338316385 / IMO IMO0000000 (BATIQUITOS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338316866 / IMO IMO0000000 (HALF MOON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338316876 / IMO IMO0000000 (KAP DAN DU): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338316979 / IMO IMO0000000 (CZEH MATE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338318302 / IMO IMO0000000 (FREEWILL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338319175 / IMO IMO0000000 (ALOHA NUI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338320694 / IMO IMO0000000 (ADELANTE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338321715 / IMO IMO0000000 (PACKAGE DEAL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338322198 / IMO IMO0000000 (COME MONDAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338322293 / IMO IMO0000000 (SEAS THE DAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338322535 / IMO IMO0000000 (EAGLES WING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338324023 / IMO IMO0000000 (10 BY 10): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338324182 / IMO IMO0000000 (PURITAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338324407 / IMO IMO0000000 (NO CONTROL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338325903 / IMO IMO0000000 (T'S TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338326507 / IMO IMO0000000 (INCOGNITO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338326628 / IMO IMO0000000 (SUSIE Q): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338328028 / IMO IMO0000000 (AQUATA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338328095 / IMO IMO0000000 (STOKED ON FISHING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338328296 / IMO IMO0000000 (SAMMIE JEAN III): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338328735 / IMO IMO0000000 (PAIR A DOCS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338328935 / IMO IMO0000000 (IT'S ABOW'T TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338329002 / IMO IMO0000000 (PREDATOR II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338329694 / IMO IMO0000000 (CARPE DIEM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338330108 / IMO IMO0000000 (MAGARI!): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338331408 / IMO IMO0000000 (BROWN EYED GIRL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338332392 / IMO IMO0000000 (ALASKA GYPSY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338334114 / IMO IMO0000000 (RBFD BOAT 63): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338334245 / IMO IMO0000000 (BLUEFINISH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338335196 / IMO IMO0000000 (LAST DANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338336807 / IMO IMO0000000 (HERE WE GO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338338181 / IMO IMO0000000 (BELLA VITA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338339572 / IMO IMO0000000 (TUNA MELT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338339656 / IMO IMO0000000 (MISTY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338339764 / IMO IMO0000000 (MILLER TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338340003 / IMO IMO0000000 (THE RUDE GIRL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338344191 / IMO IMO0000000 (MARIAH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338347484 / IMO IMO0000000 (LYDIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338347938 / IMO IMO0000000 (S/V MOONSHADOW): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338349648 / IMO IMO0000000 (FINE SEAS-ONINGS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338351332 / IMO IMO0000000 (JUPITER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338351509 / IMO IMO0000000 (AMALTHEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338352228 / IMO IMO0000000 (BLONDIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338352671 / IMO IMO0000000 (ZORYANA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338353025 / IMO IMO0000000 (SHOWTIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338360074 / IMO IMO0000000 (MARISOL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338360087 / IMO IMO0000000 (EUPHORIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338362503 / IMO IMO0000000 (MOONDANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338362994 / IMO IMO0000000 (OFF SEASON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338362999 / IMO IMO0000000 (GRITZ): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338364441 / IMO IMO0000000 (TRYIN TO REASON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338364492 / IMO IMO0000000 (NEVER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338364968 / IMO IMO0000000 (BRISA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338366226 / IMO unknown (V.A.POINT VICENTE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338367692 / IMO IMO0000000 (SEA LA VIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338368009 / IMO IMO0000000 (DISAPPEARANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338369616 / IMO IMO0000000 (SEASCAPE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338369901 / IMO IMO0000000 (DOLLY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338374404 / IMO IMO0000000 (SILVER FOX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338376964 / IMO IMO0000000 (SAGA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338379027 / IMO IMO0000000 (LA BELLA VIDA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338379949 / IMO IMO0000000 (RAD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338382138 / IMO IMO0000000 (REEL NOYES): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338382691 / IMO IMO0000000 (PIRANHA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338383211 / IMO IMO0000000 (ARIES VOYAGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338383472 / IMO IMO0000000 (JAY MARIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338384682 / IMO IMO0000000 (ENDLESS SUMMER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338384774 / IMO IMO0000000 (OFFSHORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338384947 / IMO IMO0000000 (MAMASTE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338385638 / IMO IMO0000000 (SANTIAGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338387252 / IMO unknown (QUACKERS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338387554 / IMO IMO0000000 (FINATIC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338388274 / IMO IMO0000000 (THE ESSIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338388692 / IMO IMO0000000 (M/Y KANALOA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338389013 / IMO IMO0000000 (DETERMINED): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338390977 / IMO IMO0000000 (LOLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338391094 / IMO IMO0000000 (DOUBLE TROUBLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338391781 / IMO IMO0000000 (FUNICULAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338391906 / IMO IMO0000000 (NO OFF BUTTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392066 / IMO IMO0000000 (MY BLUE HEAVEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392093 / IMO IMO0000000 (PURSUIT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392384 / IMO IMO0000000 (RANEY DAYS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392389 / IMO IMO0000000 (MAKAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392591 / IMO IMO0000000 (SAY ANYTHING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392952 / IMO IMO0000000 (IDLER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338392988 / IMO IMO0000000 (MOONDANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393021 / IMO IMO0000000 (ANDANTE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393177 / IMO IMO0000000 (SUENECITO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393234 / IMO IMO0000000 (WAY POINT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393312 / IMO IMO0000000 (PADDYWAGON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393343 / IMO IMO0000000 (CENT' ANNI'): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393441 / IMO IMO0000000 (THE CURRENT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393719 / IMO IMO0000000 (PAINKILLER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393843 / IMO IMO0000000 (WINE KNOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338393998 / IMO IMO0000000 (HUNTRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394366 / IMO IMO0000000 (GHOSTRIDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394408 / IMO IMO0000000 (ELIZABETH DANE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394593 / IMO IMO0000000 (WET DREAMZ): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394625 / IMO IMO0000000 (KNOT ABOUT YOU): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394797 / IMO IMO0000000 (CALISCOTIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338394819 / IMO IMO0000000 (XANIDEW): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338395119 / IMO IMO0000000 (SCILLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338395124 / IMO IMO0000000 (ODESSA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338395415 / IMO IMO0000000 (PANIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338397179 / IMO IMO0000000 (CATALINA ROSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338397741 / IMO IMO0000000 (BLUE NORTHER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338397829 / IMO IMO0000000 (AMERICA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338398145 / IMO IMO0000000 (BOOMER 1): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338398811 / IMO IMO0000000 (ECORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338399818 / IMO IMO0000000 (AMADON LIGHT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338400066 / IMO IMO0000000 (BLUTOPIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338400362 / IMO IMO0000000 (TIBURON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338400762 / IMO IMO0000000 (WILD HARE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338401645 / IMO IMO0000000 (ALOHA II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338404249 / IMO IMO0000000 (SWARTY4): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338404645 / IMO IMO0000000 (BELLA VITA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338407131 / IMO IMO0000000 (TOP HAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338408513 / IMO IMO0000000 (LADY G): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338409987 / IMO IMO0000000 (CHILKOOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338410617 / IMO IMO0000000 (SEASEID): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338417818 / IMO IMO0000000 (WAYFINDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338418221 / IMO IMO0000000 (None): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338419418 / IMO IMO0000000 (MANA-KAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338421899 / IMO IMO0000000 (KING AND I): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338422171 / IMO IMO0000000 (SUENOS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338422232 / IMO IMO0000000 (CATCH-U-LATER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338423141 / IMO IMO0000000 (HOLD FAST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338423701 / IMO IMO0000000 (LEGASEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338424122 / IMO IMO0000000 (REEL DEAL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338424255 / IMO IMO0000000 (ROAM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338424258 / IMO IMO0000000 (ROSIE T.): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338424989 / IMO IMO0000000 (EL CAZADOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338425955 / IMO IMO0000000 (CAPTAIN JACK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338426046 / IMO IMO0000000 (FIN-TASTIC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338426907 / IMO IMO0000000 (SHOGUN TENDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338427007 / IMO IMO0000000 (TIDECHASER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338623000 / IMO IMO0000000 (PHOENIX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338926431 / IMO unknown (CGC TERRELL HORNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 338926978 / IMO unknown (NIGHTHAWK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 339318000 / IMO unknown (TRISARA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 339409000 / IMO unknown (SIXTY-SIX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 339559000 / IMO unknown (IMAGINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 341774000 / IMO unknown (MING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 351848000 / IMO IMO9467457 (MSC KATIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 352111000 / IMO IMO9010149 (WESTERN MONARCH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 352927000 / IMO IMO9826835 (NEW DEDICATION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 354053000 / IMO IMO9433054 (A KINKA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 354194000 / IMO IMO9249207 (BAL PEACE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 354212000 / IMO IMO9337638 (NYK METEOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 354277000 / IMO IMO9237357 (CARNIVAL MIRACLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 355232000 / IMO IMO9472581 (MOL SUCCESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 355400000 / IMO IMO9560364 (SAN FRANCISCO BRIDGE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 357104000 / IMO IMO9502972 (MAERSK ESMERALDAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366081959 / IMO unknown (FIREBOAT 3): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366328490 / IMO unknown (DON JUAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366554000 / IMO unknown (AQUILA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366629000 / IMO IMO7729459 (HORIZON SPIRIT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366745470 / IMO IMO0000000 (RESCUE BOAT 128): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366745490 / IMO IMO0000000 (RESCUE BOAT 133): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366755010 / IMO IMO9188532 (MASTER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366755020 / IMO IMO9188544 (ADMIRAL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366760650 / IMO IMO9188568 (LEADER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366760710 / IMO unknown (REDONDO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366762020 / IMO unknown (JOCAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366768030 / IMO IMO9198472 (STARSHIP EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366773480 / IMO unknown (ZEBRINA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366785290 / IMO unknown (MANDALAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366823250 / IMO IMO0000000 (HOOKER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366829140 / IMO unknown (DANDEANA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366829990 / IMO unknown (FAST REORRG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366849310 / IMO IMO8975225 (DANA PRIDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366855060 / IMO unknown (NEW DEL MAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366857070 / IMO IMO9367475 (JET CAT EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366870830 / IMO IMO0000000 (GRANDIEGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366886630 / IMO unknown (EXY JOHNSON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366892000 / IMO unknown (JAMIE ANN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366897980 / IMO unknown (XIPHIAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366926740 / IMO IMO8987917 (TIM QUIGG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366938510 / IMO IMO7644271 (KLIHYAM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366943940 / IMO unknown (SUPER EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366943960 / IMO IMO8967888 (CATALINA EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366943970 / IMO IMO8967876 (ISLANDER EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366951730 / IMO unknown (JEFFREY M): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366953660 / IMO unknown (LIMERICK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366958230 / IMO unknown (PEGASUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366972660 / IMO IMO0000000 (GOOD FELLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366977270 / IMO unknown (VICTORY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366977380 / IMO unknown (FREELANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366978720 / IMO IMO9219575 (MILLENNIUM FALCON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366979370 / IMO IMO7932355 (EDITH FOSS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366983530 / IMO IMO8987929 (JOHN QUIGG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366988960 / IMO unknown (PATCONA II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366998830 / IMO unknown (ROYAL MELBOURNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 366998840 / IMO IMO9159713 (MILLENNIUM MAVERICK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367004260 / IMO unknown (CABRILLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367006280 / IMO unknown (CATALINA KING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367006770 / IMO unknown (ROBYN J): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367006790 / IMO unknown (VICKI ANN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367008990 / IMO IMO7201146 (EILEEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367014480 / IMO unknown (DURANGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367017440 / IMO IMO8964109 (PIPER INNESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367034960 / IMO unknown (PONO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367044560 / IMO unknown (PHINEAS BANNING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367049470 / IMO unknown (STEPHEN M WHITE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367095040 / IMO unknown (ENTERPRISE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367101530 / IMO unknown (CARIBE ALLIANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367104040 / IMO IMO8982565 (LUKE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367104080 / IMO IMO8982979 (PETER MAC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367110020 / IMO unknown (TARDIS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367113620 / IMO unknown (SPIRIT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367133910 / IMO unknown (BETHEL F GIFFORD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367134240 / IMO unknown (TRICIA G): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367136030 / IMO unknown (VIKING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367150450 / IMO unknown (OCEANSIDE 95): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367152940 / IMO unknown (OUTWARD BOUND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367168570 / IMO unknown (REGENTSEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367169120 / IMO unknown (TORONADO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367189890 / IMO IMO9383792 (ADELE ELISE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367192940 / IMO IMO8967890 (AVALON EXPRESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367196000 / IMO IMO7908005 (MOKIHANA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367199310 / IMO IMO8994142 (CATALINA JET): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367302540 / IMO IMO7210783 (SCORPIUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367303000 / IMO IMO9810525 (DELAWARE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367308610 / IMO unknown (SARAH C): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367309330 / IMO IMO7114288 (PACIFIC RAVEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367309970 / IMO unknown (AGUA MAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367311590 / IMO unknown (MISS CHRISTI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367314820 / IMO unknown (SUNDANCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367327340 / IMO IMO0000000 (SURLY MERMAID): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367328510 / IMO unknown (DEMAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367337510 / IMO unknown (MARINA HORNBLOWER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367345050 / IMO IMO0000000 (TRUE BLUE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367352670 / IMO IMO0000000 (PATIENCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367367880 / IMO unknown (ONLINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367368180 / IMO unknown (CHRISTY S): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367378410 / IMO IMO8402175 (CACHALOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367380940 / IMO unknown (THE SMALL CREW): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367381750 / IMO unknown (DREAM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367393250 / IMO IMO0000000 (APPLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367393270 / IMO unknown (NICHOLAS L): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367394780 / IMO unknown (ELECTRA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367395280 / IMO IMO9202352 (CLEAN OCEAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367396790 / IMO IMO9194177 (Z-FIVE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367404740 / IMO unknown (ELDORADO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367404860 / IMO unknown (FANTASEA ONE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367408930 / IMO unknown (LUCY FOSS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367414180 / IMO unknown (VALKYRIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367417780 / IMO unknown (TRAVELER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367422010 / IMO unknown (VALKYRIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367430660 / IMO unknown (CRYSTAL II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367452280 / IMO unknown (LAGUNA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367461940 / IMO unknown (DB LOS ANGELES): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367467080 / IMO unknown (TRADITION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367467120 / IMO unknown (AVA FOSS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367468890 / IMO unknown (MONKEY BIZ): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367470460 / IMO unknown (PRIME TIME): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367472050 / IMO unknown (DESTINY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367476990 / IMO unknown (KING'S RANSOM III): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367486370 / IMO IMO9271195 (NRC QUEST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367492920 / IMO IMO8978710 (KENNETH CARL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367493670 / IMO unknown (ESCAPADA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367500580 / IMO IMO0000000 (AMORITA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367503980 / IMO IMO9506722 (OCEAN FREEDOM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367506190 / IMO unknown (THALASSA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367507960 / IMO unknown (185 3): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367510010 / IMO unknown (MARIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367520510 / IMO unknown (OCEAN GUARDIAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367525340 / IMO unknown (SECOND WIND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367531160 / IMO unknown (HAU TREE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367533910 / IMO unknown (RYLACADE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367538260 / IMO IMO0000000 (CHELSEA MARIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367550710 / IMO unknown (TRITON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367559940 / IMO unknown (TRAILERHOOD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367565520 / IMO unknown (LANA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367570320 / IMO unknown (TRINITY ROSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367574410 / IMO unknown (PAKALA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367574860 / IMO unknown (WHITE SHARK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367576240 / IMO unknown (DUKE J): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367580930 / IMO IMO9759692 (TRIUMPHANT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367586220 / IMO unknown (STARRY DECISIS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367588190 / IMO unknown (TOP CAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367589030 / IMO unknown (PARADISO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367593450 / IMO IMO8970304 (SEA QUEEN IIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367599960 / IMO unknown (THE REAGAN YEARS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367602170 / IMO unknown (DRAGON FLY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367606290 / IMO IMO0000000 (SWEET DREAMS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367606790 / IMO unknown (AURELIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367616090 / IMO unknown (SEA FORCE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367616390 / IMO unknown (DOOR PRIZE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367616930 / IMO unknown (MAGICIAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367621070 / IMO unknown (II WORSHIP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367621160 / IMO unknown (FREEDOM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367621460 / IMO IMO0000000 (LOVE THE JOURNEY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367625810 / IMO IMO9765720 (VETERAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367627130 / IMO unknown (SEA CLOUD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367627850 / IMO unknown (KOKOMO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367632190 / IMO unknown (CHRISTINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367632370 / IMO unknown (ESTA BIEN II): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367636660 / IMO unknown (DREAM WEAVER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367637390 / IMO IMO0000000 (DREAM CATCHER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367641760 / IMO unknown (ASSIST HUNTINGTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367642530 / IMO IMO9772917 (BO BRUSCO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367642570 / IMO unknown (ALICE ANNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367642860 / IMO unknown (LA DI DA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367642960 / IMO unknown (GALADRIEL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367644720 / IMO unknown (IMAGINE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367645910 / IMO unknown (SATISFACTION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367647270 / IMO IMO8978174 (JOHN HENRY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367650150 / IMO unknown (LIONHEART): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367653670 / IMO unknown (ISLAND STARR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367654170 / IMO unknown (SHADOWFAX): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367655170 / IMO IMO0000000 (PACIFIC STAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367656250 / IMO unknown (PURA VIDA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367657060 / IMO unknown (SEA VENTURE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367660860 / IMO unknown (HYDE AWAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367661090 / IMO unknown (TRIGGERFISH V): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367661930 / IMO IMO9747819 (MICHELLE SLOAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367663980 / IMO IMO0000000 (BAIT'N SWITCH III): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367666020 / IMO IMO0000000 (M/V LA MER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367666080 / IMO IMO0000000 (PELAGIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367669070 / IMO IMO0000000 (COOP DE VILLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367669230 / IMO unknown (HALF MOON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367670040 / IMO IMO0000000 (SHOOTING STAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367672140 / IMO unknown (MAURETANIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367676540 / IMO unknown (TALLY HO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367681720 / IMO IMO8986133 (CATALINA DUKE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367682780 / IMO unknown (INCEPTION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367682910 / IMO unknown (SURFSIDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367688000 / IMO IMO9244673 (ALASKAN NAVIGATOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367691110 / IMO unknown (WICKED): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367692520 / IMO unknown (NEVER SAY NEVER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367693690 / IMO IMO7035327 (KELLY C): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367697580 / IMO unknown (GEORGIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367702980 / IMO unknown (BUENA VENTURA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367704790 / IMO unknown (CHRISTOPHER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367705180 / IMO unknown (LORELEI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367709320 / IMO unknown (QIQI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367711690 / IMO unknown (FLORETTA G): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367717020 / IMO unknown (NEVER 2 NAUTI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367719100 / IMO IMO9816012 (DR. HANK KAPLAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367719640 / IMO IMO8793562 (CATALINA PROVIDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367724740 / IMO IMO8793328 (LA ESPADA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367727960 / IMO unknown (CELTIC PRIDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367732480 / IMO unknown (WINDLESS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367733880 / IMO unknown (HIGH PRYORITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367743280 / IMO unknown (BRIGADOON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367744470 / IMO IMO9068809 (BLARNEY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367751940 / IMO IMO0000000 (JAMMIN'): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367753570 / IMO unknown (BON VOYAGE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367755610 / IMO unknown (ALL THE WAY THERE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367758240 / IMO unknown (LUCY FRANCO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367763560 / IMO unknown (NEXT CHAPTER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367765860 / IMO unknown (SEACRET): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367767350 / IMO unknown (TROPIC THUNDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367769740 / IMO unknown (BABA BUOY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367770690 / IMO unknown (KIDS STUFF): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367776050 / IMO IMO8842416 (PACIFIC PATRIOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367778930 / IMO unknown (MISSBEEHAVN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367790860 / IMO unknown (BETTY L): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367791180 / IMO IMO0000000 (ENDLESS SUMMER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367791650 / IMO unknown (PESCATORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367791820 / IMO IMO0000000 (SALTE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 367796460 / IMO IMO0000000 (LAPPD BOAT 40): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368000890 / IMO IMO7517478 (BETTY R GAMBARELLA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368006740 / IMO unknown (OH-COOP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368008180 / IMO unknown (VICTORIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368010330 / IMO unknown (RICH PADDEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368011010 / IMO IMO0000000 (HATTENUFF): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368011930 / IMO IMO0000000 (LANI KAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368014440 / IMO unknown (MONTE CARLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368021110 / IMO IMO0000000 (SOME TUESDAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368024590 / IMO IMO0000000 (BOTTOM SCRATCHER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368024740 / IMO unknown (PILOT BOAT ORION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368027890 / IMO IMO0000000 (FIT TO BE BIT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368031490 / IMO unknown (ENDLESS VENTURE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368032550 / IMO IMO0000000 (IBIZA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368032910 / IMO IMO0000000 (ARCTURUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368036440 / IMO IMO0000000 (TIBURON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368037690 / IMO IMO0000000 (BARCA NOASTRA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368040680 / IMO IMO0000000 (FANDANGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368047040 / IMO IMO0000000 (ADVENTURE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368048380 / IMO IMO0000000 (TAVISH B.): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368051830 / IMO unknown (LANI KAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368059280 / IMO IMO0000000 (SEA SHIFTER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368064650 / IMO unknown (KIN SHIP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368066260 / IMO IMO0000000 (LA VIGIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368067370 / IMO IMO0000000 (ALEXANDRU): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368071660 / IMO IMO0000000 (Y-KNOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368073090 / IMO unknown (AMERICAN PRIDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368073410 / IMO IMO0000000 (ADMIRAL XL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368073680 / IMO IMO0000000 (TEASIP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368074370 / IMO IMO0000000 (INFINITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368076520 / IMO IMO0000000 (CABRILLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368078070 / IMO IMO0000000 (THUNDERBIRD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368084540 / IMO unknown (DELTA TERESA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368085340 / IMO IMO0000000 (CRYSTAL BAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368088820 / IMO unknown (MORTY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368089050 / IMO IMO0000000 (STANLEY'S CUP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368090330 / IMO IMO0000000 (TOURIST): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368090380 / IMO IMO0000000 (MARLIN MAGIC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368092130 / IMO IMO0000000 (SUMMERWIND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368101520 / IMO IMO0000000 (SEPTEMBER BLISS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368104220 / IMO IMO0000000 (SECOND VERSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368106450 / IMO IMO0000000 (LADY KATE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368106540 / IMO IMO0000000 (JIMNI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368111810 / IMO IMO0000000 (FISH LIMO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368112360 / IMO IMO0000000 (VALKYRIE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368114150 / IMO IMO0000000 (BIG BLUE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368117610 / IMO IMO0000000 (FRENCH KISSING LIFE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368117820 / IMO IMO0000000 (VOYAGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368117830 / IMO IMO0000000 (SIDE HUSTLE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368118630 / IMO IMO0000000 (FUN ANI'T EASY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368119780 / IMO IMO0000000 (KEELDRAGGER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368121180 / IMO IMO0000000 (LAPPD BOAT 42): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368121980 / IMO IMO0000000 (MOONLIGHT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368125540 / IMO IMO0000000 (KALAE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368126590 / IMO IMO0000000 (CIELO MAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368129380 / IMO IMO0000000 (HANALEI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368131680 / IMO IMO0000000 (BLUE FIBER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368136440 / IMO IMO0000000 (CONSTELLATION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368136950 / IMO unknown (HERCULES): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368139590 / IMO IMO0000000 (SECOND STAR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368141710 / IMO IMO0000000 (MARCELLA MAE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368146890 / IMO IMO0000000 (BIG DIPPER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368148950 / IMO IMO0000000 (ENDEAVOUR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368152670 / IMO IMO0000000 (QUANTUM): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368153940 / IMO IMO0000000 (UNO MAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368154350 / IMO IMO0000000 (TALL COTTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368155570 / IMO IMO0000000 (PARLAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368158150 / IMO IMO0000000 (GALILEO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368159190 / IMO unknown (PILOT BOAT POLARIS 3): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368164530 / IMO unknown (ANGELS PILOT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368164540 / IMO unknown (ANGELS NAVIGATOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368165770 / IMO unknown (V.A.CABRILLO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368171260 / IMO unknown (MADELINE B HAMILTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368171390 / IMO unknown (BROOKS M HAMILTON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368172870 / IMO IMO0000000 (SEAHORSE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368174350 / IMO IMO0000000 (PANTA REI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368180040 / IMO IMO0000000 (BE CHUMMING): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368180390 / IMO IMO0000000 (THIRD TRI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368190590 / IMO unknown (BEAUTIFUL DAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368192980 / IMO unknown (PATTY D): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368200240 / IMO IMO0000000 (PACIFIC MOON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368202310 / IMO IMO0000000 (OSPREY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368204860 / IMO IMO0000000 (FELINA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368208010 / IMO IMO0000000 (SERENITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368208950 / IMO IMO0000000 (BOTTOM FEEDER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368212610 / IMO IMO0000000 (FREE REIN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368214080 / IMO IMO0000000 (REEFWALKER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368215830 / IMO IMO0000000 (GRACE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368215840 / IMO IMO0000000 (EL PATRON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368216620 / IMO IMO0000000 (LA DULCE VIDA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368850000 / IMO IMO7390105 (CAPE INSCRIPTION): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 368948000 / IMO unknown (USS RUSHMORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 369322000 / IMO IMO9848510 (CAPE ANN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 369725000 / IMO unknown (IRVING JOHNSON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 369970408 / IMO unknown (BUNKER HILL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 370892000 / IMO IMO9399002 (MSC DANIELA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 370930000 / IMO IMO9398371 (MSC IVANA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 371274000 / IMO IMO9502958 (MAERSK ENSENADA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 371713000 / IMO IMO9527403 (CHALLENGE PROCYON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 372914000 / IMO IMO9336050 (MORNING CONDUCTOR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 373069000 / IMO IMO9484481 (MSC AURORA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 374136000 / IMO IMO9081825 (OPAL SEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 374158000 / IMO IMO0000000 (LOTTUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 374527000 / IMO IMO9802384 (CARNIVAL PANORAMA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 376404000 / IMO IMO6711883 (NAUTILUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 377769000 / IMO IMO0000000 (SAIGON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 378113463 / IMO IMO0000000 (BOZ CAT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 414239000 / IMO IMO9232113 (ZHONG GU JI LIN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 414348000 / IMO IMO9400148 (ZHONG GU JIANG SU): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 414349000 / IMO IMO9400124 (ZHONG GU FU JIAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 414366000 / IMO IMO9484510 (REN JIAN 27): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 431027000 / IMO IMO9356701 (ONE THESEUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 431080000 / IMO IMO9741372 (ONE BLUE JAY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 431772000 / IMO IMO9741449 (ONE OWL): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 441487000 / IMO IMO9626003 (PAN AMBER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477056400 / IMO IMO9334923 (COSCO OCEANIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477096300 / IMO IMO9708473 (YM WREATH): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477107200 / IMO IMO9355551 (COSCO PACIFIC): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477110700 / IMO IMO9354894 (ATLANTIC LILY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477139200 / IMO IMO9760639 (MOUNT NICHOLSON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477189300 / IMO IMO9355575 (COSCO TAICANG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477271300 / IMO IMO9645906 (CSCL YELLOW SEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477293900 / IMO IMO9645865 (CSCL SUMMER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477620700 / IMO IMO9740081 (OCEAN ANG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477634700 / IMO IMO9231810 (ZIM NEW YORK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477637600 / IMO IMO9645920 (CSCL SOUTH CHINA SEA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477654500 / IMO IMO9760598 (MOUNT CAMERON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477684600 / IMO IMO9763631 (MOUNT ASO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477686700 / IMO IMO9197002 (SAGA ANDORINHA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477830800 / IMO IMO9301859 (SEASPAN MANILA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477845600 / IMO IMO9516454 (COSCO ITALY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 477914200 / IMO IMO9458420 (HUANGHAI PIONEER): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 518100533 / IMO IMO0000000 (SUSAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538001664 / IMO IMO9156474 (REGATTA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538002953 / IMO IMO9302566 (SCT SANTIAGO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538002955 / IMO IMO9302578 (SC MARA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538003817 / IMO IMO9441283 (CRANE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538004329 / IMO IMO9594614 (DORADO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538004784 / IMO IMO9599157 (AMPHITRITE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538005503 / IMO IMO9702405 (GLOVIS SUNRISE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538005592 / IMO IMO9308417 (JEJU ISLAND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538005994 / IMO IMO9737747 (NAVIG8 PRIDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538006207 / IMO IMO9263320 (HOPE ISLAND): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538007596 / IMO IMO9380374 (CITRUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538007622 / IMO IMO9324863 (NAVIOS VERDE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538007692 / IMO IMO9329423 (SUPER LYDIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538009073 / IMO IMO9363429 (TS MANILA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 538071492 / IMO IMO0000000 (NOMAD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563022200 / IMO IMO9761475 (XIN WEI YANG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563048400 / IMO IMO9312987 (ONE OLYMPUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563052600 / IMO IMO9484560 (CAP JACKSON): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563075900 / IMO IMO9841627 (MARLIN SHIKOKU): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563076400 / IMO IMO9701164 (NORD TITAN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563079000 / IMO IMO9416989 (NYK ROMULUS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563118100 / IMO IMO9875355 (X-PRESS MEKONG): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563131600 / IMO IMO9433066 (A DAISEN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 563313000 / IMO IMO9224506 (WAN HAI 611): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 564853000 / IMO IMO9424613 (THOR FORTUNE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 565155000 / IMO IMO9424601 (THOR FRIENDSHIP): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 565425000 / IMO IMO9342700 (WAN HAI 316): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 565565000 / IMO IMO9321017 (MOL PACE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 565747000 / IMO IMO9342516 (MAERSK ALFIRK): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 566828000 / IMO IMO9457646 (WAN HAI 515): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636013530 / IMO IMO9256224 (SINGAPORE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636014128 / IMO IMO9382968 (SALAMINA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636014430 / IMO IMO9382188 (KEFALONIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636014690 / IMO IMO939760200 (CMA CGM TOPAZ): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636015660 / IMO IMO9649835 (CAP CAPRICORN): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636015806 / IMO IMO9625528 (HYUNDAI PRESTIGE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636015950 / IMO IMO9625542 (HYUNDAI PARAMOUNT): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636016179 / IMO IMO9706281 (BOX ENDEAVOUR): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636016203 / IMO IMO9322358 (ZIM INDIA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636016988 / IMO IMO9323895 (SHINANO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636017730 / IMO IMO9357080 (CHIQUITA VENTURE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636017857 / IMO IMO9778727 (AQUAPUELCHE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636018271 / IMO IMO9800398 (SANTA CAROLINA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636018276 / IMO IMO9770763 (MSC GAYANE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636018471 / IMO IMO9395953 (NAVIOS FELICITAS): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636019086 / IMO IMO9312937 (SM NINGBO): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636019984 / IMO IMO9860922 (YM TOTALITY): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636020912 / IMO IMO9321718 (CAP PHILIPPE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636021005 / IMO IMO9338084 (MATSON MOLOKAI): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636090862 / IMO IMO9297840 (JPO LIBRA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636091232 / IMO IMO9314985 (E R MARTINIQUE): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636091385 / IMO IMO9348467 (NORTHERN GUILD): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636091473 / IMO IMO9349801 (MSC CORDOBA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+- MMSI 636091959 / IMO IMO9460356 (MSC SAVONA): posterior 9.19791520313753e-08 — possible source
+  - fit 0.0 (precision 0.0, recall 0.0); priors: proximity/trajectory fit above, AIS gap 0.0, speed drop 0.0, course deviation 0.0, vessel type 0.0
+
+## Timeline
+- MMSI 338222231: candidate release window ['2021-10-02T21:49:52+00:00', '2021-10-02T22:19:52+00:00'], AIS gaps: [['2021-10-02T18:48:34+00:00', '2021-10-02T23:19:55+00:00']]
+- MMSI 367720740: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00'], AIS gaps: [['2021-10-02T18:49:32+00:00', '2021-10-02T23:58:27+00:00']]
+- MMSI 367468470: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00'], AIS gaps: [['2021-10-02T16:19:06+00:00', '2021-10-03T01:42:21+00:00']]
+- MMSI 338353395: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-01T18:29:12+00:00', '2021-10-01T23:26:53+00:00']]
+- MMSI 367321470: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-02T18:39:57+00:00', '2021-10-02T23:52:30+00:00']]
+- MMSI 368006050: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00'], AIS gaps: [['2021-10-02T00:50:03+00:00', '2021-10-02T16:41:23+00:00'], ['2021-10-02T18:00:23+00:00', '2021-10-02T23:37:25+00:00']]
+- MMSI 338345509: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00'], AIS gaps: [['2021-10-01T20:54:07+00:00', '2021-10-02T01:20:38+00:00'], ['2021-10-02T01:20:38+00:00', '2021-10-02T20:29:24+00:00']]
+- MMSI 367727860: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-01T02:36:19+00:00', '2021-10-02T16:17:11+00:00']]
+- MMSI 338033594: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-01T19:27:28+00:00', '2021-10-01T22:09:22+00:00'], ['2021-10-02T01:04:52+00:00', '2021-10-02T18:03:10+00:00'], ['2021-10-02T19:22:50+00:00', '2021-10-02T23:16:24+00:00']]
+- MMSI 338353394: candidate release window ['2021-10-02T19:49:52+00:00', '2021-10-02T20:19:52+00:00'], AIS gaps: [['2021-10-01T22:50:41+00:00', '2021-10-02T18:18:11+00:00']]
+- MMSI 338363417: candidate release window ['2021-10-02T21:49:52+00:00', '2021-10-02T22:19:52+00:00'], AIS gaps: [['2021-10-01T19:41:06+00:00', '2021-10-02T19:04:32+00:00']]
+- MMSI 338400079: candidate release window ['2021-10-02T20:49:52+00:00', '2021-10-02T21:19:52+00:00'], AIS gaps: [['2021-10-01T23:59:25+00:00', '2021-10-02T17:31:42+00:00']]
+- MMSI 368210670: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00'], AIS gaps: [['2021-10-02T01:25:22+00:00', '2021-10-02T14:00:11+00:00'], ['2021-10-02T17:14:49+00:00', '2021-10-02T18:00:31+00:00'], ['2021-10-02T21:49:54+00:00', '2021-10-02T23:20:34+00:00']]
+- MMSI 367770240: candidate release window ['2021-10-02T21:49:52+00:00', '2021-10-02T22:19:52+00:00'], AIS gaps: [['2021-10-01T09:58:18+00:00', '2021-10-01T12:31:21+00:00']]
+- MMSI 338182576: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00'], AIS gaps: [['2021-10-01T22:01:55+00:00', '2021-10-02T16:35:16+00:00'], ['2021-10-02T17:14:10+00:00', '2021-10-02T18:01:33+00:00'], ['2021-10-02T21:49:55+00:00', '2021-10-02T22:59:41+00:00']]
+- MMSI 367548450: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-02T15:50:46+00:00', '2021-10-02T16:22:42+00:00']]
+- MMSI 367623980: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00'], AIS gaps: [['2021-10-02T19:28:32+00:00', '2021-10-02T20:27:31+00:00'], ['2021-10-02T21:00:30+00:00', '2021-10-02T23:40:00+00:00']]
+- MMSI 367676070: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:01+00:00', '2021-10-01T12:32:00+00:00'], ['2021-10-01T14:32:00+00:00', '2021-10-01T15:02:01+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:02:01+00:00']]
+- MMSI 368149710: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:00+00:00', '2021-10-01T12:33:00+00:00']]
+- MMSI 338125218: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:55+00:00', '2021-10-01T12:36:55+00:00']]
+- MMSI 338347197: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00'], AIS gaps: [['2021-10-02T05:14:55+00:00', '2021-10-02T19:26:53+00:00']]
+- MMSI 338347057: candidate release window ['2021-10-02T09:49:52+00:00', '2021-10-02T10:19:52+00:00'], AIS gaps: [['2021-10-02T02:48:37+00:00', '2021-10-02T16:10:21+00:00']]
+- MMSI 338392038: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:29+00:00', '2021-10-01T12:32:32+00:00'], ['2021-10-01T21:00:19+00:00', '2021-10-01T21:58:02+00:00'], ['2021-10-02T16:07:06+00:00', '2021-10-02T17:00:32+00:00']]
+- MMSI 338397875: candidate release window ['2021-10-02T19:49:52+00:00', '2021-10-02T20:19:52+00:00'], AIS gaps: [['2021-10-01T05:48:38+00:00', '2021-10-01T06:24:14+00:00'], ['2021-10-01T06:32:49+00:00', '2021-10-01T07:06:07+00:00'], ['2021-10-01T08:11:57+00:00', '2021-10-01T08:45:06+00:00'], ['2021-10-01T09:23:57+00:00', '2021-10-01T10:00:12+00:00'], ['2021-10-01T10:12:16+00:00', '2021-10-01T12:32:49+00:00'], ['2021-10-02T00:23:11+00:00', '2021-10-02T01:12:51+00:00'], ['2021-10-02T01:37:06+00:00', '2021-10-02T06:28:11+00:00'], ['2021-10-02T06:28:11+00:00', '2021-10-02T17:04:36+00:00']]
+- MMSI 367691660: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00'], AIS gaps: [['2021-10-01T02:13:02+00:00', '2021-10-01T03:00:03+00:00'], ['2021-10-01T10:16:23+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T22:29:13+00:00', '2021-10-02T12:15:06+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:02:00+00:00', '2021-10-02T18:00:06+00:00']]
+- MMSI 367036960: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00'], AIS gaps: [['2021-10-01T15:59:38+00:00', '2021-10-01T17:10:30+00:00'], ['2021-10-01T18:12:20+00:00', '2021-10-01T19:26:02+00:00'], ['2021-10-01T21:37:43+00:00', '2021-10-02T23:51:10+00:00']]
+- MMSI 338356245: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00']
+- MMSI 338380021: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:34+00:00', '2021-10-01T12:31:32+00:00']]
+- MMSI 367163340: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:10+00:00', '2021-10-01T12:33:10+00:00']]
+- MMSI 367399740: candidate release window ['2021-10-02T20:49:52+00:00', '2021-10-02T21:19:52+00:00'], AIS gaps: [['2021-10-01T22:39:01+00:00', '2021-10-02T17:02:58+00:00'], ['2021-10-02T22:36:01+00:00', '2021-10-03T00:24:06+00:00']]
+- MMSI 338155973: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00']
+- MMSI 338238365: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00']
+- MMSI 244710934: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00'], AIS gaps: [['2021-10-01T21:05:29+00:00', '2021-10-02T18:08:36+00:00']]
+- MMSI 338330262: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00'], AIS gaps: [['2021-10-02T14:15:25+00:00', '2021-10-02T15:00:11+00:00']]
+- MMSI 367712710: candidate release window ['2021-10-01T07:19:52+00:00', '2021-10-01T07:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:45+00:00', '2021-10-01T12:30:54+00:00']]
+- MMSI 368030420: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338353348: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00'], AIS gaps: [['2021-10-01T10:17:10+00:00', '2021-10-01T12:32:09+00:00']]
+- MMSI 338179205: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:09+00:00', '2021-10-01T12:32:08+00:00']]
+- MMSI 338179266: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-02T00:33:51+00:00', '2021-10-02T15:08:42+00:00'], ['2021-10-02T15:13:42+00:00', '2021-10-02T15:47:09+00:00'], ['2021-10-02T17:02:31+00:00', '2021-10-02T22:41:00+00:00']]
+- MMSI 338223624: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:45+00:00', '2021-10-01T12:33:46+00:00'], ['2021-10-02T16:25:16+00:00', '2021-10-02T17:03:47+00:00']]
+- MMSI 338175473: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00']
+- MMSI 338310616: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00']
+- MMSI 338156658: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:12+00:00', '2021-10-01T12:31:50+00:00']]
+- MMSI 338316792: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:17+00:00', '2021-10-01T12:33:18+00:00']]
+- MMSI 338330992: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00'], AIS gaps: [['2021-10-01T10:11:40+00:00', '2021-10-01T12:32:41+00:00']]
+- MMSI 368123940: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:59+00:00', '2021-10-01T12:34:01+00:00']]
+- MMSI 338217739: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00'], AIS gaps: [['2021-10-02T01:00:30+00:00', '2021-10-02T07:06:29+00:00'], ['2021-10-02T07:06:29+00:00', '2021-10-02T20:29:53+00:00']]
+- MMSI 338149432: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:38+00:00', '2021-10-01T12:32:38+00:00'], ['2021-10-02T18:19:59+00:00', '2021-10-02T20:12:43+00:00'], ['2021-10-02T21:46:23+00:00', '2021-10-02T23:22:16+00:00']]
+- MMSI 338162651: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00']
+- MMSI 367312850: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00']
+- MMSI 338388562: candidate release window ['2021-10-02T21:49:52+00:00', '2021-10-02T22:19:52+00:00'], AIS gaps: [['2021-10-02T15:12:56+00:00', '2021-10-02T19:40:46+00:00'], ['2021-10-02T20:29:50+00:00', '2021-10-02T21:51:47+00:00']]
+- MMSI 338390278: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00'], AIS gaps: [['2021-10-01T20:06:02+00:00', '2021-10-02T17:15:38+00:00']]
+- MMSI 367652650: candidate release window ['2021-10-01T05:19:52+00:00', '2021-10-01T05:49:52+00:00'], AIS gaps: [['2021-10-01T03:26:22+00:00', '2021-10-01T06:48:10+00:00'], ['2021-10-01T06:48:10+00:00', '2021-10-01T08:29:10+00:00'], ['2021-10-01T08:40:10+00:00', '2021-10-01T09:31:04+00:00'], ['2021-10-01T09:31:04+00:00', '2021-10-01T15:30:26+00:00']]
+- MMSI 338254766: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00'], AIS gaps: [['2021-10-01T21:18:55+00:00', '2021-10-01T22:15:45+00:00']]
+- MMSI 319086100: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:17+00:00', '2021-10-01T12:33:31+00:00'], ['2021-10-01T18:27:31+00:00', '2021-10-01T19:20:15+00:00'], ['2021-10-02T00:31:14+00:00', '2021-10-02T17:41:59+00:00'], ['2021-10-02T22:35:29+00:00', '2021-10-02T23:28:21+00:00']]
+- MMSI 338326832: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00']
+- MMSI 368082510: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00']
+- MMSI 367559470: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:30+00:00', '2021-10-01T12:36:30+00:00']]
+- MMSI 368112610: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00'], AIS gaps: [['2021-10-02T01:16:47+00:00', '2021-10-02T16:45:11+00:00']]
+- MMSI 367795790: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00'], AIS gaps: [['2021-10-02T01:01:46+00:00', '2021-10-02T02:00:15+00:00'], ['2021-10-02T02:18:17+00:00', '2021-10-02T07:06:46+00:00'], ['2021-10-02T07:15:47+00:00', '2021-10-02T18:15:20+00:00']]
+- MMSI 338396035: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-01T17:47:07+00:00', '2021-10-01T23:14:01+00:00']]
+- MMSI 338228058: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00'], AIS gaps: [['2021-10-02T16:09:35+00:00', '2021-10-02T17:00:36+00:00'], ['2021-10-02T20:49:00+00:00', '2021-10-02T21:35:35+00:00'], ['2021-10-02T21:35:35+00:00', '2021-10-02T22:14:35+00:00']]
+- MMSI 338680000: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-01T17:22:35+00:00', '2021-10-01T18:00:19+00:00']]
+- MMSI 367547310: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00'], AIS gaps: [['2021-10-02T01:19:03+00:00', '2021-10-02T16:21:43+00:00']]
+- MMSI 368042980: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00'], AIS gaps: [['2021-10-01T20:55:56+00:00', '2021-10-01T21:43:36+00:00'], ['2021-10-02T01:00:13+00:00', '2021-10-02T02:14:12+00:00'], ['2021-10-02T02:14:12+00:00', '2021-10-02T07:06:45+00:00'], ['2021-10-02T07:06:45+00:00', '2021-10-02T20:11:41+00:00']]
+- MMSI 338233446: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00'], AIS gaps: [['2021-10-01T17:21:51+00:00', '2021-10-01T19:42:16+00:00'], ['2021-10-01T21:31:13+00:00', '2021-10-01T23:19:34+00:00']]
+- MMSI 338145832: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00'], AIS gaps: [['2021-10-03T00:15:56+00:00', '2021-10-03T01:02:56+00:00']]
+- MMSI 366983980: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:39+00:00', '2021-10-01T12:47:38+00:00']]
+- MMSI 368048740: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00']
+- MMSI 338231624: candidate release window ['2021-10-01T11:19:52+00:00', '2021-10-01T11:49:52+00:00'], AIS gaps: [['2021-10-01T03:42:46+00:00', '2021-10-01T04:49:57+00:00'], ['2021-10-01T10:15:35+00:00', '2021-10-01T12:33:02+00:00'], ['2021-10-01T18:26:04+00:00', '2021-10-01T19:20:09+00:00'], ['2021-10-01T23:25:44+00:00', '2021-10-02T01:13:56+00:00'], ['2021-10-02T10:03:54+00:00', '2021-10-02T11:58:33+00:00'], ['2021-10-02T18:15:32+00:00', '2021-10-02T19:53:13+00:00']]
+- MMSI 367158550: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-02T00:22:43+00:00', '2021-10-02T12:23:07+00:00'], ['2021-10-02T16:25:38+00:00', '2021-10-02T17:00:18+00:00']]
+- MMSI 367546320: candidate release window ['2021-10-03T00:49:52+00:00', '2021-10-03T01:19:52+00:00']
+- MMSI 338317292: candidate release window ['2021-10-02T19:49:52+00:00', '2021-10-02T20:19:52+00:00']
+- MMSI 367450790: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:52+00:00', '2021-10-01T12:30:51+00:00'], ['2021-10-02T00:27:52+00:00', '2021-10-02T01:00:51+00:00'], ['2021-10-02T02:24:55+00:00', '2021-10-02T02:57:53+00:00']]
+- MMSI 338377026: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00'], AIS gaps: [['2021-10-01T22:58:42+00:00', '2021-10-02T16:20:15+00:00']]
+- MMSI 338186393: candidate release window ['2021-10-02T21:49:52+00:00', '2021-10-02T22:19:52+00:00']
+- MMSI 368190720: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00'], AIS gaps: [['2021-10-01T10:07:40+00:00', '2021-10-01T12:49:49+00:00'], ['2021-10-01T20:19:45+00:00', '2021-10-01T20:56:00+00:00'], ['2021-10-01T23:08:13+00:00', '2021-10-02T00:02:11+00:00'], ['2021-10-02T05:01:42+00:00', '2021-10-02T05:31:47+00:00'], ['2021-10-02T11:25:55+00:00', '2021-10-02T11:56:02+00:00'], ['2021-10-02T13:25:55+00:00', '2021-10-02T14:14:11+00:00']]
+- MMSI 338228516: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:06+00:00', '2021-10-01T12:33:06+00:00']]
+- MMSI 338336066: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00']
+- MMSI 367488450: candidate release window ['2021-10-01T08:19:52+00:00', '2021-10-01T08:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:11+00:00', '2021-10-01T12:32:10+00:00']]
+- MMSI 367799570: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-01T23:10:08+00:00', '2021-10-02T15:43:46+00:00'], ['2021-10-02T16:05:55+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-02T17:01:10+00:00', '2021-10-02T18:00:07+00:00']]
+- MMSI 367573720: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:38+00:00', '2021-10-01T12:31:39+00:00']]
+- MMSI 368090620: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:32:03+00:00']]
+- MMSI 538070708: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:25+00:00', '2021-10-01T12:32:25+00:00'], ['2021-10-01T16:11:26+00:00', '2021-10-01T17:02:26+00:00'], ['2021-10-02T17:15:17+00:00', '2021-10-02T18:00:09+00:00']]
+- MMSI 338338114: candidate release window ['2021-10-02T20:49:52+00:00', '2021-10-02T21:19:52+00:00']
+- MMSI 338364031: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:02+00:00', '2021-10-01T12:33:03+00:00']]
+- MMSI 367464150: candidate release window ['2021-10-01T10:19:52+00:00', '2021-10-01T10:49:52+00:00'], AIS gaps: [['2021-10-01T02:13:43+00:00', '2021-10-01T03:01:42+00:00'], ['2021-10-01T10:16:45+00:00', '2021-10-01T12:31:44+00:00']]
+- MMSI 367760290: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:19+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T05:01:29+00:00', '2021-10-01T05:56:29+00:00'], ['2021-10-01T10:57:30+00:00', '2021-10-01T11:36:39+00:00'], ['2021-10-01T14:08:00+00:00', '2021-10-01T14:44:00+00:00'], ['2021-10-01T17:26:20+00:00', '2021-10-01T18:00:03+00:00'], ['2021-10-02T00:23:20+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T16:05:39+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-03T00:00:20+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 368121190: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-01T21:54:58+00:00', '2021-10-01T23:48:09+00:00'], ['2021-10-02T00:50:48+00:00', '2021-10-02T18:53:12+00:00'], ['2021-10-03T00:15:46+00:00', '2021-10-03T01:26:33+00:00']]
+- MMSI 338239389: candidate release window ['2021-10-01T04:19:52+00:00', '2021-10-01T04:49:52+00:00'], AIS gaps: [['2021-10-01T10:09:39+00:00', '2021-10-01T12:36:39+00:00'], ['2021-10-01T16:09:38+00:00', '2021-10-01T19:58:01+00:00']]
+- MMSI 338383928: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:37:04+00:00'], ['2021-10-02T13:10:08+00:00', '2021-10-02T14:01:03+00:00']]
+- MMSI 338321972: candidate release window ['2021-10-01T10:19:52+00:00', '2021-10-01T10:49:52+00:00'], AIS gaps: [['2021-10-01T03:17:42+00:00', '2021-10-01T03:59:40+00:00'], ['2021-10-01T04:56:40+00:00', '2021-10-01T06:05:42+00:00'], ['2021-10-01T06:05:42+00:00', '2021-10-01T07:53:40+00:00'], ['2021-10-01T07:53:40+00:00', '2021-10-01T09:14:40+00:00'], ['2021-10-01T09:14:40+00:00', '2021-10-01T10:11:40+00:00'], ['2021-10-01T10:11:40+00:00', '2021-10-01T12:44:40+00:00'], ['2021-10-01T13:59:40+00:00', '2021-10-01T14:38:40+00:00'], ['2021-10-01T19:29:43+00:00', '2021-10-01T20:26:40+00:00'], ['2021-10-02T08:11:36+00:00', '2021-10-02T10:26:37+00:00'], ['2021-10-02T10:38:36+00:00', '2021-10-02T11:17:37+00:00'], ['2021-10-02T16:28:27+00:00', '2021-10-02T21:46:43+00:00']]
+- MMSI 338181757: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00']
+- MMSI 338313036: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T04:08:04+00:00', '2021-10-01T23:39:43+00:00']]
+- MMSI 366918910: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:51+00:00', '2021-10-01T12:32:54+00:00']]
+- MMSI 338380563: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:06+00:00']]
+- MMSI 338394511: candidate release window ['2021-10-01T16:19:52+00:00', '2021-10-01T16:49:52+00:00'], AIS gaps: [['2021-10-01T10:13:26+00:00', '2021-10-01T12:31:30+00:00'], ['2021-10-02T02:01:27+00:00', '2021-10-02T03:01:28+00:00'], ['2021-10-02T17:22:29+00:00', '2021-10-02T18:01:26+00:00']]
+- MMSI 338034287: candidate release window ['2021-10-02T04:49:52+00:00', '2021-10-02T05:19:52+00:00'], AIS gaps: [['2021-10-01T05:05:03+00:00', '2021-10-01T05:55:57+00:00'], ['2021-10-01T09:18:59+00:00', '2021-10-01T12:49:41+00:00'], ['2021-10-01T12:53:08+00:00', '2021-10-01T13:34:05+00:00'], ['2021-10-01T18:26:06+00:00', '2021-10-01T19:24:12+00:00'], ['2021-10-02T00:31:43+00:00', '2021-10-02T01:57:40+00:00'], ['2021-10-02T05:05:11+00:00', '2021-10-02T05:45:03+00:00'], ['2021-10-02T07:50:02+00:00', '2021-10-02T10:06:29+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-02T18:21:00+00:00', '2021-10-02T19:47:41+00:00']]
+- MMSI 367320870: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:55+00:00', '2021-10-01T12:40:54+00:00']]
+- MMSI 338921000: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00'], AIS gaps: [['2021-10-01T14:22:08+00:00', '2021-10-01T15:00:04+00:00'], ['2021-10-01T17:02:34+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-02T00:23:43+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T01:01:02+00:00', '2021-10-02T02:05:13+00:00'], ['2021-10-02T14:16:19+00:00', '2021-10-02T15:00:02+00:00'], ['2021-10-02T15:16:02+00:00', '2021-10-02T16:00:03+00:00'], ['2021-10-02T16:01:06+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T23:59:59+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 538005806: candidate release window ['2021-10-01T07:19:52+00:00', '2021-10-01T07:49:52+00:00'], AIS gaps: [['2021-10-01T10:11:48+00:00', '2021-10-01T12:32:48+00:00'], ['2021-10-01T14:08:50+00:00', '2021-10-01T15:05:49+00:00']]
+- MMSI 338345162: candidate release window ['2021-10-01T13:19:52+00:00', '2021-10-01T13:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:21+00:00', '2021-10-01T12:31:22+00:00']]
+- MMSI 338354382: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:50+00:00', '2021-10-01T12:34:07+00:00']]
+- MMSI 338398526: candidate release window ['2021-10-01T10:49:52+00:00', '2021-10-01T11:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:37+00:00', '2021-10-01T12:41:08+00:00'], ['2021-10-01T19:37:08+00:00', '2021-10-01T20:21:35+00:00'], ['2021-10-01T20:21:35+00:00', '2021-10-01T20:51:36+00:00'], ['2021-10-01T20:51:36+00:00', '2021-10-01T21:42:35+00:00'], ['2021-10-01T22:03:35+00:00', '2021-10-01T22:54:36+00:00'], ['2021-10-01T22:54:36+00:00', '2021-10-01T23:34:01+00:00'], ['2021-10-02T00:07:30+00:00', '2021-10-02T00:43:30+00:00'], ['2021-10-02T01:19:31+00:00', '2021-10-02T03:07:25+00:00'], ['2021-10-02T03:34:22+00:00', '2021-10-02T08:00:39+00:00'], ['2021-10-02T08:13:06+00:00', '2021-10-02T10:27:39+00:00'], ['2021-10-02T11:47:08+00:00', '2021-10-02T18:38:34+00:00'], ['2021-10-02T18:38:34+00:00', '2021-10-02T20:26:04+00:00'], ['2021-10-02T20:26:04+00:00', '2021-10-02T21:58:32+00:00'], ['2021-10-02T22:05:31+00:00', '2021-10-02T23:18:25+00:00']]
+- MMSI 368069570: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:17:09+00:00', '2021-10-01T12:32:09+00:00']]
+- MMSI 338398675: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:26+00:00', '2021-10-01T12:36:26+00:00']]
+- MMSI 236000990: candidate release window ['2021-10-01T11:19:52+00:00', '2021-10-01T11:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:25+00:00', '2021-10-01T12:34:24+00:00']]
+- MMSI 367676990: candidate release window ['2021-10-01T07:49:52+00:00', '2021-10-01T08:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:18+00:00', '2021-10-01T12:33:17+00:00']]
+- MMSI 338425335: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00'], AIS gaps: [['2021-10-01T02:14:52+00:00', '2021-10-01T02:56:52+00:00'], ['2021-10-01T05:54:15+00:00', '2021-10-01T08:05:49+00:00'], ['2021-10-01T09:44:55+00:00', '2021-10-01T15:41:52+00:00'], ['2021-10-02T08:36:04+00:00', '2021-10-02T09:14:57+00:00'], ['2021-10-02T09:20:46+00:00', '2021-10-02T17:45:00+00:00']]
+- MMSI 367371520: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-01T09:37:32+00:00', '2021-10-01T12:33:12+00:00'], ['2021-10-01T18:27:40+00:00', '2021-10-01T19:21:43+00:00'], ['2021-10-02T02:07:44+00:00', '2021-10-02T03:00:45+00:00'], ['2021-10-02T05:30:15+00:00', '2021-10-02T06:10:44+00:00'], ['2021-10-02T12:04:16+00:00', '2021-10-02T12:57:53+00:00'], ['2021-10-02T15:21:54+00:00', '2021-10-02T16:04:24+00:00'], ['2021-10-02T19:02:54+00:00', '2021-10-02T19:47:55+00:00']]
+- MMSI 368190990: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00']
+- MMSI 338404427: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00']
+- MMSI 338336818: candidate release window ['2021-10-01T04:49:52+00:00', '2021-10-01T05:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:19+00:00', '2021-10-01T12:31:18+00:00']]
+- MMSI 338116397: candidate release window ['2021-10-01T10:19:52+00:00', '2021-10-01T10:49:52+00:00'], AIS gaps: [['2021-10-01T10:17:04+00:00', '2021-10-01T12:35:01+00:00']]
+- MMSI 368134270: candidate release window ['2021-10-01T07:19:52+00:00', '2021-10-01T07:49:52+00:00'], AIS gaps: [['2021-10-01T10:11:53+00:00', '2021-10-01T12:32:52+00:00'], ['2021-10-01T15:41:52+00:00', '2021-10-02T16:51:42+00:00'], ['2021-10-02T17:15:41+00:00', '2021-10-02T18:02:15+00:00']]
+- MMSI 338109181: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:43:16+00:00', '2021-10-01T03:22:15+00:00'], ['2021-10-01T04:49:15+00:00', '2021-10-01T05:40:15+00:00'], ['2021-10-01T06:46:15+00:00', '2021-10-01T07:28:16+00:00'], ['2021-10-01T10:13:17+00:00', '2021-10-01T12:31:15+00:00'], ['2021-10-01T12:31:15+00:00', '2021-10-01T13:22:15+00:00'], ['2021-10-01T13:22:15+00:00', '2021-10-01T13:58:15+00:00'], ['2021-10-01T13:58:15+00:00', '2021-10-01T15:01:16+00:00'], ['2021-10-01T20:25:16+00:00', '2021-10-01T20:55:17+00:00'], ['2021-10-01T21:22:17+00:00', '2021-10-01T22:04:17+00:00'], ['2021-10-01T22:49:16+00:00', '2021-10-01T23:25:15+00:00'], ['2021-10-02T01:25:16+00:00', '2021-10-02T02:43:17+00:00'], ['2021-10-02T03:43:16+00:00', '2021-10-02T04:16:15+00:00'], ['2021-10-02T04:40:16+00:00', '2021-10-02T05:16:15+00:00'], ['2021-10-02T06:01:15+00:00', '2021-10-02T06:37:15+00:00'], ['2021-10-02T08:43:15+00:00', '2021-10-02T10:34:16+00:00'], ['2021-10-02T10:46:18+00:00', '2021-10-02T11:28:17+00:00'], ['2021-10-02T12:46:15+00:00', '2021-10-02T13:55:18+00:00'], ['2021-10-02T14:04:16+00:00', '2021-10-02T14:37:15+00:00'], ['2021-10-02T14:37:15+00:00', '2021-10-02T15:25:15+00:00'], ['2021-10-02T15:25:15+00:00', '2021-10-02T16:16:17+00:00'], ['2021-10-02T18:01:17+00:00', '2021-10-02T18:37:15+00:00'], ['2021-10-02T19:49:16+00:00', '2021-10-02T20:22:16+00:00']]
+- MMSI 367348670: candidate release window ['2021-10-01T10:49:52+00:00', '2021-10-01T11:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:20+00:00', '2021-10-01T12:31:18+00:00']]
+- MMSI 338213694: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00'], AIS gaps: [['2021-10-02T20:57:23+00:00', '2021-10-02T21:37:06+00:00'], ['2021-10-02T22:37:05+00:00', '2021-10-02T23:31:39+00:00']]
+- MMSI 338300994: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00'], AIS gaps: [['2021-10-01T22:55:41+00:00', '2021-10-02T15:53:16+00:00']]
+- MMSI 368153440: candidate release window ['2021-10-01T05:19:52+00:00', '2021-10-01T05:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:48+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-02T01:25:48+00:00', '2021-10-02T02:01:50+00:00']]
+- MMSI 338238542: candidate release window ['2021-10-01T06:19:52+00:00', '2021-10-01T06:49:52+00:00'], AIS gaps: [['2021-10-01T10:03:54+00:00', '2021-10-01T12:30:53+00:00']]
+- MMSI 338219371: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00']
+- MMSI 367565270: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T05:02:30+00:00', '2021-10-01T06:05:53+00:00'], ['2021-10-01T10:14:50+00:00', '2021-10-01T10:46:30+00:00'], ['2021-10-01T10:46:30+00:00', '2021-10-01T12:39:01+00:00']]
+- MMSI 338243148: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00']
+- MMSI 367385920: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00']
+- MMSI 368182570: candidate release window ['2021-10-01T04:49:52+00:00', '2021-10-01T05:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:03+00:00', '2021-10-01T12:35:03+00:00']]
+- MMSI 367689860: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:51+00:00', '2021-10-01T12:32:52+00:00']]
+- MMSI 368168980: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T09:12:25+00:00', '2021-10-01T09:48:25+00:00'], ['2021-10-01T10:15:26+00:00', '2021-10-01T12:36:25+00:00']]
+- MMSI 338107334: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-02T02:07:21+00:00', '2021-10-02T16:04:41+00:00']]
+- MMSI 338181008: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:15+00:00', '2021-10-01T12:34:15+00:00'], ['2021-10-02T16:08:18+00:00', '2021-10-02T17:00:08+00:00']]
+- MMSI 338164079: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:13:49+00:00', '2021-10-01T12:31:48+00:00'], ['2021-10-02T01:25:48+00:00', '2021-10-02T02:01:49+00:00']]
+- MMSI 367526120: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-02T00:27:00+00:00', '2021-10-02T15:30:24+00:00'], ['2021-10-02T17:24:54+00:00', '2021-10-02T23:15:39+00:00']]
+- MMSI 367691350: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:11+00:00', '2021-10-01T12:36:11+00:00']]
+- MMSI 367427670: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:47+00:00', '2021-10-01T12:30:47+00:00']]
+- MMSI 368167990: candidate release window ['2021-10-01T11:19:52+00:00', '2021-10-01T11:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:34:20+00:00']]
+- MMSI 215125000: candidate release window ['2021-10-01T10:19:52+00:00', '2021-10-01T10:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:49+00:00', '2021-10-01T12:32:49+00:00'], ['2021-10-01T14:08:49+00:00', '2021-10-01T15:02:47+00:00'], ['2021-10-02T02:09:25+00:00', '2021-10-02T02:45:15+00:00'], ['2021-10-02T03:04:24+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T17:19:14+00:00', '2021-10-02T18:01:13+00:00']]
+- MMSI 368052730: candidate release window ['2021-10-01T11:19:52+00:00', '2021-10-01T11:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:05+00:00', '2021-10-01T12:32:57+00:00'], ['2021-10-01T17:03:00+00:00', '2021-10-01T23:07:05+00:00']]
+- MMSI 338143515: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00'], AIS gaps: [['2021-10-01T23:31:24+00:00', '2021-10-02T17:55:53+00:00']]
+- MMSI 338400989: candidate release window ['2021-10-02T00:19:52+00:00', '2021-10-02T00:49:52+00:00']
+- MMSI 370320000: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:40+00:00', '2021-10-01T12:31:40+00:00'], ['2021-10-01T14:25:40+00:00', '2021-10-01T15:01:40+00:00']]
+- MMSI 367625790: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:36+00:00', '2021-10-01T12:36:36+00:00']]
+- MMSI 338160718: candidate release window ['2021-10-01T06:49:52+00:00', '2021-10-01T07:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:15+00:00', '2021-10-01T12:33:14+00:00']]
+- MMSI 367740030: candidate release window ['2021-10-02T23:19:52+00:00', '2021-10-02T23:49:52+00:00']
+- MMSI 477139800: candidate release window ['2021-10-01T06:49:52+00:00', '2021-10-01T07:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:29+00:00', '2021-10-01T12:36:33+00:00']]
+- MMSI 338327055: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-01T19:43:41+00:00', '2021-10-01T23:27:40+00:00']]
+- MMSI 366745460: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:45+00:00', '2021-10-01T12:37:45+00:00'], ['2021-10-02T10:06:59+00:00', '2021-10-02T10:39:57+00:00']]
+- MMSI 338368323: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00'], AIS gaps: [['2021-10-02T16:00:04+00:00', '2021-10-02T17:02:34+00:00'], ['2021-10-02T17:14:34+00:00', '2021-10-02T18:02:33+00:00']]
+- MMSI 338385737: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338388155: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00'], AIS gaps: [['2021-10-01T19:38:58+00:00', '2021-10-02T01:17:11+00:00'], ['2021-10-02T02:31:51+00:00', '2021-10-02T17:39:16+00:00']]
+- MMSI 367016050: candidate release window ['2021-10-03T00:19:52+00:00', '2021-10-03T00:49:52+00:00'], AIS gaps: [['2021-10-01T16:14:15+00:00', '2021-10-01T19:34:47+00:00'], ['2021-10-01T20:21:47+00:00', '2021-10-01T22:19:24+00:00'], ['2021-10-01T22:19:24+00:00', '2021-10-02T10:14:04+00:00'], ['2021-10-02T10:21:24+00:00', '2021-10-02T16:51:16+00:00']]
+- MMSI 367698890: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:47+00:00', '2021-10-01T12:31:29+00:00'], ['2021-10-02T14:16:15+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T15:20:54+00:00', '2021-10-02T16:00:17+00:00'], ['2021-10-02T20:29:35+00:00', '2021-10-02T21:26:55+00:00'], ['2021-10-02T21:26:55+00:00', '2021-10-02T22:46:52+00:00'], ['2021-10-03T00:18:45+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 368104230: candidate release window ['2021-10-01T08:19:52+00:00', '2021-10-01T08:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:25+00:00', '2021-10-01T12:36:23+00:00']]
+- MMSI 368117160: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00']
+- MMSI 338201733: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00'], AIS gaps: [['2021-10-01T06:01:41+00:00', '2021-10-02T18:58:45+00:00'], ['2021-10-03T00:20:45+00:00', '2021-10-03T01:02:16+00:00']]
+- MMSI 338218673: candidate release window ['2021-10-01T03:49:52+00:00', '2021-10-01T04:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:29+00:00', '2021-10-01T12:31:28+00:00']]
+- MMSI 338303696: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:41+00:00', '2021-10-01T12:42:45+00:00']]
+- MMSI 368127670: candidate release window ['2021-10-02T22:49:52+00:00', '2021-10-02T23:19:52+00:00']
+- MMSI 338396102: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00'], AIS gaps: [['2021-10-01T18:43:08+00:00', '2021-10-02T19:19:04+00:00']]
+- MMSI 367189840: candidate release window ['2021-10-01T04:19:52+00:00', '2021-10-01T04:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:07+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-02T01:01:28+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T02:10:48+00:00', '2021-10-02T02:51:18+00:00'], ['2021-10-02T16:06:17+00:00', '2021-10-02T17:00:08+00:00'], ['2021-10-02T17:25:18+00:00', '2021-10-02T18:00:17+00:00']]
+- MMSI 367395330: candidate release window ['2021-10-01T07:49:52+00:00', '2021-10-01T08:19:52+00:00'], AIS gaps: [['2021-10-01T04:56:28+00:00', '2021-10-01T06:02:28+00:00'], ['2021-10-01T10:14:29+00:00', '2021-10-01T10:46:29+00:00'], ['2021-10-01T10:46:29+00:00', '2021-10-01T12:32:28+00:00'], ['2021-10-01T20:23:28+00:00', '2021-10-01T20:53:29+00:00']]
+- MMSI 367678390: candidate release window ['2021-10-01T09:49:52+00:00', '2021-10-01T10:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:11+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T04:11:41+00:00', '2021-10-01T05:00:01+00:00'], ['2021-10-01T05:02:20+00:00', '2021-10-01T06:00:10+00:00'], ['2021-10-01T06:08:11+00:00', '2021-10-01T06:48:10+00:00'], ['2021-10-01T07:21:50+00:00', '2021-10-01T08:00:10+00:00'], ['2021-10-01T11:17:59+00:00', '2021-10-01T11:52:20+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:09:10+00:00', '2021-10-02T03:00:11+00:00'], ['2021-10-02T03:19:51+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T16:28:20+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-02T17:25:30+00:00', '2021-10-02T18:00:11+00:00'], ['2021-10-03T00:27:31+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 367783220: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:25+00:00', '2021-10-01T12:31:31+00:00']]
+- MMSI 338394371: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 367766470: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00']
+- MMSI 366740660: candidate release window ['2021-10-02T05:49:52+00:00', '2021-10-02T06:19:52+00:00'], AIS gaps: [['2021-10-02T00:22:19+00:00', '2021-10-02T01:00:10+00:00'], ['2021-10-02T01:01:19+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T03:41:21+00:00', '2021-10-02T06:28:19+00:00']]
+- MMSI 33821234: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00']
+- MMSI 209795000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:14:59+00:00', '2021-10-01T05:00:04+00:00'], ['2021-10-01T09:00:01+00:00', '2021-10-01T09:58:59+00:00'], ['2021-10-01T10:14:59+00:00', '2021-10-01T12:33:01+00:00'], ['2021-10-02T23:57:14+00:00', '2021-10-03T01:00:17+00:00']]
+- MMSI 211327410: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:37+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T10:16:26+00:00', '2021-10-01T12:30:57+00:00'], ['2021-10-01T16:13:49+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-01T17:26:36+00:00', '2021-10-01T18:00:06+00:00'], ['2021-10-02T01:01:15+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T14:24:06+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T15:12:35+00:00', '2021-10-02T16:00:02+00:00'], ['2021-10-02T17:01:05+00:00', '2021-10-02T18:01:42+00:00']]
+- MMSI 211335760: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:02+00:00', '2021-10-01T12:33:02+00:00'], ['2021-10-01T17:03:04+00:00', '2021-10-01T18:00:04+00:00']]
+- MMSI 215165000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:11:04+00:00', '2021-10-01T03:05:05+00:00'], ['2021-10-01T10:17:04+00:00', '2021-10-01T12:35:05+00:00']]
+- MMSI 215192000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:39+00:00', '2021-10-01T12:32:39+00:00'], ['2021-10-02T02:16:22+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T07:05:32+00:00', '2021-10-02T08:21:41+00:00']]
+- MMSI 215197000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:30:44+00:00', '2021-10-01T03:00:45+00:00'], ['2021-10-01T10:15:42+00:00', '2021-10-01T12:33:42+00:00'], ['2021-10-02T15:03:10+00:00', '2021-10-02T16:00:11+00:00']]
+- MMSI 215251000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:05:50+00:00', '2021-10-01T04:00:08+00:00'], ['2021-10-01T05:01:19+00:00', '2021-10-01T05:56:29+00:00'], ['2021-10-01T06:05:50+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T08:02:19+00:00', '2021-10-01T08:43:29+00:00'], ['2021-10-01T10:46:29+00:00', '2021-10-01T11:34:19+00:00'], ['2021-10-01T11:49:09+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T14:00:01+00:00', '2021-10-01T15:00:01+00:00'], ['2021-10-02T02:16:00+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:19:41+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T15:21:16+00:00', '2021-10-02T16:00:07+00:00'], ['2021-10-02T16:07:06+00:00', '2021-10-02T17:00:16+00:00'], ['2021-10-02T17:00:16+00:00', '2021-10-02T18:00:16+00:00']]
+- MMSI 215347000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:55+00:00', '2021-10-01T03:01:55+00:00'], ['2021-10-01T03:04:55+00:00', '2021-10-01T04:01:55+00:00'], ['2021-10-01T10:15:10+00:00', '2021-10-01T12:33:10+00:00'], ['2021-10-01T13:57:10+00:00', '2021-10-01T15:00:10+00:00'], ['2021-10-02T16:07:25+00:00', '2021-10-02T17:01:25+00:00']]
+- MMSI 218441000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:46+00:00', '2021-10-01T12:32:40+00:00']]
+- MMSI 219155000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:01+00:00', '2021-10-01T04:00:12+00:00'], ['2021-10-01T07:28:51+00:00', '2021-10-01T08:00:11+00:00'], ['2021-10-01T08:13:31+00:00', '2021-10-01T08:45:11+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T13:12:11+00:00', '2021-10-01T13:57:11+00:00'], ['2021-10-02T01:01:12+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:11:11+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T03:03:32+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T13:21:51+00:00', '2021-10-02T14:00:01+00:00'], ['2021-10-02T16:04:41+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:14:52+00:00', '2021-10-02T18:00:01+00:00'], ['2021-10-02T18:07:32+00:00', '2021-10-02T19:00:01+00:00']]
+- MMSI 219196000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:14+00:00', '2021-10-01T03:00:04+00:00'], ['2021-10-01T03:01:14+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:15+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-01T14:21:44+00:00', '2021-10-01T15:00:03+00:00'], ['2021-10-01T16:13:53+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-01T17:02:23+00:00', '2021-10-01T18:00:03+00:00'], ['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:05+00:00'], ['2021-10-02T13:05:44+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T15:16:04+00:00', '2021-10-02T16:00:03+00:00'], ['2021-10-02T16:00:03+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-02T17:18:53+00:00', '2021-10-02T18:00:04+00:00'], ['2021-10-03T00:18:24+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 229394000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:31+00:00', '2021-10-01T12:32:31+00:00'], ['2021-10-02T02:08:52+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T06:03:21+00:00', '2021-10-02T08:14:31+00:00']]
+- MMSI 229961000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:10+00:00', '2021-10-01T04:02:10+00:00'], ['2021-10-01T07:26:10+00:00', '2021-10-01T08:02:10+00:00'], ['2021-10-01T10:14:10+00:00', '2021-10-01T12:32:10+00:00'], ['2021-10-03T00:08:10+00:00', '2021-10-03T01:02:10+00:00']]
+- MMSI 232018900: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:45+00:00', '2021-10-01T12:33:45+00:00'], ['2021-10-02T01:02:01+00:00', '2021-10-02T02:02:01+00:00']]
+- MMSI 232024772: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:19+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T05:02:19+00:00', '2021-10-01T05:47:49+00:00'], ['2021-10-01T06:05:39+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T07:13:19+00:00', '2021-10-01T08:00:09+00:00'], ['2021-10-01T08:02:28+00:00', '2021-10-01T08:43:29+00:00'], ['2021-10-01T10:46:29+00:00', '2021-10-01T11:36:39+00:00'], ['2021-10-01T11:53:49+00:00', '2021-10-01T12:31:55+00:00']]
+- MMSI 235076283: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T14:22:04+00:00', '2021-10-01T15:00:04+00:00'], ['2021-10-01T15:06:53+00:00', '2021-10-01T16:00:03+00:00'], ['2021-10-01T16:13:25+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-01T17:26:24+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-02T02:09:25+00:00', '2021-10-02T03:00:05+00:00'], ['2021-10-02T03:04:36+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:05:26+00:00', '2021-10-02T14:00:06+00:00'], ['2021-10-02T14:16:14+00:00', '2021-10-02T15:00:06+00:00'], ['2021-10-02T15:20:54+00:00', '2021-10-02T16:00:04+00:00'], ['2021-10-02T16:00:04+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-02T17:07:06+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:16:04+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 235102678: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:53+00:00', '2021-10-01T12:30:53+00:00']]
+- MMSI 235102679: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:57+00:00', '2021-10-01T12:30:48+00:00']]
+- MMSI 249414000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:19+00:00', '2021-10-01T04:00:08+00:00'], ['2021-10-01T04:06:59+00:00', '2021-10-01T05:00:08+00:00'], ['2021-10-01T06:05:58+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T10:10:29+00:00', '2021-10-01T11:49:09+00:00'], ['2021-10-01T11:49:09+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:14:59+00:00', '2021-10-01T13:46:49+00:00']]
+- MMSI 249666000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:17+00:00'], ['2021-10-02T01:07:41+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:10:00+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:04:23+00:00', '2021-10-02T03:59:59+00:00'], ['2021-10-02T09:50:12+00:00', '2021-10-02T13:04:38+00:00'], ['2021-10-02T13:04:38+00:00', '2021-10-02T15:37:49+00:00'], ['2021-10-02T15:37:49+00:00', '2021-10-02T17:35:08+00:00'], ['2021-10-02T17:35:08+00:00', '2021-10-02T18:30:58+00:00'], ['2021-10-02T18:30:58+00:00', '2021-10-02T19:06:49+00:00'], ['2021-10-02T19:10:37+00:00', '2021-10-02T20:31:12+00:00'], ['2021-10-02T20:31:12+00:00', '2021-10-02T22:14:26+00:00'], ['2021-10-02T22:14:26+00:00', '2021-10-03T01:44:08+00:00']]
+- MMSI 255806029: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:01:09+00:00', '2021-10-01T10:01:13+00:00'], ['2021-10-01T10:16:16+00:00', '2021-10-01T12:31:15+00:00']]
+- MMSI 255806072: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:24+00:00', '2021-10-01T12:33:20+00:00']]
+- MMSI 255806335: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:14+00:00', '2021-10-01T12:31:17+00:00'], ['2021-10-03T00:16:35+00:00', '2021-10-03T01:01:29+00:00']]
+- MMSI 255806338: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:05:39+00:00', '2021-10-01T04:00:08+00:00'], ['2021-10-01T04:13:59+00:00', '2021-10-01T05:00:09+00:00'], ['2021-10-01T06:18:18+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T08:02:29+00:00', '2021-10-01T08:35:59+00:00'], ['2021-10-01T09:23:39+00:00', '2021-10-01T09:58:59+00:00'], ['2021-10-01T10:33:59+00:00', '2021-10-01T11:34:19+00:00'], ['2021-10-01T13:14:18+00:00', '2021-10-01T13:46:49+00:00']]
+- MMSI 255806502: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:07:07+00:00', '2021-10-01T09:00:07+00:00'], ['2021-10-01T10:16:37+00:00', '2021-10-01T11:39:49+00:00'], ['2021-10-01T11:39:49+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-01T17:02:24+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T03:04:45+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:05:54+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T17:18:44+00:00', '2021-10-02T18:00:04+00:00']]
+- MMSI 256989000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:00+00:00', '2021-10-01T12:31:59+00:00']]
+- MMSI 265798200: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00']
+- MMSI 266282000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:11+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T04:12:20+00:00', '2021-10-01T05:00:12+00:00'], ['2021-10-01T05:02:30+00:00', '2021-10-01T06:00:01+00:00'], ['2021-10-01T06:06:30+00:00', '2021-10-01T06:41:10+00:00'], ['2021-10-01T07:41:10+00:00', '2021-10-01T08:27:21+00:00'], ['2021-10-01T10:52:51+00:00', '2021-10-01T11:39:30+00:00']]
+- MMSI 303200000: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00']
+- MMSI 303352000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:40+00:00', '2021-10-01T12:31:43+00:00']]
+- MMSI 303849000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:16:57+00:00', '2021-10-01T03:00:08+00:00'], ['2021-10-01T04:36:48+00:00', '2021-10-01T05:09:18+00:00'], ['2021-10-01T06:58:18+00:00', '2021-10-01T07:38:47+00:00'], ['2021-10-01T08:27:21+00:00', '2021-10-01T09:00:09+00:00'], ['2021-10-01T10:16:18+00:00', '2021-10-01T14:11:40+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T22:40:48+00:00'], ['2021-10-02T01:07:57+00:00', '2021-10-02T02:00:17+00:00'], ['2021-10-02T02:01:27+00:00', '2021-10-02T03:00:18+00:00'], ['2021-10-02T04:17:37+00:00', '2021-10-02T04:53:17+00:00'], ['2021-10-02T06:40:57+00:00', '2021-10-02T07:13:18+00:00'], ['2021-10-02T09:07:26+00:00', '2021-10-02T09:48:28+00:00'], ['2021-10-02T11:17:38+00:00', '2021-10-02T12:01:17+00:00'], ['2021-10-02T13:06:04+00:00', '2021-10-02T14:00:17+00:00'], ['2021-10-02T16:09:31+00:00', '2021-10-02T17:00:17+00:00'], ['2021-10-02T17:07:37+00:00', '2021-10-02T18:00:18+00:00']]
+- MMSI 308717000: candidate release window ['2021-10-01T06:19:52+00:00', '2021-10-01T06:49:52+00:00'], AIS gaps: [['2021-10-01T06:08:25+00:00', '2021-10-01T23:56:15+00:00']]
+- MMSI 310327000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:36+00:00', '2021-10-01T04:00:07+00:00'], ['2021-10-01T05:41:55+00:00', '2021-10-01T06:19:06+00:00'], ['2021-10-01T07:04:56+00:00', '2021-10-01T08:43:25+00:00']]
+- MMSI 311000111: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:14:51+00:00', '2021-10-01T05:00:56+00:00'], ['2021-10-01T10:15:56+00:00', '2021-10-01T12:33:57+00:00'], ['2021-10-02T01:02:28+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T02:10:28+00:00', '2021-10-02T03:00:08+00:00'], ['2021-10-02T03:14:08+00:00', '2021-10-02T06:39:09+00:00'], ['2021-10-02T07:07:28+00:00', '2021-10-02T08:16:28+00:00']]
+- MMSI 311000112: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T14:01:30+00:00', '2021-10-01T15:00:19+00:00'], ['2021-10-02T16:24:30+00:00', '2021-10-02T17:00:02+00:00']]
+- MMSI 311000742: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:21+00:00', '2021-10-01T03:00:10+00:00'], ['2021-10-01T03:16:11+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T04:12:21+00:00', '2021-10-01T05:00:00+00:00'], ['2021-10-01T06:07:30+00:00', '2021-10-01T06:41:10+00:00'], ['2021-10-01T08:29:50+00:00', '2021-10-01T09:00:11+00:00'], ['2021-10-01T10:18:00+00:00', '2021-10-01T11:14:10+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T13:05:30+00:00', '2021-10-01T13:52:10+00:00'], ['2021-10-01T14:08:01+00:00', '2021-10-01T15:00:00+00:00'], ['2021-10-02T00:23:31+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T02:11:10+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:15:12+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T16:07:32+00:00', '2021-10-02T17:00:01+00:00'], ['2021-10-02T17:14:41+00:00', '2021-10-02T18:00:01+00:00'], ['2021-10-02T18:10:51+00:00', '2021-10-02T21:51:51+00:00'], ['2021-10-02T22:12:30+00:00', '2021-10-02T22:59:41+00:00'], ['2021-10-02T23:21:00+00:00', '2021-10-02T23:55:11+00:00']]
+- MMSI 311492000: candidate release window ['2021-10-01T08:49:52+00:00', '2021-10-01T09:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:08+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-01T13:11:00+00:00', '2021-10-01T14:01:35+00:00'], ['2021-10-02T01:01:27+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:00:01+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T05:04:29+00:00', '2021-10-02T07:07:27+00:00']]
+- MMSI 311603000: candidate release window ['2021-10-01T09:49:52+00:00', '2021-10-01T10:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:47+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-01T17:02:47+00:00', '2021-10-01T18:01:17+00:00']]
+- MMSI 316022394: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:56+00:00', '2021-10-01T12:36:56+00:00'], ['2021-10-02T16:06:56+00:00', '2021-10-02T17:04:03+00:00']]
+- MMSI 319127100: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:08+00:00', '2021-10-01T12:32:14+00:00'], ['2021-10-02T16:14:19+00:00', '2021-10-02T17:02:16+00:00']]
+- MMSI 319147800: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:52+00:00', '2021-10-01T12:32:48+00:00']]
+- MMSI 319167300: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-01T19:14:58+00:00', '2021-10-01T21:13:54+00:00'], ['2021-10-01T22:20:02+00:00', '2021-10-02T20:19:31+00:00'], ['2021-10-02T21:30:29+00:00', '2021-10-02T22:05:59+00:00']]
+- MMSI 319219200: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-01T17:02:15+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-02T02:08:15+00:00', '2021-10-02T03:00:05+00:00']]
+- MMSI 319247000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:08+00:00', '2021-10-01T12:38:07+00:00']]
+- MMSI 319707000: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00'], AIS gaps: [['2021-10-02T05:08:23+00:00', '2021-10-02T15:53:15+00:00'], ['2021-10-02T18:07:41+00:00', '2021-10-02T19:01:39+00:00']]
+- MMSI 319863000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:45+00:00', '2021-10-01T07:11:55+00:00'], ['2021-10-01T07:11:55+00:00', '2021-10-01T08:04:54+00:00'], ['2021-10-01T08:43:25+00:00', '2021-10-01T23:58:55+00:00']]
+- MMSI 338002098: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00']
+- MMSI 338003172: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:04:47+00:00', '2021-10-01T12:31:47+00:00']]
+- MMSI 338004801: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00']
+- MMSI 338010097: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:56:09+00:00', '2021-10-01T07:11:54+00:00'], ['2021-10-01T07:11:54+00:00', '2021-10-01T18:00:54+00:00']]
+- MMSI 338010616: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00']
+- MMSI 338031941: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:37:59+00:00', '2021-10-01T22:37:20+00:00'], ['2021-10-02T01:01:09+00:00', '2021-10-02T06:55:19+00:00'], ['2021-10-02T07:06:29+00:00', '2021-10-02T17:48:35+00:00']]
+- MMSI 338032241: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:54+00:00', '2021-10-01T04:01:54+00:00'], ['2021-10-01T10:16:54+00:00', '2021-10-01T12:31:54+00:00'], ['2021-10-02T15:16:54+00:00', '2021-10-02T16:01:55+00:00'], ['2021-10-03T00:16:54+00:00', '2021-10-03T01:01:54+00:00']]
+- MMSI 338041699: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-02T01:59:38+00:00', '2021-10-02T08:04:07+00:00']]
+- MMSI 338053214: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:08+00:00', '2021-10-01T12:30:57+00:00'], ['2021-10-02T01:01:27+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:17+00:00'], ['2021-10-02T16:06:57+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-02T17:01:16+00:00', '2021-10-02T18:00:06+00:00']]
+- MMSI 338055661: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:07+00:00', '2021-10-01T12:35:06+00:00'], ['2021-10-02T16:08:08+00:00', '2021-10-02T17:08:05+00:00']]
+- MMSI 338058815: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-01T20:30:18+00:00', '2021-10-02T14:26:24+00:00']]
+- MMSI 338060204: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:43+00:00', '2021-10-01T12:31:43+00:00']]
+- MMSI 338067371: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:39+00:00', '2021-10-01T12:32:39+00:00'], ['2021-10-02T16:05:39+00:00', '2021-10-02T17:05:39+00:00']]
+- MMSI 338067800: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-02T18:43:06+00:00', '2021-10-02T22:00:26+00:00']]
+- MMSI 338068521: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:08+00:00', '2021-10-01T12:32:08+00:00'], ['2021-10-03T00:05:11+00:00', '2021-10-03T00:52:09+00:00']]
+- MMSI 338081579: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:11+00:00', '2021-10-01T12:35:12+00:00']]
+- MMSI 338083011: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T20:09:57+00:00', '2021-10-01T21:33:13+00:00'], ['2021-10-02T03:53:43+00:00', '2021-10-02T06:12:45+00:00'], ['2021-10-02T07:42:44+00:00', '2021-10-02T08:12:46+00:00'], ['2021-10-02T10:07:46+00:00', '2021-10-02T11:49:26+00:00'], ['2021-10-02T17:13:27+00:00', '2021-10-02T18:38:02+00:00'], ['2021-10-02T22:30:33+00:00', '2021-10-02T23:28:33+00:00']]
+- MMSI 338084175: candidate release window ['2021-10-02T19:49:52+00:00', '2021-10-02T20:19:52+00:00']
+- MMSI 338087117: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:43+00:00', '2021-10-01T12:32:43+00:00']]
+- MMSI 338089676: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T03:08:13+00:00', '2021-10-01T03:50:14+00:00'], ['2021-10-01T03:50:14+00:00', '2021-10-01T06:47:13+00:00'], ['2021-10-01T06:47:13+00:00', '2021-10-01T07:23:12+00:00'], ['2021-10-01T08:17:11+00:00', '2021-10-01T09:23:11+00:00'], ['2021-10-01T10:08:10+00:00', '2021-10-01T13:32:10+00:00'], ['2021-10-01T13:59:09+00:00', '2021-10-01T15:56:06+00:00'], ['2021-10-01T16:23:08+00:00', '2021-10-01T17:23:06+00:00'], ['2021-10-01T17:44:06+00:00', '2021-10-01T18:23:07+00:00'], ['2021-10-01T18:26:05+00:00', '2021-10-01T19:29:05+00:00'], ['2021-10-01T19:29:05+00:00', '2021-10-01T20:56:04+00:00'], ['2021-10-01T20:56:04+00:00', '2021-10-01T21:32:05+00:00'], ['2021-10-01T21:32:05+00:00', '2021-10-01T22:11:03+00:00'], ['2021-10-01T23:59:02+00:00', '2021-10-02T09:13:59+00:00'], ['2021-10-02T09:13:59+00:00', '2021-10-02T13:10:57+00:00'], ['2021-10-02T13:25:57+00:00', '2021-10-02T14:13:57+00:00'], ['2021-10-02T14:13:57+00:00', '2021-10-02T16:13:54+00:00'], ['2021-10-02T16:13:54+00:00', '2021-10-02T17:58:52+00:00'], ['2021-10-02T19:40:52+00:00', '2021-10-02T21:34:51+00:00'], ['2021-10-02T22:49:50+00:00', '2021-10-02T23:37:51+00:00'], ['2021-10-02T23:40:50+00:00', '2021-10-03T00:25:49+00:00']]
+- MMSI 338092107: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:26+00:00', '2021-10-01T12:36:27+00:00']]
+- MMSI 338093719: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T14:56:01+00:00', '2021-10-02T00:01:19+00:00'], ['2021-10-02T00:01:19+00:00', '2021-10-02T14:52:10+00:00'], ['2021-10-02T15:05:39+00:00', '2021-10-02T16:55:32+00:00']]
+- MMSI 338093828: candidate release window ['2021-10-01T16:19:52+00:00', '2021-10-01T16:49:52+00:00'], AIS gaps: [['2021-10-01T16:24:22+00:00', '2021-10-01T22:29:52+00:00'], ['2021-10-01T22:29:52+00:00', '2021-10-02T15:27:11+00:00'], ['2021-10-02T15:28:12+00:00', '2021-10-02T16:00:07+00:00'], ['2021-10-02T16:04:46+00:00', '2021-10-02T18:26:04+00:00'], ['2021-10-02T19:15:44+00:00', '2021-10-02T20:36:43+00:00'], ['2021-10-02T20:55:24+00:00', '2021-10-02T21:44:56+00:00'], ['2021-10-02T22:14:36+00:00', '2021-10-03T00:51:58+00:00']]
+- MMSI 338094919: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:07+00:00', '2021-10-01T12:35:06+00:00']]
+- MMSI 338095126: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:37+00:00', '2021-10-01T12:31:35+00:00']]
+- MMSI 338098732: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:45+00:00', '2021-10-01T12:30:46+00:00']]
+- MMSI 338100018: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:38+00:00', '2021-10-01T12:31:34+00:00']]
+- MMSI 338106627: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00']
+- MMSI 338106647: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:18+00:00', '2021-10-01T12:37:19+00:00']]
+- MMSI 338107818: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:04:30+00:00', '2021-10-01T08:04:32+00:00'], ['2021-10-01T09:07:29+00:00', '2021-10-01T10:07:29+00:00'], ['2021-10-01T10:16:28+00:00', '2021-10-01T12:31:28+00:00'], ['2021-10-01T20:28:29+00:00', '2021-10-01T21:04:30+00:00']]
+- MMSI 338108106: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:16+00:00', '2021-10-01T12:42:16+00:00']]
+- MMSI 338108231: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:09+00:00', '2021-10-01T12:32:07+00:00'], ['2021-10-02T16:08:07+00:00', '2021-10-02T17:02:09+00:00']]
+- MMSI 338108493: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:06+00:00', '2021-10-01T12:32:05+00:00']]
+- MMSI 338108662: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:31+00:00', '2021-10-01T12:32:31+00:00']]
+- MMSI 338115994: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00']
+- MMSI 338116961: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:11+00:00', '2021-10-01T12:32:13+00:00']]
+- MMSI 338118674: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:17:27+00:00', '2021-10-01T07:11:55+00:00'], ['2021-10-01T07:11:55+00:00', '2021-10-01T13:18:41+00:00'], ['2021-10-02T03:04:53+00:00', '2021-10-02T04:00:14+00:00'], ['2021-10-02T13:16:13+00:00', '2021-10-02T14:00:14+00:00'], ['2021-10-02T14:16:24+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T15:16:33+00:00', '2021-10-02T16:00:04+00:00'], ['2021-10-02T16:04:55+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-02T17:14:43+00:00', '2021-10-02T18:00:05+00:00'], ['2021-10-03T00:18:55+00:00', '2021-10-03T01:00:06+00:00']]
+- MMSI 338120363: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:54+00:00', '2021-10-01T12:33:54+00:00'], ['2021-10-02T13:27:54+00:00', '2021-10-02T14:03:55+00:00'], ['2021-10-02T15:15:58+00:00', '2021-10-02T16:03:54+00:00'], ['2021-10-02T17:03:55+00:00', '2021-10-02T18:03:55+00:00']]
+- MMSI 338120738: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:42+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T17:21:13+00:00', '2021-10-01T18:00:11+00:00']]
+- MMSI 338123935: candidate release window ['2021-10-02T01:49:52+00:00', '2021-10-02T02:19:52+00:00'], AIS gaps: [['2021-10-02T00:23:19+00:00', '2021-10-02T01:00:09+00:00'], ['2021-10-02T01:00:09+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T02:09:18+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:01+00:00'], ['2021-10-02T17:15:19+00:00', '2021-10-02T18:00:09+00:00'], ['2021-10-03T00:00:08+00:00', '2021-10-03T01:00:08+00:00']]
+- MMSI 338127501: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:00+00:00', '2021-10-01T12:33:00+00:00'], ['2021-10-02T06:29:59+00:00', '2021-10-02T07:00:01+00:00']]
+- MMSI 338128365: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:53+00:00', '2021-10-01T12:31:53+00:00']]
+- MMSI 338128375: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:59:48+00:00', '2021-10-01T09:02:48+00:00'], ['2021-10-01T10:14:51+00:00', '2021-10-01T12:32:51+00:00'], ['2021-10-02T17:58:10+00:00', '2021-10-02T22:56:44+00:00']]
+- MMSI 338130192: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:07+00:00', '2021-10-01T12:32:07+00:00'], ['2021-10-02T15:50:09+00:00', '2021-10-02T16:23:08+00:00']]
+- MMSI 338131199: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:26+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T00:00:18+00:00', '2021-10-02T01:00:07+00:00'], ['2021-10-02T01:00:07+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T16:09:28+00:00', '2021-10-02T17:00:16+00:00']]
+- MMSI 338131454: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:32:51+00:00', '2021-10-02T14:28:01+00:00'], ['2021-10-02T16:22:36+00:00', '2021-10-02T17:57:36+00:00']]
+- MMSI 338133532: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00']
+- MMSI 338135844: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:16+00:00', '2021-10-01T12:39:15+00:00'], ['2021-10-02T02:09:19+00:00', '2021-10-02T03:00:17+00:00']]
+- MMSI 338137334: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:43+00:00', '2021-10-01T12:31:42+00:00'], ['2021-10-02T16:07:28+00:00', '2021-10-02T17:01:26+00:00'], ['2021-10-02T17:25:29+00:00', '2021-10-02T18:01:25+00:00']]
+- MMSI 338138147: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:10:00+00:00', '2021-10-01T04:42:57+00:00'], ['2021-10-01T05:33:58+00:00', '2021-10-01T06:15:58+00:00'], ['2021-10-01T10:15:58+00:00', '2021-10-01T12:33:57+00:00'], ['2021-10-02T09:45:57+00:00', '2021-10-02T10:18:57+00:00']]
+- MMSI 338139535: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:49+00:00', '2021-10-01T12:33:48+00:00'], ['2021-10-01T13:18:50+00:00', '2021-10-01T14:00:50+00:00']]
+- MMSI 338139723: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00']
+- MMSI 338140515: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-02T11:42:19+00:00', '2021-10-02T12:15:19+00:00']]
+- MMSI 338142675: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:35+00:00', '2021-10-01T12:45:34+00:00'], ['2021-10-02T22:39:02+00:00', '2021-10-02T23:12:01+00:00']]
+- MMSI 338142866: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00']
+- MMSI 338144592: candidate release window ['2021-10-01T13:19:52+00:00', '2021-10-01T13:49:52+00:00'], AIS gaps: [['2021-10-01T16:12:41+00:00', '2021-10-02T00:19:10+00:00']]
+- MMSI 338145686: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:13:04+00:00', '2021-10-01T03:00:13+00:00'], ['2021-10-01T03:03:44+00:00', '2021-10-01T06:19:05+00:00'], ['2021-10-01T06:23:54+00:00', '2021-10-01T06:56:25+00:00'], ['2021-10-01T07:11:54+00:00', '2021-10-01T07:58:33+00:00'], ['2021-10-01T09:39:04+00:00', '2021-10-01T17:00:03+00:00'], ['2021-10-01T17:27:02+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T00:23:19+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:07:16+00:00', '2021-10-02T03:00:10+00:00'], ['2021-10-02T03:05:01+00:00', '2021-10-02T06:28:19+00:00'], ['2021-10-02T07:06:45+00:00', '2021-10-02T08:13:15+00:00']]
+- MMSI 338145691: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:07:29+00:00', '2021-10-01T05:00:09+00:00'], ['2021-10-01T05:01:19+00:00', '2021-10-01T06:00:00+00:00'], ['2021-10-01T10:52:51+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:39:49+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:18:29+00:00', '2021-10-01T13:57:10+00:00'], ['2021-10-01T14:56:19+00:00', '2021-10-01T15:32:39+00:00'], ['2021-10-01T15:32:39+00:00', '2021-10-01T18:55:20+00:00'], ['2021-10-01T19:26:20+00:00', '2021-10-02T15:22:32+00:00'], ['2021-10-02T16:00:23+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-02T17:14:34+00:00', '2021-10-02T18:00:20+00:00'], ['2021-10-02T20:54:56+00:00', '2021-10-02T21:35:33+00:00'], ['2021-10-03T00:00:00+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 338145694: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-01T20:10:02+00:00', '2021-10-01T23:49:32+00:00'], ['2021-10-02T00:01:03+00:00', '2021-10-02T23:57:34+00:00']]
+- MMSI 338145695: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00'], AIS gaps: [['2021-10-01T19:28:59+00:00', '2021-10-02T17:32:19+00:00']]
+- MMSI 338145697: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00'], AIS gaps: [['2021-10-01T16:58:02+00:00', '2021-10-01T21:52:16+00:00'], ['2021-10-01T23:47:07+00:00', '2021-10-02T13:39:42+00:00'], ['2021-10-02T15:16:38+00:00', '2021-10-02T21:00:54+00:00']]
+- MMSI 338145698: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:23:53+00:00', '2021-10-01T09:00:02+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T14:21:52+00:00', '2021-10-01T15:00:02+00:00'], ['2021-10-02T01:01:12+00:00', '2021-10-02T02:00:12+00:00'], ['2021-10-02T02:08:31+00:00', '2021-10-02T03:00:13+00:00'], ['2021-10-02T03:04:22+00:00', '2021-10-02T04:00:22+00:00'], ['2021-10-02T13:09:42+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T18:10:23+00:00', '2021-10-02T18:54:33+00:00']]
+- MMSI 338146692: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:36+00:00', '2021-10-01T12:31:36+00:00']]
+- MMSI 338147343: candidate release window ['2021-10-02T01:19:52+00:00', '2021-10-02T01:49:52+00:00']
+- MMSI 338148873: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:00+00:00', '2021-10-01T12:33:01+00:00']]
+- MMSI 338153627: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00']
+- MMSI 338155798: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:55+00:00', '2021-10-01T12:30:56+00:00']]
+- MMSI 338155803: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:15:51+00:00', '2021-10-01T11:34:19+00:00']]
+- MMSI 338159691: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338159837: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:43+00:00', '2021-10-01T12:33:43+00:00'], ['2021-10-02T11:41:14+00:00', '2021-10-02T12:20:13+00:00']]
+- MMSI 338160457: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:28:12+00:00', '2021-10-01T06:04:11+00:00'], ['2021-10-01T10:13:10+00:00', '2021-10-01T11:14:10+00:00'], ['2021-10-01T11:14:10+00:00', '2021-10-01T12:32:11+00:00'], ['2021-10-01T21:13:11+00:00', '2021-10-01T21:49:11+00:00'], ['2021-10-03T00:28:10+00:00', '2021-10-03T01:07:11+00:00']]
+- MMSI 338161249: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00']
+- MMSI 338161281: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:06:40+00:00', '2021-10-01T02:57:40+00:00'], ['2021-10-01T03:12:40+00:00', '2021-10-01T04:45:40+00:00'], ['2021-10-01T04:48:40+00:00', '2021-10-01T05:24:40+00:00'], ['2021-10-01T05:48:40+00:00', '2021-10-01T06:24:40+00:00'], ['2021-10-01T06:51:40+00:00', '2021-10-01T08:33:40+00:00'], ['2021-10-01T08:33:40+00:00', '2021-10-01T09:15:40+00:00'], ['2021-10-01T09:18:40+00:00', '2021-10-01T12:33:40+00:00'], ['2021-10-01T12:33:40+00:00', '2021-10-01T13:06:40+00:00'], ['2021-10-01T13:06:40+00:00', '2021-10-01T14:48:40+00:00'], ['2021-10-01T14:48:40+00:00', '2021-10-01T15:57:40+00:00'], ['2021-10-01T16:33:41+00:00', '2021-10-01T17:12:40+00:00'], ['2021-10-01T23:27:40+00:00', '2021-10-02T00:12:40+00:00'], ['2021-10-02T01:57:40+00:00', '2021-10-02T02:39:40+00:00'], ['2021-10-02T02:39:40+00:00', '2021-10-02T03:15:41+00:00'], ['2021-10-02T03:27:40+00:00', '2021-10-02T04:09:40+00:00'], ['2021-10-02T04:30:40+00:00', '2021-10-02T05:36:40+00:00'], ['2021-10-02T05:36:40+00:00', '2021-10-02T06:48:40+00:00'], ['2021-10-02T06:48:40+00:00', '2021-10-02T11:00:40+00:00'], ['2021-10-02T11:27:40+00:00', '2021-10-02T12:03:40+00:00'], ['2021-10-02T12:03:40+00:00', '2021-10-02T12:42:40+00:00'], ['2021-10-02T12:42:40+00:00', '2021-10-02T14:54:40+00:00'], ['2021-10-02T14:54:40+00:00', '2021-10-02T16:06:40+00:00'], ['2021-10-02T16:06:40+00:00', '2021-10-02T18:03:40+00:00'], ['2021-10-02T19:03:40+00:00', '2021-10-02T19:39:40+00:00'], ['2021-10-02T22:48:40+00:00', '2021-10-02T23:45:40+00:00']]
+- MMSI 338162425: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:25:27+00:00', '2021-10-01T06:08:25+00:00'], ['2021-10-01T10:16:48+00:00', '2021-10-01T12:33:50+00:00'], ['2021-10-01T18:27:52+00:00', '2021-10-01T19:20:11+00:00'], ['2021-10-02T10:28:13+00:00', '2021-10-02T11:49:52+00:00'], ['2021-10-02T16:07:51+00:00', '2021-10-02T17:10:50+00:00'], ['2021-10-02T18:39:59+00:00', '2021-10-02T20:04:18+00:00'], ['2021-10-02T20:04:18+00:00', '2021-10-02T21:00:44+00:00']]
+- MMSI 338163002: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:16+00:00', '2021-10-01T12:38:31+00:00']]
+- MMSI 338165676: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-02T02:13:33+00:00', '2021-10-02T18:30:44+00:00']]
+- MMSI 338167544: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00'], AIS gaps: [['2021-10-02T16:57:35+00:00', '2021-10-02T17:33:23+00:00']]
+- MMSI 338167955: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:55+00:00', '2021-10-01T12:32:57+00:00']]
+- MMSI 338168135: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00']
+- MMSI 338169044: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:48+00:00', '2021-10-01T12:31:47+00:00']]
+- MMSI 338169328: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:22:27+00:00', '2021-10-01T07:40:27+00:00'], ['2021-10-01T07:40:27+00:00', '2021-10-01T08:55:27+00:00'], ['2021-10-01T09:04:27+00:00', '2021-10-01T15:22:28+00:00'], ['2021-10-01T15:22:28+00:00', '2021-10-01T16:34:27+00:00'], ['2021-10-01T16:34:27+00:00', '2021-10-01T17:40:27+00:00'], ['2021-10-01T19:28:27+00:00', '2021-10-01T20:16:26+00:00'], ['2021-10-01T20:28:26+00:00', '2021-10-01T21:10:27+00:00'], ['2021-10-01T23:22:27+00:00', '2021-10-01T23:58:28+00:00'], ['2021-10-02T01:04:27+00:00', '2021-10-02T22:10:27+00:00'], ['2021-10-02T22:10:27+00:00', '2021-10-02T23:04:27+00:00']]
+- MMSI 338170298: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338170547: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00']
+- MMSI 338172029: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:02+00:00', '2021-10-01T12:30:59+00:00']]
+- MMSI 338174439: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:07+00:00', '2021-10-01T12:35:09+00:00'], ['2021-10-02T23:41:07+00:00', '2021-10-03T00:11:10+00:00']]
+- MMSI 338174777: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:35+00:00', '2021-10-01T12:32:35+00:00'], ['2021-10-02T17:26:35+00:00', '2021-10-02T18:02:35+00:00']]
+- MMSI 338177481: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:54+00:00', '2021-10-01T12:37:50+00:00'], ['2021-10-02T16:04:53+00:00', '2021-10-02T17:01:50+00:00']]
+- MMSI 338180011: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00'], AIS gaps: [['2021-10-02T16:24:41+00:00', '2021-10-02T17:00:11+00:00'], ['2021-10-02T18:06:11+00:00', '2021-10-02T20:16:12+00:00'], ['2021-10-02T21:01:13+00:00', '2021-10-02T22:09:41+00:00'], ['2021-10-02T22:09:41+00:00', '2021-10-02T22:56:20+00:00']]
+- MMSI 338181167: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00']
+- MMSI 338181288: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:31:23+00:00']]
+- MMSI 338183593: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00']
+- MMSI 338184024: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:17:58+00:00', '2021-10-01T04:05:59+00:00'], ['2021-10-01T10:15:00+00:00', '2021-10-01T12:35:58+00:00']]
+- MMSI 338184371: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T14:02:36+00:00', '2021-10-02T17:47:38+00:00']]
+- MMSI 338185679: candidate release window ['2021-10-01T16:19:52+00:00', '2021-10-01T16:49:52+00:00'], AIS gaps: [['2021-10-01T16:21:10+00:00', '2021-10-01T16:57:10+00:00'], ['2021-10-01T17:22:44+00:00', '2021-10-01T18:01:17+00:00'], ['2021-10-02T01:56:39+00:00', '2021-10-02T06:55:19+00:00'], ['2021-10-02T06:55:19+00:00', '2021-10-02T18:07:28+00:00']]
+- MMSI 338185756: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:06+00:00', '2021-10-01T12:33:05+00:00'], ['2021-10-01T17:00:07+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-02T15:13:35+00:00', '2021-10-02T16:01:38+00:00']]
+- MMSI 338186088: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:10:59+00:00', '2021-10-01T12:32:01+00:00'], ['2021-10-02T16:07:59+00:00', '2021-10-02T17:01:58+00:00']]
+- MMSI 338186376: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:14+00:00', '2021-10-01T12:40:14+00:00']]
+- MMSI 338187752: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:15+00:00', '2021-10-01T12:52:16+00:00']]
+- MMSI 338190325: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:16+00:00', '2021-10-01T12:34:19+00:00']]
+- MMSI 338192696: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00']
+- MMSI 338194954: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-01T18:39:01+00:00', '2021-10-02T14:40:27+00:00'], ['2021-10-02T15:21:18+00:00', '2021-10-02T16:00:01+00:00'], ['2021-10-02T16:00:01+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-02T17:07:06+00:00', '2021-10-02T18:00:07+00:00'], ['2021-10-02T19:38:18+00:00', '2021-10-02T21:26:56+00:00'], ['2021-10-02T22:09:47+00:00', '2021-10-02T23:12:16+00:00'], ['2021-10-02T23:12:16+00:00', '2021-10-02T23:58:27+00:00']]
+- MMSI 338196375: candidate release window ['2021-10-01T16:19:52+00:00', '2021-10-01T16:49:52+00:00'], AIS gaps: [['2021-10-01T23:13:02+00:00', '2021-10-02T01:30:53+00:00'], ['2021-10-02T02:02:19+00:00', '2021-10-02T16:41:43+00:00'], ['2021-10-02T19:12:09+00:00', '2021-10-02T20:08:25+00:00'], ['2021-10-02T22:42:37+00:00', '2021-10-03T01:34:50+00:00']]
+- MMSI 338197083: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:16:51+00:00', '2021-10-01T06:49:52+00:00'], ['2021-10-01T07:22:54+00:00', '2021-10-01T08:19:51+00:00'], ['2021-10-01T10:16:53+00:00', '2021-10-01T12:31:53+00:00'], ['2021-10-02T09:22:51+00:00', '2021-10-02T10:46:52+00:00'], ['2021-10-02T18:37:53+00:00', '2021-10-02T19:16:52+00:00']]
+- MMSI 338200813: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:28+00:00', '2021-10-01T12:33:28+00:00']]
+- MMSI 338201527: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-02T20:10:01+00:00', '2021-10-02T23:38:12+00:00'], ['2021-10-02T23:58:41+00:00', '2021-10-03T01:00:08+00:00']]
+- MMSI 338204125: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00']
+- MMSI 338204396: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00']
+- MMSI 338206407: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00'], AIS gaps: [['2021-10-01T21:20:33+00:00', '2021-10-01T22:13:25+00:00'], ['2021-10-02T02:00:26+00:00', '2021-10-02T03:03:25+00:00'], ['2021-10-02T03:03:25+00:00', '2021-10-02T08:06:27+00:00']]
+- MMSI 338207261: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:55+00:00', '2021-10-01T12:35:54+00:00']]
+- MMSI 338207912: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:06+00:00', '2021-10-01T12:31:06+00:00']]
+- MMSI 338208108: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:56+00:00', '2021-10-01T12:30:57+00:00']]
+- MMSI 338208173: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:45+00:00', '2021-10-01T12:35:45+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:02:47+00:00']]
+- MMSI 338208221: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:49+00:00', '2021-10-01T12:34:22+00:00'], ['2021-10-01T18:28:48+00:00', '2021-10-01T19:54:40+00:00'], ['2021-10-01T19:54:40+00:00', '2021-10-01T21:12:55+00:00'], ['2021-10-02T02:31:55+00:00', '2021-10-02T03:25:02+00:00'], ['2021-10-02T10:31:36+00:00', '2021-10-02T11:49:22+00:00'], ['2021-10-02T18:23:53+00:00', '2021-10-02T19:54:56+00:00'], ['2021-10-02T20:04:56+00:00', '2021-10-02T21:52:51+00:00']]
+- MMSI 338208224: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:06+00:00', '2021-10-01T12:34:13+00:00']]
+- MMSI 338208464: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-01T23:55:59+00:00', '2021-10-02T03:54:21+00:00'], ['2021-10-02T05:48:51+00:00', '2021-10-03T00:25:22+00:00']]
+- MMSI 338208967: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:36+00:00', '2021-10-01T12:32:35+00:00'], ['2021-10-02T17:23:35+00:00', '2021-10-02T18:08:37+00:00']]
+- MMSI 338209202: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:21:01+00:00', '2021-10-01T09:03:02+00:00'], ['2021-10-01T10:12:01+00:00', '2021-10-01T12:33:02+00:00']]
+- MMSI 338209606: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T04:07:10+00:00', '2021-10-01T04:47:40+00:00'], ['2021-10-01T05:14:40+00:00', '2021-10-01T05:59:15+00:00'], ['2021-10-01T09:21:52+00:00', '2021-10-01T12:48:25+00:00'], ['2021-10-01T13:37:27+00:00', '2021-10-01T14:13:25+00:00'], ['2021-10-01T19:13:28+00:00', '2021-10-01T20:16:00+00:00'], ['2021-10-02T01:38:02+00:00', '2021-10-02T02:14:02+00:00'], ['2021-10-02T02:14:02+00:00', '2021-10-02T02:49:59+00:00'], ['2021-10-02T03:49:59+00:00', '2021-10-02T05:30:28+00:00'], ['2021-10-02T08:25:56+00:00', '2021-10-02T09:10:54+00:00'], ['2021-10-02T09:36:24+00:00', '2021-10-02T11:10:29+00:00'], ['2021-10-02T16:48:30+00:00', '2021-10-02T17:48:29+00:00'], ['2021-10-02T18:15:29+00:00', '2021-10-02T19:27:50+00:00'], ['2021-10-02T21:54:49+00:00', '2021-10-02T23:06:51+00:00'], ['2021-10-03T00:26:49+00:00', '2021-10-03T01:46:49+00:00']]
+- MMSI 338210443: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00']
+- MMSI 338210474: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-01T16:23:34+00:00', '2021-10-01T17:00:01+00:00'], ['2021-10-01T17:26:22+00:00', '2021-10-01T22:29:52+00:00'], ['2021-10-01T22:29:52+00:00', '2021-10-01T23:32:15+00:00'], ['2021-10-01T23:32:15+00:00', '2021-10-02T19:07:24+00:00']]
+- MMSI 338210835: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:31+00:00', '2021-10-01T12:33:30+00:00']]
+- MMSI 338211221: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:31+00:00', '2021-10-01T12:36:32+00:00'], ['2021-10-02T09:15:30+00:00', '2021-10-02T09:48:30+00:00']]
+- MMSI 338211696: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00']
+- MMSI 338212055: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:22+00:00', '2021-10-01T12:33:22+00:00'], ['2021-10-02T16:03:23+00:00', '2021-10-02T17:00:23+00:00']]
+- MMSI 338213723: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:32:03+00:00']]
+- MMSI 338213838: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:34:02+00:00', '2021-10-01T04:37:01+00:00'], ['2021-10-01T06:31:31+00:00', '2021-10-01T07:01:33+00:00'], ['2021-10-01T07:04:31+00:00', '2021-10-01T07:49:31+00:00'], ['2021-10-01T09:02:32+00:00', '2021-10-01T09:39:31+00:00'], ['2021-10-01T10:00:31+00:00', '2021-10-01T12:34:41+00:00'], ['2021-10-01T18:19:44+00:00', '2021-10-01T19:24:07+00:00'], ['2021-10-01T23:25:09+00:00', '2021-10-02T00:29:04+00:00'], ['2021-10-02T03:27:03+00:00', '2021-10-02T04:03:03+00:00'], ['2021-10-02T08:50:32+00:00', '2021-10-02T09:23:32+00:00'], ['2021-10-02T10:11:32+00:00', '2021-10-02T11:48:33+00:00'], ['2021-10-02T18:22:04+00:00', '2021-10-02T19:16:04+00:00'], ['2021-10-02T22:10:04+00:00', '2021-10-02T22:55:02+00:00'], ['2021-10-02T23:19:04+00:00', '2021-10-03T00:25:03+00:00']]
+- MMSI 338216763: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00'], AIS gaps: [['2021-10-01T22:22:44+00:00', '2021-10-03T00:51:11+00:00']]
+- MMSI 338217339: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00']
+- MMSI 338218142: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:42+00:00', '2021-10-01T12:32:42+00:00'], ['2021-10-02T13:06:13+00:00', '2021-10-02T14:00:12+00:00']]
+- MMSI 338218237: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00'], AIS gaps: [['2021-10-02T17:01:16+00:00', '2021-10-02T18:01:12+00:00']]
+- MMSI 338218665: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:09+00:00', '2021-10-01T12:35:09+00:00']]
+- MMSI 338219272: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00']
+- MMSI 338219386: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:22+00:00', '2021-10-01T12:33:21+00:00'], ['2021-10-03T00:18:14+00:00', '2021-10-03T01:00:14+00:00']]
+- MMSI 338219395: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00']
+- MMSI 338219524: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:13:18+00:00', '2021-10-01T09:22:16+00:00'], ['2021-10-01T09:22:16+00:00', '2021-10-01T10:04:17+00:00'], ['2021-10-01T10:04:17+00:00', '2021-10-01T20:01:17+00:00'], ['2021-10-01T20:01:17+00:00', '2021-10-01T21:49:17+00:00'], ['2021-10-01T21:58:19+00:00', '2021-10-02T00:16:17+00:00'], ['2021-10-02T00:46:17+00:00', '2021-10-02T08:31:16+00:00']]
+- MMSI 338223365: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:05:37+00:00', '2021-10-01T12:35:36+00:00']]
+- MMSI 338224785: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:01+00:00', '2021-10-01T12:35:01+00:00'], ['2021-10-01T14:29:00+00:00', '2021-10-01T15:05:03+00:00']]
+- MMSI 338225409: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:27:40+00:00', '2021-10-01T04:00:37+00:00'], ['2021-10-01T10:09:37+00:00', '2021-10-01T12:33:37+00:00']]
+- MMSI 338225947: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T03:37:46+00:00', '2021-10-01T16:56:48+00:00']]
+- MMSI 338226056: candidate release window ['2021-10-02T11:19:52+00:00', '2021-10-02T11:49:52+00:00'], AIS gaps: [['2021-10-02T13:22:22+00:00', '2021-10-02T14:00:54+00:00'], ['2021-10-02T16:05:57+00:00', '2021-10-02T17:10:58+00:00'], ['2021-10-02T18:34:57+00:00', '2021-10-02T19:06:23+00:00'], ['2021-10-02T19:08:54+00:00', '2021-10-02T21:50:56+00:00'], ['2021-10-02T21:51:59+00:00', '2021-10-02T23:51:35+00:00']]
+- MMSI 338226153: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00'], AIS gaps: [['2021-10-02T17:16:56+00:00', '2021-10-02T18:07:53+00:00']]
+- MMSI 338226227: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:33+00:00', '2021-10-01T12:32:33+00:00']]
+- MMSI 338226823: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00']
+- MMSI 338226906: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:58:50+00:00', '2021-10-01T05:55:06+00:00'], ['2021-10-01T10:16:05+00:00', '2021-10-01T12:31:19+00:00'], ['2021-10-01T18:26:16+00:00', '2021-10-01T19:24:15+00:00'], ['2021-10-02T03:53:48+00:00', '2021-10-02T04:57:50+00:00'], ['2021-10-02T10:33:52+00:00', '2021-10-02T11:28:02+00:00'], ['2021-10-02T18:22:01+00:00', '2021-10-02T19:16:10+00:00']]
+- MMSI 338227246: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338227269: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:24+00:00', '2021-10-01T12:31:27+00:00']]
+- MMSI 338228367: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:19+00:00', '2021-10-01T12:32:19+00:00'], ['2021-10-01T18:35:18+00:00', '2021-10-01T19:11:19+00:00'], ['2021-10-01T20:26:18+00:00', '2021-10-01T21:11:19+00:00'], ['2021-10-02T01:08:18+00:00', '2021-10-02T02:02:20+00:00']]
+- MMSI 338228403: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-01T14:39:31+00:00', '2021-10-01T17:08:10+00:00'], ['2021-10-01T21:20:40+00:00', '2021-10-02T21:12:11+00:00']]
+- MMSI 338228692: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:12+00:00', '2021-10-01T12:33:12+00:00']]
+- MMSI 338229302: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:58:17+00:00', '2021-10-01T12:31:18+00:00']]
+- MMSI 338229581: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00'], AIS gaps: [['2021-10-02T16:06:55+00:00', '2021-10-02T17:02:51+00:00'], ['2021-10-02T17:02:51+00:00', '2021-10-02T21:50:55+00:00'], ['2021-10-02T22:12:41+00:00', '2021-10-02T23:45:23+00:00']]
+- MMSI 338230906: candidate release window ['2021-10-01T05:19:52+00:00', '2021-10-01T05:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:19+00:00', '2021-10-01T12:33:57+00:00'], ['2021-10-02T03:41:27+00:00', '2021-10-02T04:42:16+00:00'], ['2021-10-02T13:09:51+00:00', '2021-10-02T13:52:47+00:00'], ['2021-10-02T16:00:18+00:00', '2021-10-02T16:37:11+00:00'], ['2021-10-02T18:23:00+00:00', '2021-10-02T19:30:31+00:00'], ['2021-10-02T19:51:29+00:00', '2021-10-02T20:23:24+00:00']]
+- MMSI 338232506: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:32:15+00:00'], ['2021-10-01T18:21:15+00:00', '2021-10-01T19:20:55+00:00'], ['2021-10-02T10:27:58+00:00', '2021-10-02T13:11:00+00:00'], ['2021-10-02T20:06:00+00:00', '2021-10-02T22:31:42+00:00']]
+- MMSI 338236803: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:23+00:00', '2021-10-01T12:33:20+00:00'], ['2021-10-02T02:21:58+00:00', '2021-10-02T15:51:09+00:00']]
+- MMSI 338236902: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:31+00:00', '2021-10-01T12:32:31+00:00']]
+- MMSI 338237068: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:47+00:00', '2021-10-01T12:30:47+00:00']]
+- MMSI 338237293: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 338238296: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:24+00:00', '2021-10-01T12:33:25+00:00']]
+- MMSI 338239156: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:36:31+00:00', '2021-10-01T03:06:35+00:00'], ['2021-10-01T10:12:33+00:00', '2021-10-01T12:36:31+00:00'], ['2021-10-01T13:54:31+00:00', '2021-10-01T14:30:29+00:00'], ['2021-10-01T17:26:59+00:00', '2021-10-01T18:00:01+00:00'], ['2021-10-01T19:49:09+00:00', '2021-10-01T20:19:11+00:00'], ['2021-10-01T20:47:17+00:00', '2021-10-01T21:19:03+00:00'], ['2021-10-01T22:36:04+00:00', '2021-10-01T23:32:14+00:00'], ['2021-10-01T23:32:14+00:00', '2021-10-02T03:12:09+00:00'], ['2021-10-02T04:19:19+00:00', '2021-10-02T05:13:19+00:00'], ['2021-10-02T05:25:21+00:00', '2021-10-02T10:49:23+00:00'], ['2021-10-02T10:49:23+00:00', '2021-10-02T14:01:19+00:00'], ['2021-10-02T14:01:19+00:00', '2021-10-02T14:37:27+00:00'], ['2021-10-02T14:37:27+00:00', '2021-10-02T15:37:24+00:00'], ['2021-10-02T18:42:07+00:00', '2021-10-02T19:26:40+00:00'], ['2021-10-02T19:28:10+00:00', '2021-10-02T20:16:35+00:00'], ['2021-10-02T20:16:35+00:00', '2021-10-02T22:30:19+00:00']]
+- MMSI 338240395: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:40+00:00', '2021-10-01T12:32:42+00:00']]
+- MMSI 338240893: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:16:11+00:00', '2021-10-01T07:01:09+00:00'], ['2021-10-01T08:58:10+00:00', '2021-10-01T10:01:09+00:00'], ['2021-10-01T10:16:09+00:00', '2021-10-01T11:14:10+00:00'], ['2021-10-01T11:14:10+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-02T17:15:07+00:00', '2021-10-02T18:02:06+00:00']]
+- MMSI 338241094: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00'], AIS gaps: [['2021-10-02T16:18:47+00:00', '2021-10-02T23:34:43+00:00'], ['2021-10-03T00:00:08+00:00', '2021-10-03T01:00:07+00:00']]
+- MMSI 338241104: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:56:54+00:00', '2021-10-01T13:22:50+00:00'], ['2021-10-01T23:20:53+00:00', '2021-10-02T20:13:54+00:00']]
+- MMSI 338241559: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:08:54+00:00', '2021-10-01T12:35:54+00:00'], ['2021-10-02T05:34:08+00:00', '2021-10-02T06:22:04+00:00'], ['2021-10-02T12:13:04+00:00', '2021-10-02T13:04:04+00:00'], ['2021-10-02T17:28:04+00:00', '2021-10-02T18:04:03+00:00']]
+- MMSI 338241831: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00']
+- MMSI 338244418: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:38:05+00:00', '2021-10-01T15:52:47+00:00'], ['2021-10-01T17:54:47+00:00', '2021-10-01T19:13:36+00:00'], ['2021-10-01T21:45:37+00:00', '2021-10-01T22:50:16+00:00'], ['2021-10-02T05:04:17+00:00', '2021-10-02T14:26:19+00:00'], ['2021-10-02T18:29:41+00:00', '2021-10-02T22:22:11+00:00'], ['2021-10-02T22:22:11+00:00', '2021-10-02T23:39:41+00:00']]
+- MMSI 338247729: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:03+00:00', '2021-10-01T12:41:02+00:00'], ['2021-10-01T16:17:00+00:00', '2021-10-01T16:50:00+00:00'], ['2021-10-01T16:50:00+00:00', '2021-10-01T17:25:59+00:00'], ['2021-10-01T19:58:58+00:00', '2021-10-01T20:49:57+00:00'], ['2021-10-02T12:01:50+00:00', '2021-10-02T12:34:50+00:00'], ['2021-10-02T16:04:48+00:00', '2021-10-02T17:01:47+00:00']]
+- MMSI 338247851: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:14+00:00', '2021-10-01T12:33:17+00:00'], ['2021-10-02T13:06:14+00:00', '2021-10-02T14:00:14+00:00']]
+- MMSI 338249576: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T15:16:05+00:00', '2021-10-01T16:53:23+00:00']]
+- MMSI 338250356: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00'], AIS gaps: [['2021-10-02T17:01:16+00:00', '2021-10-02T18:01:15+00:00'], ['2021-10-02T18:28:16+00:00', '2021-10-02T23:06:16+00:00']]
+- MMSI 338252856: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00']
+- MMSI 338301498: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:48+00:00', '2021-10-01T12:41:46+00:00']]
+- MMSI 338303738: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:11+00:00', '2021-10-01T12:32:10+00:00'], ['2021-10-02T13:07:33+00:00', '2021-10-02T14:01:33+00:00']]
+- MMSI 338304048: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:44+00:00', '2021-10-01T12:30:46+00:00']]
+- MMSI 338304692: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:57+00:00', '2021-10-01T03:07:58+00:00'], ['2021-10-01T10:16:57+00:00', '2021-10-01T12:31:56+00:00']]
+- MMSI 338305604: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T20:57:26+00:00', '2021-10-02T18:00:29+00:00']]
+- MMSI 338307941: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:48+00:00', '2021-10-01T12:32:48+00:00']]
+- MMSI 338310229: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 338310725: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:15:11+00:00', '2021-10-01T05:00:10+00:00'], ['2021-10-01T10:37:10+00:00', '2021-10-01T12:33:10+00:00'], ['2021-10-01T14:00:10+00:00', '2021-10-01T15:00:13+00:00']]
+- MMSI 338310827: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T01:57:53+00:00', '2021-10-01T02:42:54+00:00'], ['2021-10-01T02:48:52+00:00', '2021-10-01T03:36:53+00:00'], ['2021-10-01T04:15:54+00:00', '2021-10-01T04:57:53+00:00'], ['2021-10-01T05:36:54+00:00', '2021-10-01T07:36:52+00:00'], ['2021-10-01T08:09:22+00:00', '2021-10-01T08:54:22+00:00'], ['2021-10-01T08:54:22+00:00', '2021-10-01T09:24:24+00:00'], ['2021-10-01T10:03:23+00:00', '2021-10-01T12:51:54+00:00'], ['2021-10-01T16:36:23+00:00', '2021-10-01T17:30:23+00:00'], ['2021-10-01T21:29:23+00:00', '2021-10-01T22:08:25+00:00'], ['2021-10-01T22:29:24+00:00', '2021-10-01T23:08:26+00:00'], ['2021-10-02T01:32:24+00:00', '2021-10-02T03:02:24+00:00'], ['2021-10-02T03:14:23+00:00', '2021-10-02T04:32:23+00:00'], ['2021-10-02T04:38:25+00:00', '2021-10-02T05:26:23+00:00'], ['2021-10-02T05:53:24+00:00', '2021-10-02T06:50:25+00:00'], ['2021-10-02T08:20:24+00:00', '2021-10-02T08:50:25+00:00'], ['2021-10-02T10:35:25+00:00', '2021-10-02T11:06:53+00:00'], ['2021-10-02T11:45:53+00:00', '2021-10-02T12:18:53+00:00'], ['2021-10-02T12:51:53+00:00', '2021-10-02T13:27:53+00:00'], ['2021-10-02T15:27:53+00:00', '2021-10-02T16:00:53+00:00'], ['2021-10-02T16:57:53+00:00', '2021-10-02T17:42:53+00:00'], ['2021-10-02T21:56:54+00:00', '2021-10-02T23:23:53+00:00'], ['2021-10-03T00:14:53+00:00', '2021-10-03T00:50:53+00:00'], ['2021-10-03T01:02:54+00:00', '2021-10-03T01:44:53+00:00']]
+- MMSI 338310836: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:14+00:00', '2021-10-01T12:41:14+00:00'], ['2021-10-01T19:53:15+00:00', '2021-10-01T20:26:16+00:00'], ['2021-10-01T21:11:16+00:00', '2021-10-01T21:50:15+00:00'], ['2021-10-02T01:56:15+00:00', '2021-10-02T03:08:15+00:00'], ['2021-10-02T21:02:18+00:00', '2021-10-02T21:47:18+00:00']]
+- MMSI 338311935: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:15+00:00', '2021-10-01T12:32:16+00:00'], ['2021-10-02T03:05:13+00:00', '2021-10-02T04:02:15+00:00']]
+- MMSI 338312617: candidate release window ['2021-10-02T15:19:52+00:00', '2021-10-02T15:49:52+00:00'], AIS gaps: [['2021-10-02T16:22:15+00:00', '2021-10-02T23:26:17+00:00']]
+- MMSI 338313039: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00']
+- MMSI 338313696: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-01T18:15:45+00:00', '2021-10-01T19:23:47+00:00'], ['2021-10-02T01:25:52+00:00', '2021-10-02T15:23:54+00:00']]
+- MMSI 338314431: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 338316385: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:52+00:00', '2021-10-01T12:31:51+00:00']]
+- MMSI 338316866: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:13:59+00:00', '2021-10-01T03:56:00+00:00'], ['2021-10-01T03:56:00+00:00', '2021-10-01T05:38:02+00:00'], ['2021-10-01T05:38:02+00:00', '2021-10-01T06:47:02+00:00'], ['2021-10-01T06:47:02+00:00', '2021-10-01T08:38:00+00:00'], ['2021-10-01T08:38:00+00:00', '2021-10-01T17:08:00+00:00'], ['2021-10-01T17:26:01+00:00', '2021-10-01T18:08:00+00:00'], ['2021-10-01T20:55:59+00:00', '2021-10-01T21:49:59+00:00'], ['2021-10-01T23:49:59+00:00', '2021-10-02T01:31:59+00:00'], ['2021-10-02T01:31:59+00:00', '2021-10-02T03:59:00+00:00'], ['2021-10-02T03:59:00+00:00', '2021-10-02T07:13:59+00:00'], ['2021-10-02T07:13:59+00:00', '2021-10-02T13:19:59+00:00'], ['2021-10-02T13:19:59+00:00', '2021-10-02T14:25:59+00:00'], ['2021-10-02T14:25:59+00:00', '2021-10-02T17:56:00+00:00'], ['2021-10-02T17:56:00+00:00', '2021-10-02T19:44:00+00:00'], ['2021-10-02T21:01:59+00:00', '2021-10-02T21:55:59+00:00'], ['2021-10-02T22:08:01+00:00', '2021-10-02T22:49:59+00:00'], ['2021-10-02T23:11:01+00:00', '2021-10-02T23:52:59+00:00']]
+- MMSI 338316876: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:25+00:00', '2021-10-01T12:31:27+00:00']]
+- MMSI 338316979: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:34:31+00:00', '2021-10-01T04:10:30+00:00'], ['2021-10-01T10:01:32+00:00', '2021-10-01T12:34:33+00:00'], ['2021-10-02T05:37:32+00:00', '2021-10-02T06:16:31+00:00'], ['2021-10-02T07:13:30+00:00', '2021-10-02T08:10:31+00:00'], ['2021-10-02T09:28:31+00:00', '2021-10-02T10:25:31+00:00'], ['2021-10-02T17:22:31+00:00', '2021-10-02T17:55:31+00:00'], ['2021-10-02T22:01:31+00:00', '2021-10-02T22:40:31+00:00'], ['2021-10-03T01:01:31+00:00', '2021-10-03T01:49:31+00:00']]
+- MMSI 338318302: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:04:50+00:00', '2021-10-01T10:04:51+00:00'], ['2021-10-01T10:10:50+00:00', '2021-10-01T12:34:50+00:00'], ['2021-10-01T19:37:49+00:00', '2021-10-01T20:13:51+00:00']]
+- MMSI 338319175: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:01:05+00:00', '2021-10-01T17:32:16+00:00']]
+- MMSI 338320694: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:33+00:00', '2021-10-01T12:33:32+00:00']]
+- MMSI 338321715: candidate release window ['2021-10-02T00:19:52+00:00', '2021-10-02T00:49:52+00:00']
+- MMSI 338322198: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00']
+- MMSI 338322293: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00']
+- MMSI 338322535: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:14+00:00', '2021-10-01T12:42:14+00:00'], ['2021-10-01T17:27:15+00:00', '2021-10-01T18:00:16+00:00'], ['2021-10-02T13:06:14+00:00', '2021-10-02T14:03:16+00:00']]
+- MMSI 338324023: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:06:12+00:00', '2021-10-01T07:51:14+00:00'], ['2021-10-01T10:12:15+00:00', '2021-10-01T12:45:14+00:00'], ['2021-10-01T14:03:14+00:00', '2021-10-01T15:00:13+00:00'], ['2021-10-02T05:45:14+00:00', '2021-10-02T06:36:15+00:00'], ['2021-10-02T08:27:16+00:00', '2021-10-02T09:18:14+00:00'], ['2021-10-02T20:03:12+00:00', '2021-10-02T20:33:13+00:00'], ['2021-10-03T00:42:14+00:00', '2021-10-03T01:15:14+00:00']]
+- MMSI 338324182: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:15+00:00', '2021-10-01T12:31:15+00:00'], ['2021-10-02T05:32:08+00:00', '2021-10-02T06:05:07+00:00'], ['2021-10-02T16:26:07+00:00', '2021-10-02T17:02:07+00:00']]
+- MMSI 338324407: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00']
+- MMSI 338325903: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:00:56+00:00', '2021-10-01T03:36:58+00:00'], ['2021-10-01T05:00:57+00:00', '2021-10-01T06:07:58+00:00'], ['2021-10-01T09:01:54+00:00', '2021-10-01T10:07:56+00:00'], ['2021-10-01T10:16:56+00:00', '2021-10-01T13:10:57+00:00'], ['2021-10-01T21:04:08+00:00', '2021-10-01T21:40:08+00:00'], ['2021-10-02T05:01:09+00:00', '2021-10-02T06:10:57+00:00'], ['2021-10-02T08:58:58+00:00', '2021-10-02T10:31:57+00:00'], ['2021-10-02T11:28:57+00:00', '2021-10-02T13:13:57+00:00']]
+- MMSI 338326507: candidate release window ['2021-10-02T20:49:52+00:00', '2021-10-02T21:19:52+00:00'], AIS gaps: [['2021-10-02T20:57:27+00:00', '2021-10-02T21:28:14+00:00'], ['2021-10-02T22:26:49+00:00', '2021-10-02T23:01:09+00:00'], ['2021-10-03T00:18:29+00:00', '2021-10-03T00:49:02+00:00'], ['2021-10-03T00:51:59+00:00', '2021-10-03T01:22:59+00:00']]
+- MMSI 338326628: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:55+00:00', '2021-10-01T12:32:54+00:00']]
+- MMSI 338328028: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:49:57+00:00', '2021-10-01T04:28:57+00:00'], ['2021-10-01T05:28:55+00:00', '2021-10-01T06:22:58+00:00'], ['2021-10-01T06:22:58+00:00', '2021-10-01T07:46:55+00:00'], ['2021-10-01T07:46:55+00:00', '2021-10-01T09:10:56+00:00'], ['2021-10-01T09:22:56+00:00', '2021-10-01T12:46:57+00:00'], ['2021-10-01T14:10:55+00:00', '2021-10-01T14:49:56+00:00'], ['2021-10-01T23:40:57+00:00', '2021-10-02T00:13:57+00:00'], ['2021-10-02T01:16:56+00:00', '2021-10-02T01:52:56+00:00'], ['2021-10-02T04:46:56+00:00', '2021-10-02T05:19:57+00:00'], ['2021-10-02T05:19:57+00:00', '2021-10-02T05:52:56+00:00'], ['2021-10-02T07:25:57+00:00', '2021-10-02T08:04:56+00:00'], ['2021-10-02T08:10:58+00:00', '2021-10-02T09:13:57+00:00'], ['2021-10-02T09:13:57+00:00', '2021-10-02T09:46:57+00:00'], ['2021-10-02T09:46:57+00:00', '2021-10-02T11:25:58+00:00'], ['2021-10-02T12:10:56+00:00', '2021-10-02T15:07:58+00:00'], ['2021-10-02T15:07:58+00:00', '2021-10-02T16:22:59+00:00'], ['2021-10-02T16:22:59+00:00', '2021-10-02T17:52:59+00:00'], ['2021-10-02T18:04:57+00:00', '2021-10-02T18:40:57+00:00'], ['2021-10-02T19:04:57+00:00', '2021-10-02T19:46:56+00:00'], ['2021-10-02T19:58:56+00:00', '2021-10-02T20:31:56+00:00'], ['2021-10-02T22:16:57+00:00', '2021-10-02T23:34:59+00:00']]
+- MMSI 338328095: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-01T17:52:19+00:00', '2021-10-02T00:09:59+00:00'], ['2021-10-02T01:28:57+00:00', '2021-10-02T02:00:28+00:00'], ['2021-10-02T04:38:54+00:00', '2021-10-02T07:34:58+00:00'], ['2021-10-02T07:34:58+00:00', '2021-10-02T14:01:00+00:00'], ['2021-10-02T17:34:29+00:00', '2021-10-03T01:12:29+00:00']]
+- MMSI 338328296: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:54+00:00', '2021-10-01T12:30:55+00:00']]
+- MMSI 338328735: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:03+00:00', '2021-10-01T12:31:00+00:00']]
+- MMSI 338328935: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:03+00:00']]
+- MMSI 338329002: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:29+00:00', '2021-10-01T12:31:33+00:00']]
+- MMSI 338329694: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:55:21+00:00', '2021-10-01T15:27:01+00:00'], ['2021-10-01T18:57:01+00:00', '2021-10-02T00:42:48+00:00'], ['2021-10-02T00:51:16+00:00', '2021-10-02T02:17:03+00:00'], ['2021-10-02T02:41:03+00:00', '2021-10-02T16:58:55+00:00']]
+- MMSI 338330108: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:26:10+00:00', '2021-10-01T08:05:12+00:00'], ['2021-10-01T10:14:10+00:00', '2021-10-01T12:32:11+00:00'], ['2021-10-02T02:14:11+00:00', '2021-10-02T03:02:12+00:00'], ['2021-10-02T03:02:12+00:00', '2021-10-02T04:02:11+00:00'], ['2021-10-03T00:05:12+00:00', '2021-10-03T01:02:12+00:00']]
+- MMSI 338331408: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00'], AIS gaps: [['2021-10-01T23:11:04+00:00', '2021-10-02T21:24:30+00:00']]
+- MMSI 338332392: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:41+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T23:33:26+00:00', '2021-10-03T00:03:29+00:00']]
+- MMSI 338334114: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:36:53+00:00', '2021-10-01T07:34:03+00:00'], ['2021-10-01T07:54:33+00:00', '2021-10-01T08:43:24+00:00'], ['2021-10-01T08:43:24+00:00', '2021-10-01T14:55:01+00:00'], ['2021-10-02T00:23:20+00:00', '2021-10-02T01:00:17+00:00'], ['2021-10-02T03:32:47+00:00', '2021-10-02T06:28:19+00:00'], ['2021-10-02T06:28:19+00:00', '2021-10-02T15:08:31+00:00']]
+- MMSI 338334245: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00'], AIS gaps: [['2021-10-01T20:51:25+00:00', '2021-10-02T00:15:38+00:00'], ['2021-10-02T01:24:04+00:00', '2021-10-02T16:42:20+00:00']]
+- MMSI 338335196: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:42+00:00', '2021-10-01T12:34:43+00:00']]
+- MMSI 338336807: candidate release window ['2021-10-02T21:19:52+00:00', '2021-10-02T21:49:52+00:00']
+- MMSI 338338181: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:58:21+00:00', '2021-10-01T12:31:20+00:00'], ['2021-10-02T17:15:41+00:00', '2021-10-02T18:00:05+00:00']]
+- MMSI 338339572: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:44+00:00', '2021-10-01T12:31:39+00:00'], ['2021-10-01T19:03:03+00:00', '2021-10-01T19:33:10+00:00']]
+- MMSI 338339656: candidate release window ['2021-10-02T16:19:52+00:00', '2021-10-02T16:49:52+00:00'], AIS gaps: [['2021-10-02T16:05:39+00:00', '2021-10-02T17:00:09+00:00']]
+- MMSI 338339764: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:21+00:00', '2021-10-01T12:32:20+00:00']]
+- MMSI 338340003: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:52+00:00', '2021-10-01T12:32:48+00:00'], ['2021-10-01T14:05:52+00:00', '2021-10-01T15:02:50+00:00']]
+- MMSI 338344191: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00']
+- MMSI 338347484: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:10:34+00:00', '2021-10-01T12:31:33+00:00']]
+- MMSI 338347938: candidate release window ['2021-10-01T03:49:52+00:00', '2021-10-01T04:19:52+00:00'], AIS gaps: [['2021-10-01T03:51:29+00:00', '2021-10-01T04:57:30+00:00'], ['2021-10-01T04:57:30+00:00', '2021-10-01T14:58:01+00:00'], ['2021-10-01T14:58:01+00:00', '2021-10-01T15:53:31+00:00']]
+- MMSI 338349648: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:09:15+00:00', '2021-10-01T12:33:16+00:00']]
+- MMSI 338351332: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:34+00:00', '2021-10-01T12:33:34+00:00']]
+- MMSI 338351509: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:11+00:00', '2021-10-01T04:02:11+00:00'], ['2021-10-01T10:17:10+00:00', '2021-10-01T12:32:13+00:00']]
+- MMSI 338352228: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:05+00:00', '2021-10-01T12:36:05+00:00'], ['2021-10-01T20:03:03+00:00', '2021-10-01T20:33:05+00:00']]
+- MMSI 338352671: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:37+00:00', '2021-10-01T12:33:38+00:00']]
+- MMSI 338353025: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00'], AIS gaps: [['2021-10-02T01:00:02+00:00', '2021-10-02T02:01:45+00:00'], ['2021-10-02T16:07:47+00:00', '2021-10-02T17:02:18+00:00'], ['2021-10-03T00:18:04+00:00', '2021-10-03T01:01:13+00:00']]
+- MMSI 338360074: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00']
+- MMSI 338360087: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00'], AIS gaps: [['2021-10-02T16:08:07+00:00', '2021-10-02T17:00:10+00:00'], ['2021-10-02T21:02:58+00:00', '2021-10-02T21:51:07+00:00']]
+- MMSI 338362503: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00']
+- MMSI 338362994: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:39+00:00', '2021-10-01T12:33:40+00:00'], ['2021-10-02T00:57:39+00:00', '2021-10-02T02:18:40+00:00']]
+- MMSI 338362999: candidate release window ['2021-10-02T18:49:52+00:00', '2021-10-02T19:19:52+00:00'], AIS gaps: [['2021-10-02T19:31:31+00:00', '2021-10-02T20:01:39+00:00'], ['2021-10-02T20:34:45+00:00', '2021-10-02T21:04:47+00:00'], ['2021-10-03T00:03:56+00:00', '2021-10-03T00:39:01+00:00']]
+- MMSI 338364441: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00']
+- MMSI 338364492: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:33:02+00:00', '2021-10-01T03:08:58+00:00'], ['2021-10-01T06:20:51+00:00', '2021-10-01T06:51:06+00:00'], ['2021-10-01T10:14:51+00:00', '2021-10-01T12:32:47+00:00'], ['2021-10-01T14:26:52+00:00', '2021-10-01T14:57:04+00:00'], ['2021-10-02T04:03:05+00:00', '2021-10-02T04:38:47+00:00'], ['2021-10-02T04:50:44+00:00', '2021-10-02T05:20:46+00:00'], ['2021-10-02T05:26:52+00:00', '2021-10-02T05:57:06+00:00'], ['2021-10-02T07:03:03+00:00', '2021-10-02T07:45:05+00:00'], ['2021-10-02T12:28:58+00:00', '2021-10-02T13:01:58+00:00'], ['2021-10-02T14:16:58+00:00', '2021-10-02T14:58:58+00:00'], ['2021-10-02T15:35:15+00:00', '2021-10-02T16:28:57+00:00'], ['2021-10-02T17:05:21+00:00', '2021-10-02T17:53:26+00:00'], ['2021-10-02T19:16:55+00:00', '2021-10-02T19:50:18+00:00'], ['2021-10-02T21:46:55+00:00', '2021-10-02T22:17:15+00:00'], ['2021-10-02T22:17:15+00:00', '2021-10-02T22:49:55+00:00'], ['2021-10-02T23:10:53+00:00', '2021-10-02T23:43:55+00:00']]
+- MMSI 338364968: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:13+00:00', '2021-10-01T12:33:14+00:00'], ['2021-10-01T17:27:14+00:00', '2021-10-01T18:00:14+00:00'], ['2021-10-03T00:21:15+00:00', '2021-10-03T01:03:13+00:00']]
+- MMSI 338366226: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:27+00:00', '2021-10-01T12:30:46+00:00'], ['2021-10-02T01:01:10+00:00', '2021-10-02T01:59:59+00:00'], ['2021-10-02T02:10:38+00:00', '2021-10-02T03:00:18+00:00'], ['2021-10-02T17:18:18+00:00', '2021-10-02T18:00:03+00:00'], ['2021-10-03T00:00:08+00:00', '2021-10-03T01:00:18+00:00']]
+- MMSI 338367692: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00']
+- MMSI 338368009: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:44+00:00', '2021-10-01T12:33:45+00:00'], ['2021-10-02T16:09:46+00:00', '2021-10-02T17:00:46+00:00']]
+- MMSI 338369616: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:11:11+00:00', '2021-10-01T09:02:10+00:00'], ['2021-10-01T10:14:11+00:00', '2021-10-01T12:32:11+00:00'], ['2021-10-02T03:03:32+00:00', '2021-10-02T04:03:32+00:00'], ['2021-10-02T16:06:29+00:00', '2021-10-02T17:00:28+00:00']]
+- MMSI 338369901: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:56:57+00:00', '2021-10-01T05:29:56+00:00'], ['2021-10-01T10:11:59+00:00', '2021-10-01T12:35:57+00:00']]
+- MMSI 338374404: candidate release window ['2021-10-02T07:49:52+00:00', '2021-10-02T08:19:52+00:00']
+- MMSI 338376964: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:44+00:00', '2021-10-01T12:31:45+00:00']]
+- MMSI 338379027: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-01T16:24:24+00:00', '2021-10-02T16:28:19+00:00'], ['2021-10-02T17:42:30+00:00', '2021-10-02T18:19:05+00:00']]
+- MMSI 338379949: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T18:22:47+00:00', '2021-10-01T19:26:11+00:00'], ['2021-10-01T19:26:11+00:00', '2021-10-01T20:12:27+00:00']]
+- MMSI 338382138: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:22+00:00', '2021-10-01T12:32:21+00:00']]
+- MMSI 338382691: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:06+00:00', '2021-10-01T12:33:04+00:00']]
+- MMSI 338383211: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00'], AIS gaps: [['2021-10-02T07:56:14+00:00', '2021-10-02T15:39:24+00:00']]
+- MMSI 338383472: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00']
+- MMSI 338384682: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00']
+- MMSI 338384774: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00']
+- MMSI 338384947: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:25+00:00', '2021-10-01T12:32:25+00:00'], ['2021-10-02T01:02:28+00:00', '2021-10-02T02:02:27+00:00'], ['2021-10-02T02:08:25+00:00', '2021-10-02T03:14:27+00:00']]
+- MMSI 338385638: candidate release window ['2021-10-01T20:19:52+00:00', '2021-10-01T20:49:52+00:00'], AIS gaps: [['2021-10-02T11:52:58+00:00', '2021-10-02T12:23:00+00:00']]
+- MMSI 338387252: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:16:32+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T04:12:11+00:00', '2021-10-01T05:00:02+00:00'], ['2021-10-01T05:13:03+00:00', '2021-10-01T06:00:02+00:00'], ['2021-10-01T10:57:30+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-02T00:24:03+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T01:02:13+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:09:20+00:00', '2021-10-02T03:00:13+00:00'], ['2021-10-02T03:24:51+00:00', '2021-10-02T04:00:21+00:00'], ['2021-10-02T13:21:22+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T16:07:12+00:00', '2021-10-02T17:00:03+00:00'], ['2021-10-02T17:15:01+00:00', '2021-10-02T18:00:02+00:00'], ['2021-10-02T18:10:22+00:00', '2021-10-02T19:00:01+00:00'], ['2021-10-02T23:59:03+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 338387554: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-01T22:10:11+00:00', '2021-10-02T14:43:31+00:00']]
+- MMSI 338388274: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:28+00:00', '2021-10-01T12:32:26+00:00']]
+- MMSI 338388692: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00']
+- MMSI 338389013: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:42+00:00', '2021-10-01T12:33:43+00:00']]
+- MMSI 338390977: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:44+00:00', '2021-10-01T12:31:45+00:00']]
+- MMSI 338391094: candidate release window ['2021-10-02T01:19:52+00:00', '2021-10-02T01:49:52+00:00'], AIS gaps: [['2021-10-02T01:08:00+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:15:57+00:00', '2021-10-02T03:00:26+00:00'], ['2021-10-02T05:27:58+00:00', '2021-10-02T06:39:09+00:00'], ['2021-10-02T07:13:18+00:00', '2021-10-02T08:21:41+00:00']]
+- MMSI 338391781: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:03+00:00', '2021-10-01T12:31:08+00:00']]
+- MMSI 338391906: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:17:43+00:00', '2021-10-01T02:50:41+00:00'], ['2021-10-01T05:32:44+00:00', '2021-10-01T06:05:43+00:00'], ['2021-10-01T06:05:43+00:00', '2021-10-01T07:11:43+00:00'], ['2021-10-01T09:20:41+00:00', '2021-10-01T12:35:44+00:00'], ['2021-10-01T13:35:44+00:00', '2021-10-01T14:11:43+00:00']]
+- MMSI 338392066: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:22:05+00:00', '2021-10-01T04:00:50+00:00'], ['2021-10-01T05:28:08+00:00', '2021-10-01T06:00:49+00:00'], ['2021-10-01T06:16:13+00:00', '2021-10-01T07:01:09+00:00'], ['2021-10-01T10:09:44+00:00', '2021-10-01T11:14:10+00:00'], ['2021-10-01T11:14:10+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-01T12:02:10+00:00', '2021-10-01T12:40:10+00:00'], ['2021-10-02T15:21:55+00:00', '2021-10-02T16:04:09+00:00'], ['2021-10-02T20:27:44+00:00', '2021-10-02T21:26:55+00:00']]
+- MMSI 338392093: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00'], AIS gaps: [['2021-10-01T21:15:23+00:00', '2021-10-02T16:09:19+00:00'], ['2021-10-02T16:48:20+00:00', '2021-10-02T22:32:20+00:00']]
+- MMSI 338392384: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00']
+- MMSI 338392389: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00'], AIS gaps: [['2021-10-02T19:09:47+00:00', '2021-10-02T23:34:22+00:00']]
+- MMSI 338392591: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:28:32+00:00', '2021-10-01T03:30:32+00:00'], ['2021-10-01T10:11:32+00:00', '2021-10-01T12:31:41+00:00'], ['2021-10-01T18:04:10+00:00', '2021-10-01T18:59:53+00:00'], ['2021-10-01T23:24:54+00:00', '2021-10-02T00:54:37+00:00'], ['2021-10-02T02:18:37+00:00', '2021-10-02T03:00:39+00:00'], ['2021-10-02T09:45:07+00:00', '2021-10-02T12:20:40+00:00'], ['2021-10-02T14:51:10+00:00', '2021-10-02T16:00:09+00:00'], ['2021-10-02T19:08:41+00:00', '2021-10-02T19:48:13+00:00'], ['2021-10-02T19:50:41+00:00', '2021-10-02T21:46:29+00:00'], ['2021-10-02T22:18:29+00:00', '2021-10-02T23:24:32+00:00'], ['2021-10-02T23:45:32+00:00', '2021-10-03T00:54:33+00:00']]
+- MMSI 338392952: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:52+00:00', '2021-10-01T12:31:38+00:00'], ['2021-10-02T16:08:26+00:00', '2021-10-02T17:00:22+00:00'], ['2021-10-02T17:09:24+00:00', '2021-10-02T18:00:01+00:00'], ['2021-10-02T18:51:45+00:00', '2021-10-02T22:13:06+00:00'], ['2021-10-02T22:14:35+00:00', '2021-10-02T23:14:55+00:00'], ['2021-10-02T23:24:55+00:00', '2021-10-02T23:58:26+00:00']]
+- MMSI 338392988: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:07+00:00', '2021-10-01T12:32:03+00:00']]
+- MMSI 338393021: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:48+00:00', '2021-10-01T12:33:47+00:00'], ['2021-10-01T16:27:47+00:00', '2021-10-01T17:09:45+00:00'], ['2021-10-01T17:27:46+00:00', '2021-10-01T18:00:49+00:00'], ['2021-10-02T00:54:48+00:00', '2021-10-02T02:00:48+00:00']]
+- MMSI 338393177: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00'], AIS gaps: [['2021-10-02T06:17:33+00:00', '2021-10-02T18:53:54+00:00']]
+- MMSI 338393234: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:06:14+00:00', '2021-10-01T12:36:13+00:00'], ['2021-10-02T15:03:13+00:00', '2021-10-02T15:33:14+00:00'], ['2021-10-02T15:51:13+00:00', '2021-10-02T16:30:14+00:00']]
+- MMSI 338393312: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:19+00:00', '2021-10-01T12:37:15+00:00'], ['2021-10-02T11:21:25+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 338393343: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:29+00:00', '2021-10-01T12:32:27+00:00'], ['2021-10-02T11:59:29+00:00', '2021-10-02T12:38:26+00:00']]
+- MMSI 338393441: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:12+00:00', '2021-10-01T12:32:35+00:00']]
+- MMSI 338393719: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:23+00:00', '2021-10-01T12:35:24+00:00'], ['2021-10-02T22:41:24+00:00', '2021-10-02T23:14:26+00:00']]
+- MMSI 338393843: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:31:22+00:00'], ['2021-10-02T13:16:21+00:00', '2021-10-02T14:07:22+00:00']]
+- MMSI 338393998: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:16+00:00', '2021-10-01T12:33:02+00:00']]
+- MMSI 338394366: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T03:28:54+00:00', '2021-10-01T04:08:01+00:00'], ['2021-10-01T04:19:57+00:00', '2021-10-01T05:11:00+00:00'], ['2021-10-01T05:37:52+00:00', '2021-10-01T06:49:54+00:00'], ['2021-10-01T06:58:53+00:00', '2021-10-01T12:47:01+00:00'], ['2021-10-01T12:47:01+00:00', '2021-10-01T13:22:54+00:00'], ['2021-10-01T13:49:52+00:00', '2021-10-01T14:46:53+00:00'], ['2021-10-01T14:46:53+00:00', '2021-10-01T15:16:56+00:00'], ['2021-10-01T15:16:56+00:00', '2021-10-01T16:49:58+00:00'], ['2021-10-01T16:49:58+00:00', '2021-10-01T17:46:56+00:00'], ['2021-10-01T17:46:56+00:00', '2021-10-01T19:13:55+00:00'], ['2021-10-01T19:13:55+00:00', '2021-10-01T19:50:00+00:00'], ['2021-10-01T19:50:00+00:00', '2021-10-01T21:22:57+00:00'], ['2021-10-01T21:22:57+00:00', '2021-10-01T22:37:54+00:00'], ['2021-10-01T22:37:54+00:00', '2021-10-02T00:13:58+00:00'], ['2021-10-02T00:13:58+00:00', '2021-10-02T01:07:53+00:00'], ['2021-10-02T01:07:53+00:00', '2021-10-02T01:52:57+00:00'], ['2021-10-02T03:01:56+00:00', '2021-10-02T04:01:53+00:00'], ['2021-10-02T04:01:53+00:00', '2021-10-02T05:13:55+00:00'], ['2021-10-02T05:13:55+00:00', '2021-10-02T05:44:00+00:00'], ['2021-10-02T05:58:59+00:00', '2021-10-02T08:25:53+00:00'], ['2021-10-02T08:25:53+00:00', '2021-10-02T08:55:57+00:00'], ['2021-10-02T09:04:56+00:00', '2021-10-02T09:58:56+00:00'], ['2021-10-02T09:58:56+00:00', '2021-10-02T10:35:00+00:00'], ['2021-10-02T10:35:00+00:00', '2021-10-02T12:04:57+00:00'], ['2021-10-02T12:04:57+00:00', '2021-10-02T12:49:52+00:00'], ['2021-10-02T12:49:52+00:00', '2021-10-02T13:22:59+00:00'], ['2021-10-02T13:22:59+00:00', '2021-10-02T14:28:54+00:00'], ['2021-10-02T17:27:22+00:00', '2021-10-02T18:21:30+00:00'], ['2021-10-02T18:21:30+00:00', '2021-10-02T18:59:40+00:00'], ['2021-10-02T19:35:24+00:00', '2021-10-02T20:32:31+00:00'], ['2021-10-02T20:32:31+00:00', '2021-10-02T22:11:24+00:00'], ['2021-10-02T22:47:26+00:00', '2021-10-02T23:38:26+00:00'], ['2021-10-02T23:38:26+00:00', '2021-10-03T00:11:24+00:00']]
+- MMSI 338394408: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:10:16+00:00', '2021-10-01T06:22:07+00:00'], ['2021-10-01T10:07:24+00:00', '2021-10-01T13:01:07+00:00'], ['2021-10-01T16:25:05+00:00', '2021-10-01T17:04:02+00:00'], ['2021-10-02T02:58:21+00:00', '2021-10-02T03:34:20+00:00'], ['2021-10-02T03:34:20+00:00', '2021-10-02T04:34:14+00:00'], ['2021-10-02T06:10:15+00:00', '2021-10-02T06:52:11+00:00'], ['2021-10-02T08:52:14+00:00', '2021-10-02T09:22:20+00:00'], ['2021-10-02T10:41:46+00:00', '2021-10-02T11:35:43+00:00'], ['2021-10-02T11:45:07+00:00', '2021-10-02T12:27:09+00:00'], ['2021-10-02T13:26:56+00:00', '2021-10-02T14:17:48+00:00'], ['2021-10-02T15:42:13+00:00', '2021-10-02T16:33:11+00:00']]
+- MMSI 338394593: candidate release window ['2021-10-02T00:19:52+00:00', '2021-10-02T00:49:52+00:00'], AIS gaps: [['2021-10-02T04:38:51+00:00', '2021-10-02T21:40:27+00:00']]
+- MMSI 338394625: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:10:29+00:00', '2021-10-01T03:55:29+00:00'], ['2021-10-01T03:55:29+00:00', '2021-10-01T04:43:30+00:00'], ['2021-10-01T04:43:30+00:00', '2021-10-01T05:55:30+00:00'], ['2021-10-01T06:25:29+00:00', '2021-10-01T07:40:28+00:00'], ['2021-10-01T10:10:28+00:00', '2021-10-01T13:13:28+00:00'], ['2021-10-01T14:16:31+00:00', '2021-10-01T14:58:29+00:00'], ['2021-10-01T19:43:28+00:00', '2021-10-01T21:10:31+00:00'], ['2021-10-02T02:37:29+00:00', '2021-10-02T03:28:29+00:00'], ['2021-10-02T03:52:28+00:00', '2021-10-02T04:25:30+00:00'], ['2021-10-02T04:31:30+00:00', '2021-10-02T05:10:28+00:00'], ['2021-10-02T05:10:28+00:00', '2021-10-02T06:01:29+00:00'], ['2021-10-02T07:01:28+00:00', '2021-10-02T07:49:28+00:00'], ['2021-10-02T08:34:28+00:00', '2021-10-02T09:31:28+00:00'], ['2021-10-02T10:13:28+00:00', '2021-10-02T14:13:29+00:00'], ['2021-10-02T14:37:28+00:00', '2021-10-02T15:19:30+00:00'], ['2021-10-02T15:31:28+00:00', '2021-10-02T16:07:28+00:00'], ['2021-10-02T21:58:29+00:00', '2021-10-02T23:10:28+00:00']]
+- MMSI 338394797: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:58:06+00:00', '2021-10-01T06:49:26+00:00']]
+- MMSI 338394819: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:55+00:00', '2021-10-01T12:34:53+00:00']]
+- MMSI 338395119: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:29+00:00', '2021-10-01T12:40:30+00:00']]
+- MMSI 338395124: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:55+00:00', '2021-10-01T03:01:56+00:00'], ['2021-10-01T10:13:57+00:00', '2021-10-01T12:34:55+00:00'], ['2021-10-02T13:28:54+00:00', '2021-10-02T14:01:57+00:00'], ['2021-10-03T00:16:56+00:00', '2021-10-03T01:01:53+00:00']]
+- MMSI 338395415: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-03T00:26:52+00:00', '2021-10-03T01:00:21+00:00'], ['2021-10-03T01:03:21+00:00', '2021-10-03T01:39:38+00:00']]
+- MMSI 338397179: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00']
+- MMSI 338397741: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:29+00:00', '2021-10-01T11:39:30+00:00'], ['2021-10-01T11:39:30+00:00', '2021-10-01T12:33:59+00:00']]
+- MMSI 338397829: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:34+00:00', '2021-10-01T12:33:33+00:00']]
+- MMSI 338398145: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:05:35+00:00', '2021-10-01T02:58:01+00:00'], ['2021-10-01T03:18:32+00:00', '2021-10-01T04:18:21+00:00'], ['2021-10-01T06:12:26+00:00', '2021-10-01T07:42:26+00:00'], ['2021-10-01T10:00:03+00:00', '2021-10-01T12:31:08+00:00'], ['2021-10-01T14:22:23+00:00', '2021-10-01T15:09:19+00:00'], ['2021-10-01T17:11:11+00:00', '2021-10-01T17:58:06+00:00'], ['2021-10-01T18:31:36+00:00', '2021-10-01T19:24:34+00:00'], ['2021-10-01T20:27:23+00:00', '2021-10-01T20:58:56+00:00'], ['2021-10-01T21:11:30+00:00', '2021-10-01T22:15:25+00:00'], ['2021-10-01T22:30:53+00:00', '2021-10-01T23:27:48+00:00'], ['2021-10-01T23:48:19+00:00', '2021-10-02T00:48:18+00:00'], ['2021-10-02T01:07:46+00:00', '2021-10-02T02:08:10+00:00'], ['2021-10-02T02:56:11+00:00', '2021-10-02T03:27:36+00:00'], ['2021-10-02T04:04:37+00:00', '2021-10-02T04:47:04+00:00'], ['2021-10-02T08:41:25+00:00', '2021-10-02T09:55:19+00:00'], ['2021-10-02T11:49:45+00:00', '2021-10-02T12:30:40+00:00'], ['2021-10-02T13:08:40+00:00', '2021-10-02T14:05:39+00:00'], ['2021-10-02T16:29:23+00:00', '2021-10-02T17:11:26+00:00'], ['2021-10-02T17:38:51+00:00', '2021-10-02T18:44:19+00:00'], ['2021-10-02T19:56:03+00:00', '2021-10-02T20:30:27+00:00'], ['2021-10-02T23:03:21+00:00', '2021-10-03T00:17:45+00:00'], ['2021-10-03T00:31:45+00:00', '2021-10-03T01:44:12+00:00']]
+- MMSI 338398811: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T01:57:20+00:00', '2021-10-01T08:09:20+00:00'], ['2021-10-01T09:24:21+00:00', '2021-10-01T10:12:23+00:00'], ['2021-10-01T10:12:23+00:00', '2021-10-01T12:42:21+00:00'], ['2021-10-01T12:42:21+00:00', '2021-10-01T13:27:23+00:00'], ['2021-10-01T13:27:23+00:00', '2021-10-01T14:15:22+00:00'], ['2021-10-01T14:39:20+00:00', '2021-10-01T15:18:23+00:00'], ['2021-10-01T20:06:23+00:00', '2021-10-01T21:12:20+00:00'], ['2021-10-01T21:33:22+00:00', '2021-10-01T22:27:21+00:00'], ['2021-10-01T22:54:20+00:00', '2021-10-01T23:39:20+00:00'], ['2021-10-02T00:15:22+00:00', '2021-10-02T00:48:20+00:00'], ['2021-10-02T01:39:23+00:00', '2021-10-02T10:18:19+00:00'], ['2021-10-02T12:27:20+00:00', '2021-10-02T13:42:21+00:00'], ['2021-10-02T14:21:22+00:00', '2021-10-02T15:15:23+00:00'], ['2021-10-02T15:15:23+00:00', '2021-10-02T17:39:20+00:00'], ['2021-10-02T17:57:22+00:00', '2021-10-02T18:30:21+00:00'], ['2021-10-02T19:03:23+00:00', '2021-10-02T20:15:21+00:00']]
+- MMSI 338399818: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00']
+- MMSI 338400066: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00']
+- MMSI 338400362: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00']
+- MMSI 338400762: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:02:03+00:00', '2021-10-01T07:32:04+00:00'], ['2021-10-01T10:14:03+00:00', '2021-10-01T12:32:03+00:00'], ['2021-10-02T06:41:03+00:00', '2021-10-02T07:14:05+00:00'], ['2021-10-02T10:32:03+00:00', '2021-10-02T11:32:03+00:00'], ['2021-10-02T12:20:03+00:00', '2021-10-02T12:56:03+00:00'], ['2021-10-02T16:14:03+00:00', '2021-10-02T16:44:05+00:00'], ['2021-10-02T16:44:05+00:00', '2021-10-02T17:59:04+00:00'], ['2021-10-02T23:05:06+00:00', '2021-10-02T23:53:04+00:00']]
+- MMSI 338401645: candidate release window ['2021-10-01T05:49:52+00:00', '2021-10-01T06:19:52+00:00'], AIS gaps: [['2021-10-01T05:47:49+00:00', '2021-10-01T21:51:01+00:00']]
+- MMSI 338404249: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:15:11+00:00', '2021-10-01T05:00:12+00:00'], ['2021-10-01T10:15:09+00:00', '2021-10-01T12:33:10+00:00']]
+- MMSI 338404645: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00']
+- MMSI 338407131: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:25+00:00', '2021-10-01T12:35:24+00:00']]
+- MMSI 338408513: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:17+00:00', '2021-10-01T12:34:19+00:00']]
+- MMSI 338409987: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00']
+- MMSI 338410617: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:02:49+00:00', '2021-10-01T04:41:49+00:00'], ['2021-10-01T05:11:48+00:00', '2021-10-01T05:53:50+00:00'], ['2021-10-01T06:11:49+00:00', '2021-10-01T06:53:48+00:00'], ['2021-10-01T06:53:48+00:00', '2021-10-01T07:41:49+00:00'], ['2021-10-01T07:41:49+00:00', '2021-10-01T08:20:48+00:00'], ['2021-10-01T10:11:02+00:00', '2021-10-01T12:50:29+00:00'], ['2021-10-01T13:14:29+00:00', '2021-10-01T14:00:01+00:00'], ['2021-10-01T17:49:50+00:00', '2021-10-01T18:37:29+00:00'], ['2021-10-01T20:58:46+00:00', '2021-10-01T21:34:47+00:00'], ['2021-10-01T22:19:47+00:00', '2021-10-01T22:55:47+00:00'], ['2021-10-01T22:55:47+00:00', '2021-10-01T23:37:48+00:00'], ['2021-10-02T02:33:10+00:00', '2021-10-02T03:24:09+00:00'], ['2021-10-02T04:19:35+00:00', '2021-10-02T05:07:34+00:00'], ['2021-10-02T11:39:09+00:00', '2021-10-02T12:21:08+00:00'], ['2021-10-02T12:36:09+00:00', '2021-10-02T13:06:10+00:00'], ['2021-10-02T18:00:09+00:00', '2021-10-02T18:48:12+00:00'], ['2021-10-02T21:59:44+00:00', '2021-10-02T23:36:46+00:00'], ['2021-10-03T00:00:46+00:00', '2021-10-03T00:52:32+00:00']]
+- MMSI 338417818: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T01:58:49+00:00', '2021-10-01T02:43:49+00:00'], ['2021-10-01T04:01:48+00:00', '2021-10-01T04:34:49+00:00'], ['2021-10-01T07:52:48+00:00', '2021-10-01T08:28:49+00:00'], ['2021-10-01T10:16:52+00:00', '2021-10-01T12:40:48+00:00'], ['2021-10-01T16:22:49+00:00', '2021-10-01T17:28:49+00:00'], ['2021-10-01T19:04:48+00:00', '2021-10-01T19:37:50+00:00'], ['2021-10-02T00:16:50+00:00', '2021-10-02T00:58:49+00:00'], ['2021-10-02T00:58:49+00:00', '2021-10-02T01:31:48+00:00'], ['2021-10-02T01:31:48+00:00', '2021-10-02T02:40:48+00:00'], ['2021-10-02T16:25:50+00:00', '2021-10-02T17:28:48+00:00'], ['2021-10-02T17:28:48+00:00', '2021-10-02T18:22:49+00:00'], ['2021-10-02T21:10:50+00:00', '2021-10-02T21:43:49+00:00'], ['2021-10-02T22:40:50+00:00', '2021-10-03T00:01:50+00:00']]
+- MMSI 338418221: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:16:41+00:00', '2021-10-01T04:01:39+00:00'], ['2021-10-01T08:07:39+00:00', '2021-10-01T09:00:41+00:00'], ['2021-10-01T10:10:41+00:00', '2021-10-01T12:37:41+00:00'], ['2021-10-02T16:25:41+00:00', '2021-10-02T17:01:40+00:00']]
+- MMSI 338419418: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:44+00:00', '2021-10-01T12:34:45+00:00']]
+- MMSI 338421899: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:46+00:00', '2021-10-01T12:34:46+00:00']]
+- MMSI 338422171: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:36+00:00', '2021-10-01T12:32:35+00:00'], ['2021-10-02T19:05:34+00:00', '2021-10-02T19:38:34+00:00']]
+- MMSI 338422232: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-01T22:36:49+00:00', '2021-10-02T17:21:14+00:00']]
+- MMSI 338423141: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:37:29+00:00', '2021-10-01T07:42:30+00:00'], ['2021-10-01T10:12:20+00:00', '2021-10-01T12:33:35+00:00']]
+- MMSI 338423701: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:43+00:00', '2021-10-01T12:34:43+00:00']]
+- MMSI 338424122: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:27+00:00', '2021-10-01T12:32:29+00:00']]
+- MMSI 338424255: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:14+00:00', '2021-10-01T12:33:13+00:00']]
+- MMSI 338424258: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:05+00:00', '2021-10-01T12:33:07+00:00'], ['2021-10-02T04:15:07+00:00', '2021-10-02T04:45:08+00:00']]
+- MMSI 338424989: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-02T07:40:42+00:00', '2021-10-02T08:16:20+00:00']]
+- MMSI 338425955: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:04:34+00:00', '2021-10-01T12:58:36+00:00'], ['2021-10-01T14:22:35+00:00', '2021-10-01T14:58:37+00:00'], ['2021-10-01T16:43:36+00:00', '2021-10-01T17:16:36+00:00']]
+- MMSI 338426046: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:24+00:00', '2021-10-01T12:31:23+00:00']]
+- MMSI 338426907: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:37+00:00', '2021-10-01T12:31:36+00:00']]
+- MMSI 338427007: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00']
+- MMSI 338623000: candidate release window ['2021-10-01T04:49:52+00:00', '2021-10-01T05:19:52+00:00'], AIS gaps: [['2021-10-01T05:49:13+00:00', '2021-10-01T06:31:42+00:00'], ['2021-10-01T06:31:42+00:00', '2021-10-02T20:55:51+00:00']]
+- MMSI 338926431: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:19:29+00:00', '2021-10-01T08:13:34+00:00'], ['2021-10-01T10:13:38+00:00', '2021-10-01T12:31:54+00:00']]
+- MMSI 338926978: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T15:19:23+00:00', '2021-10-01T16:42:59+00:00']]
+- MMSI 339318000: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T03:55:43+00:00', '2021-10-01T13:55:44+00:00'], ['2021-10-01T17:59:13+00:00', '2021-10-02T00:23:43+00:00'], ['2021-10-02T01:42:44+00:00', '2021-10-02T15:18:46+00:00'], ['2021-10-02T15:42:44+00:00', '2021-10-02T17:18:45+00:00'], ['2021-10-02T17:18:45+00:00', '2021-10-03T01:42:45+00:00']]
+- MMSI 339409000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:16+00:00', '2021-10-01T12:32:18+00:00']]
+- MMSI 339559000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:19:03+00:00', '2021-10-01T04:01:05+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:34:03+00:00']]
+- MMSI 341774000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:32:05+00:00']]
+- MMSI 351848000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:14+00:00', '2021-10-01T04:00:04+00:00'], ['2021-10-01T10:16:25+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T16:13:54+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-02T02:07:55+00:00', '2021-10-02T03:00:04+00:00'], ['2021-10-02T13:05:55+00:00', '2021-10-02T14:00:05+00:00'], ['2021-10-02T15:12:44+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:00:05+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-02T17:15:25+00:00', '2021-10-02T18:00:04+00:00'], ['2021-10-03T00:28:25+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 352111000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:22+00:00', '2021-10-01T12:33:22+00:00']]
+- MMSI 352927000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:13+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-02T03:04:42+00:00', '2021-10-02T04:00:02+00:00']]
+- MMSI 354053000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:16+00:00', '2021-10-01T12:31:19+00:00']]
+- MMSI 354194000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:10:59+00:00', '2021-10-01T11:14:10+00:00'], ['2021-10-01T11:39:30+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-02T02:11:02+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:03:05+00:00', '2021-10-02T04:02:55+00:00'], ['2021-10-02T13:06:06+00:00', '2021-10-02T14:00:00+00:00'], ['2021-10-02T16:05:04+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:01:03+00:00', '2021-10-02T17:59:59+00:00'], ['2021-10-02T18:07:09+00:00', '2021-10-02T18:50:14+00:00']]
+- MMSI 354212000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:11+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T15:06:53+00:00', '2021-10-01T16:00:01+00:00'], ['2021-10-02T13:22:22+00:00', '2021-10-02T14:01:23+00:00']]
+- MMSI 354277000: candidate release window ['2021-10-01T06:19:52+00:00', '2021-10-01T06:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:28+00:00', '2021-10-01T12:30:48+00:00']]
+- MMSI 355232000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:03+00:00', '2021-10-01T12:33:02+00:00'], ['2021-10-01T17:03:05+00:00', '2021-10-01T18:00:02+00:00']]
+- MMSI 355400000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:24+00:00', '2021-10-01T12:33:24+00:00']]
+- MMSI 357104000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:08:01+00:00', '2021-10-01T06:48:11+00:00'], ['2021-10-01T10:16:01+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-02T01:01:11+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:16:52+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T13:10:13+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T15:05:52+00:00', '2021-10-02T16:00:01+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:01+00:00']]
+- MMSI 366081959: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T02:13:55+00:00', '2021-10-01T13:13:14+00:00'], ['2021-10-01T13:23:06+00:00', '2021-10-01T16:45:40+00:00'], ['2021-10-01T18:18:10+00:00', '2021-10-01T23:14:00+00:00'], ['2021-10-02T00:23:31+00:00', '2021-10-02T06:28:10+00:00'], ['2021-10-02T06:28:10+00:00', '2021-10-02T16:37:28+00:00'], ['2021-10-02T18:10:44+00:00', '2021-10-02T19:00:01+00:00'], ['2021-10-02T19:11:01+00:00', '2021-10-02T20:05:22+00:00'], ['2021-10-02T20:53:14+00:00', '2021-10-02T23:19:05+00:00']]
+- MMSI 366328490: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:20+00:00', '2021-10-01T12:33:18+00:00']]
+- MMSI 366554000: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:05:16+00:00', '2021-10-01T12:33:34+00:00'], ['2021-10-02T16:05:32+00:00', '2021-10-02T17:00:09+00:00']]
+- MMSI 366629000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:44+00:00', '2021-10-01T12:35:44+00:00'], ['2021-10-02T13:05:55+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T15:34:57+00:00', '2021-10-02T18:50:15+00:00']]
+- MMSI 366745470: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:06+00:00', '2021-10-01T12:32:09+00:00']]
+- MMSI 366745490: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-02T00:49:36+00:00', '2021-10-02T16:54:25+00:00'], ['2021-10-02T16:54:25+00:00', '2021-10-02T17:54:25+00:00'], ['2021-10-02T18:45:25+00:00', '2021-10-02T19:21:26+00:00'], ['2021-10-02T20:24:29+00:00', '2021-10-02T21:33:27+00:00'], ['2021-10-02T21:36:28+00:00', '2021-10-02T23:06:27+00:00']]
+- MMSI 366755010: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:22:25+00:00', '2021-10-01T07:00:07+00:00'], ['2021-10-01T08:07:00+00:00', '2021-10-01T09:00:06+00:00'], ['2021-10-01T10:16:36+00:00', '2021-10-01T11:49:09+00:00'], ['2021-10-01T13:16:36+00:00', '2021-10-01T13:50:09+00:00'], ['2021-10-01T14:20:47+00:00', '2021-10-01T15:00:07+00:00'], ['2021-10-02T01:01:27+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:09:27+00:00', '2021-10-02T03:00:26+00:00'], ['2021-10-02T15:12:46+00:00', '2021-10-02T16:00:07+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:09:36+00:00', '2021-10-02T18:00:06+00:00']]
+- MMSI 366755020: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:14+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-01T17:02:14+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T13:24:03+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T14:16:23+00:00', '2021-10-02T15:00:03+00:00'], ['2021-10-02T15:16:25+00:00', '2021-10-02T16:00:03+00:00'], ['2021-10-02T16:00:03+00:00', '2021-10-02T17:00:03+00:00'], ['2021-10-02T17:19:04+00:00', '2021-10-02T18:00:04+00:00'], ['2021-10-03T00:18:23+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 366760650: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:08:24+00:00', '2021-10-01T07:00:05+00:00'], ['2021-10-01T09:00:01+00:00', '2021-10-01T10:00:04+00:00'], ['2021-10-01T10:16:45+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T16:13:25+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-02T01:01:14+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T14:23:45+00:00', '2021-10-02T15:00:04+00:00'], ['2021-10-02T16:00:05+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:14:16+00:00', '2021-10-02T18:00:16+00:00'], ['2021-10-03T00:16:55+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 366760710: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:21+00:00', '2021-10-01T02:59:01+00:00'], ['2021-10-01T06:18:22+00:00', '2021-10-01T07:00:02+00:00'], ['2021-10-01T09:00:01+00:00', '2021-10-01T09:36:41+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-02T00:23:52+00:00', '2021-10-02T01:00:02+00:00'], ['2021-10-02T01:01:11+00:00', '2021-10-02T02:00:02+00:00'], ['2021-10-02T02:10:01+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T03:20:22+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T13:21:23+00:00', '2021-10-02T14:00:01+00:00'], ['2021-10-02T16:25:31+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:15:21+00:00', '2021-10-02T18:00:00+00:00']]
+- MMSI 366762020: candidate release window ['2021-10-01T02:49:52+00:00', '2021-10-01T03:19:52+00:00'], AIS gaps: [['2021-10-01T03:36:59+00:00', '2021-10-01T04:37:00+00:00'], ['2021-10-01T05:12:59+00:00', '2021-10-01T05:57:58+00:00'], ['2021-10-01T06:00:59+00:00', '2021-10-01T08:54:57+00:00'], ['2021-10-01T08:54:57+00:00', '2021-10-01T09:36:57+00:00'], ['2021-10-01T09:42:56+00:00', '2021-10-01T12:48:55+00:00'], ['2021-10-01T13:15:55+00:00', '2021-10-01T14:09:56+00:00'], ['2021-10-01T14:09:56+00:00', '2021-10-01T15:24:55+00:00'], ['2021-10-01T16:00:54+00:00', '2021-10-01T16:39:53+00:00'], ['2021-10-01T17:00:54+00:00', '2021-10-01T17:36:52+00:00'], ['2021-10-01T19:48:51+00:00', '2021-10-01T20:30:50+00:00'], ['2021-10-02T01:18:49+00:00', '2021-10-02T03:00:48+00:00'], ['2021-10-02T03:00:48+00:00', '2021-10-02T03:45:48+00:00'], ['2021-10-02T04:03:47+00:00', '2021-10-02T05:03:46+00:00'], ['2021-10-02T05:15:46+00:00', '2021-10-02T06:09:46+00:00'], ['2021-10-02T06:09:46+00:00', '2021-10-02T07:12:45+00:00'], ['2021-10-02T08:51:44+00:00', '2021-10-02T10:30:43+00:00'], ['2021-10-02T10:57:45+00:00', '2021-10-02T11:39:43+00:00'], ['2021-10-02T11:39:43+00:00', '2021-10-02T12:24:42+00:00'], ['2021-10-02T12:24:42+00:00', '2021-10-02T14:54:42+00:00'], ['2021-10-02T14:54:42+00:00', '2021-10-02T16:54:43+00:00'], ['2021-10-02T16:54:43+00:00', '2021-10-02T18:12:40+00:00'], ['2021-10-02T22:18:37+00:00', '2021-10-02T23:12:37+00:00']]
+- MMSI 366768030: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:14+00:00', '2021-10-01T12:33:19+00:00'], ['2021-10-02T02:08:51+00:00', '2021-10-02T03:03:10+00:00'], ['2021-10-02T04:08:14+00:00', '2021-10-02T08:14:31+00:00'], ['2021-10-02T08:23:01+00:00', '2021-10-02T13:48:36+00:00'], ['2021-10-02T17:15:41+00:00', '2021-10-02T18:00:03+00:00']]
+- MMSI 366773480: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:39+00:00', '2021-10-01T12:32:37+00:00'], ['2021-10-02T03:20:32+00:00', '2021-10-02T04:02:32+00:00']]
+- MMSI 366785290: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:20+00:00', '2021-10-01T12:33:20+00:00']]
+- MMSI 366823250: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:21+00:00', '2021-10-01T12:32:21+00:00'], ['2021-10-02T17:14:46+00:00', '2021-10-02T18:01:36+00:00']]
+- MMSI 366829140: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:06:51+00:00', '2021-10-01T05:00:50+00:00'], ['2021-10-01T10:15:51+00:00', '2021-10-01T12:30:51+00:00']]
+- MMSI 366829990: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:07:51+00:00', '2021-10-01T23:59:25+00:00'], ['2021-10-01T23:59:25+00:00', '2021-10-02T16:05:09+00:00']]
+- MMSI 366849310: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00'], AIS gaps: [['2021-10-02T00:14:38+00:00', '2021-10-02T11:56:18+00:00'], ['2021-10-02T14:24:16+00:00', '2021-10-02T15:00:06+00:00'], ['2021-10-02T15:12:36+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:00:05+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:01:16+00:00', '2021-10-02T18:00:06+00:00']]
+- MMSI 366855060: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:12:23+00:00', '2021-10-01T05:00:12+00:00'], ['2021-10-01T06:08:12+00:00', '2021-10-01T06:48:11+00:00'], ['2021-10-01T07:28:31+00:00', '2021-10-01T08:00:01+00:00'], ['2021-10-01T10:16:43+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:51+00:00'], ['2021-10-01T16:24:52+00:00', '2021-10-01T17:00:12+00:00'], ['2021-10-02T01:01:22+00:00', '2021-10-02T05:02:52+00:00'], ['2021-10-02T16:04:41+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T18:07:01+00:00', '2021-10-02T19:00:01+00:00']]
+- MMSI 366857070: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-02T02:08:15+00:00', '2021-10-02T08:13:15+00:00'], ['2021-10-02T08:13:15+00:00', '2021-10-02T11:56:12+00:00'], ['2021-10-03T00:26:41+00:00', '2021-10-03T01:01:27+00:00']]
+- MMSI 366870830: candidate release window ['2021-10-02T19:49:52+00:00', '2021-10-02T20:19:52+00:00'], AIS gaps: [['2021-10-02T16:01:15+00:00', '2021-10-02T17:00:12+00:00']]
+- MMSI 366886630: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:19+00:00', '2021-10-01T12:34:17+00:00'], ['2021-10-02T00:26:49+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:08:19+00:00', '2021-10-02T01:59:59+00:00'], ['2021-10-02T17:15:04+00:00', '2021-10-02T18:00:05+00:00']]
+- MMSI 366892000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:08:22+00:00', '2021-10-01T07:00:02+00:00'], ['2021-10-01T10:16:41+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T13:17:09+00:00', '2021-10-01T14:00:01+00:00'], ['2021-10-01T15:07:12+00:00', '2021-10-01T16:00:01+00:00'], ['2021-10-02T00:00:05+00:00', '2021-10-02T01:00:02+00:00'], ['2021-10-02T02:11:12+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:20:32+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T13:09:43+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T15:05:53+00:00', '2021-10-02T16:00:03+00:00'], ['2021-10-02T16:07:23+00:00', '2021-10-02T17:00:12+00:00']]
+- MMSI 366897980: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-02T16:17:46+00:00', '2021-10-02T19:45:30+00:00']]
+- MMSI 366926740: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:14+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:15+00:00', '2021-10-01T12:31:03+00:00'], ['2021-10-01T14:20:15+00:00', '2021-10-01T15:00:15+00:00'], ['2021-10-01T16:14:24+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-02T01:02:23+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:11:21+00:00', '2021-10-02T03:00:04+00:00'], ['2021-10-02T03:04:31+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:05:14+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T14:24:25+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T16:06:04+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-03T00:18:25+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 366938510: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:41+00:00', '2021-10-01T12:31:37+00:00'], ['2021-10-01T17:22:44+00:00', '2021-10-01T18:01:46+00:00']]
+- MMSI 366943940: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T14:00:00+00:00', '2021-10-01T15:00:00+00:00'], ['2021-10-01T16:14:08+00:00', '2021-10-01T17:00:00+00:00'], ['2021-10-02T01:01:26+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T03:03:06+00:00', '2021-10-02T04:00:05+00:00'], ['2021-10-02T04:19:26+00:00', '2021-10-02T07:06:45+00:00'], ['2021-10-02T07:54:48+00:00', '2021-10-02T09:08:32+00:00'], ['2021-10-02T09:50:12+00:00', '2021-10-02T12:40:00+00:00'], ['2021-10-02T16:01:00+00:00', '2021-10-02T17:00:20+00:00'], ['2021-10-02T20:44:43+00:00', '2021-10-02T21:44:24+00:00']]
+- MMSI 366943960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:09+00:00', '2021-10-01T06:29:15+00:00'], ['2021-10-01T07:04:55+00:00', '2021-10-01T07:47:00+00:00'], ['2021-10-01T07:47:00+00:00', '2021-10-01T15:31:36+00:00'], ['2021-10-01T17:03:00+00:00', '2021-10-01T18:00:02+00:00'], ['2021-10-02T00:26:46+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T02:55:52+00:00', '2021-10-02T06:32:20+00:00'], ['2021-10-02T06:32:20+00:00', '2021-10-02T14:55:28+00:00'], ['2021-10-02T17:15:35+00:00', '2021-10-02T18:00:09+00:00'], ['2021-10-03T00:15:59+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 366943970: candidate release window ['2021-10-01T06:49:52+00:00', '2021-10-01T07:19:52+00:00'], AIS gaps: [['2021-10-01T07:13:19+00:00', '2021-10-01T12:30:57+00:00'], ['2021-10-01T21:47:17+00:00', '2021-10-02T12:06:03+00:00'], ['2021-10-02T13:05:44+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T15:07:00+00:00', '2021-10-02T16:00:07+00:00'], ['2021-10-02T16:06:46+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-02T17:00:00+00:00', '2021-10-02T18:00:00+00:00']]
+- MMSI 366951730: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00']
+- MMSI 366953660: candidate release window ['2021-10-01T16:49:52+00:00', '2021-10-01T17:19:52+00:00']
+- MMSI 366958230: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:05:26+00:00', '2021-10-01T15:14:59+00:00'], ['2021-10-02T00:56:51+00:00', '2021-10-03T00:43:38+00:00']]
+- MMSI 366972660: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:34+00:00', '2021-10-01T12:33:32+00:00'], ['2021-10-02T13:06:34+00:00', '2021-10-02T14:03:33+00:00'], ['2021-10-02T17:09:32+00:00', '2021-10-02T18:00:35+00:00']]
+- MMSI 366977270: candidate release window ['2021-10-02T13:19:52+00:00', '2021-10-02T13:49:52+00:00'], AIS gaps: [['2021-10-02T13:22:12+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T16:07:11+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T18:07:12+00:00', '2021-10-02T19:00:02+00:00']]
+- MMSI 366977380: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-01T16:57:06+00:00', '2021-10-02T14:01:25+00:00'], ['2021-10-02T14:16:15+00:00', '2021-10-02T15:00:03+00:00'], ['2021-10-02T15:16:15+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T17:15:04+00:00', '2021-10-02T18:00:04+00:00'], ['2021-10-03T00:20:54+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 366978720: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:51+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T03:04:15+00:00', '2021-10-01T04:00:04+00:00'], ['2021-10-01T10:15:54+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-01T13:16:30+00:00', '2021-10-01T14:00:05+00:00'], ['2021-10-01T14:01:06+00:00', '2021-10-01T15:00:09+00:00'], ['2021-10-02T01:00:08+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:11:17+00:00', '2021-10-02T03:00:09+00:00'], ['2021-10-02T16:06:47+00:00', '2021-10-02T17:00:09+00:00']]
+- MMSI 366979370: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:52+00:00', '2021-10-01T12:31:48+00:00']]
+- MMSI 366983530: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:31+00:00', '2021-10-01T03:00:20+00:00'], ['2021-10-01T03:16:30+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T04:14:30+00:00', '2021-10-01T05:00:11+00:00'], ['2021-10-01T05:08:22+00:00', '2021-10-01T06:00:11+00:00'], ['2021-10-01T06:07:21+00:00', '2021-10-01T06:48:10+00:00'], ['2021-10-01T08:13:57+00:00', '2021-10-01T09:00:01+00:00'], ['2021-10-01T10:52:51+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T13:17:50+00:00', '2021-10-01T13:57:10+00:00'], ['2021-10-01T14:00:01+00:00', '2021-10-01T14:48:50+00:00'], ['2021-10-02T02:15:38+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T16:07:11+00:00', '2021-10-02T17:00:11+00:00'], ['2021-10-03T00:27:11+00:00', '2021-10-03T01:00:11+00:00']]
+- MMSI 366988960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:13:59+00:00', '2021-10-01T05:00:08+00:00'], ['2021-10-01T08:06:49+00:00', '2021-10-01T08:43:49+00:00'], ['2021-10-01T10:16:19+00:00', '2021-10-01T13:51:39+00:00'], ['2021-10-01T14:01:39+00:00', '2021-10-01T15:32:39+00:00'], ['2021-10-01T15:32:39+00:00', '2021-10-01T21:32:17+00:00'], ['2021-10-02T01:02:17+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T04:54:58+00:00', '2021-10-02T07:07:28+00:00']]
+- MMSI 366998830: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:42+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T14:21:52+00:00', '2021-10-01T15:00:02+00:00'], ['2021-10-02T00:23:33+00:00', '2021-10-02T01:00:03+00:00'], ['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:03+00:00'], ['2021-10-02T13:05:42+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T16:05:02+00:00', '2021-10-02T17:00:03+00:00']]
+- MMSI 366998840: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:22:05+00:00', '2021-10-01T04:00:05+00:00'], ['2021-10-01T10:16:17+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-01T17:26:57+00:00', '2021-10-01T18:00:16+00:00'], ['2021-10-02T01:01:17+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:11:27+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T16:00:07+00:00', '2021-10-02T17:00:17+00:00'], ['2021-10-02T17:00:17+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:21:05+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 367004260: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:22:30+00:00', '2021-10-01T03:00:01+00:00'], ['2021-10-01T03:16:31+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T04:12:21+00:00', '2021-10-01T04:59:02+00:00'], ['2021-10-01T06:08:00+00:00', '2021-10-01T06:41:10+00:00'], ['2021-10-01T08:29:10+00:00', '2021-10-01T09:00:41+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T14:08:00+00:00', '2021-10-01T14:44:01+00:00'], ['2021-10-02T02:11:51+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:20:31+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T16:04:41+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-03T00:00:01+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 367006280: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-01T21:24:20+00:00', '2021-10-03T01:32:27+00:00']]
+- MMSI 367006770: candidate release window ['2021-10-02T06:19:52+00:00', '2021-10-02T06:49:52+00:00'], AIS gaps: [['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:03+00:00'], ['2021-10-02T13:05:24+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T15:16:44+00:00', '2021-10-02T16:00:04+00:00']]
+- MMSI 367006790: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-02T02:14:42+00:00', '2021-10-02T12:44:54+00:00']]
+- MMSI 367008990: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:59+00:00', '2021-10-01T12:32:07+00:00'], ['2021-10-01T17:10:32+00:00', '2021-10-01T20:46:34+00:00']]
+- MMSI 367014480: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:12:43+00:00', '2021-10-01T03:00:04+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:31:01+00:00'], ['2021-10-01T13:11:00+00:00', '2021-10-01T14:00:00+00:00'], ['2021-10-01T14:09:00+00:00', '2021-10-01T15:00:01+00:00'], ['2021-10-02T01:00:08+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T02:10:48+00:00', '2021-10-02T03:00:08+00:00']]
+- MMSI 367017440: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:01:29+00:00', '2021-10-01T06:00:11+00:00'], ['2021-10-01T08:07:19+00:00', '2021-10-01T08:59:59+00:00'], ['2021-10-01T09:01:09+00:00', '2021-10-01T09:32:20+00:00'], ['2021-10-01T10:10:29+00:00', '2021-10-01T10:46:29+00:00'], ['2021-10-01T11:14:10+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-01T16:13:39+00:00', '2021-10-01T17:00:03+00:00'], ['2021-10-02T02:16:53+00:00', '2021-10-02T03:00:03+00:00'], ['2021-10-02T03:04:42+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T13:12:43+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T16:06:46+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:18:38+00:00', '2021-10-02T18:00:02+00:00'], ['2021-10-03T00:16:55+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 367034960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:02:28+00:00', '2021-10-01T09:00:05+00:00'], ['2021-10-01T10:16:16+00:00', '2021-10-01T12:30:46+00:00'], ['2021-10-02T01:00:17+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T15:13:06+00:00', '2021-10-02T16:00:06+00:00'], ['2021-10-02T16:07:56+00:00', '2021-10-02T17:00:17+00:00'], ['2021-10-02T17:14:26+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:07:20+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 367044560: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:42+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-02T03:04:33+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T13:06:03+00:00', '2021-10-02T14:00:03+00:00']]
+- MMSI 367049470: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-01T17:02:35+00:00', '2021-10-01T18:00:06+00:00'], ['2021-10-02T15:13:04+00:00', '2021-10-02T16:00:14+00:00'], ['2021-10-02T16:09:05+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-03T00:16:16+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 367095040: candidate release window ['2021-10-02T12:19:52+00:00', '2021-10-02T12:49:52+00:00'], AIS gaps: [['2021-10-02T13:10:13+00:00', '2021-10-02T14:00:08+00:00'], ['2021-10-02T16:07:59+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-02T17:26:10+00:00', '2021-10-02T18:54:33+00:00'], ['2021-10-02T19:00:43+00:00', '2021-10-02T21:04:25+00:00'], ['2021-10-03T00:07:59+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 367101530: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:15+00:00', '2021-10-01T12:31:14+00:00']]
+- MMSI 367104040: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:17+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T00:26:19+00:00', '2021-10-02T01:00:05+00:00'], ['2021-10-02T01:00:05+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:17:12+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:14:21+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T18:07:35+00:00', '2021-10-02T19:00:08+00:00'], ['2021-10-03T00:00:04+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 367104080: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:10+00:00', '2021-10-01T03:00:00+00:00'], ['2021-10-01T03:02:19+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T05:08:09+00:00', '2021-10-01T05:47:49+00:00'], ['2021-10-01T08:07:09+00:00', '2021-10-01T08:47:19+00:00'], ['2021-10-01T09:23:39+00:00', '2021-10-01T10:00:00+00:00'], ['2021-10-01T11:17:59+00:00', '2021-10-01T12:02:09+00:00'], ['2021-10-01T14:01:00+00:00', '2021-10-01T14:50:09+00:00'], ['2021-10-02T00:22:39+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T16:08:00+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-03T00:07:19+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 367110020: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00'], AIS gaps: [['2021-10-01T19:52:38+00:00', '2021-10-01T22:04:40+00:00']]
+- MMSI 367113620: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-02T06:20:43+00:00', '2021-10-02T15:09:17+00:00'], ['2021-10-02T15:58:16+00:00', '2021-10-02T17:00:01+00:00']]
+- MMSI 367133910: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:00:11+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-02T02:23:31+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:19:31+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T16:05:01+00:00', '2021-10-02T17:00:10+00:00'], ['2021-10-02T17:15:21+00:00', '2021-10-02T18:00:11+00:00']]
+- MMSI 367134240: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:36+00:00', '2021-10-01T12:30:46+00:00']]
+- MMSI 367136030: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00']
+- MMSI 367150450: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T14:25:28+00:00', '2021-10-01T15:00:09+00:00'], ['2021-10-02T01:07:09+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:07+00:00']]
+- MMSI 367152940: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:19+00:00', '2021-10-01T12:31:25+00:00'], ['2021-10-02T01:01:29+00:00', '2021-10-02T02:01:25+00:00']]
+- MMSI 367168570: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:16:11+00:00', '2021-10-01T07:01:10+00:00'], ['2021-10-01T10:16:11+00:00', '2021-10-01T12:02:10+00:00']]
+- MMSI 367169120: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T04:07:30+00:00', '2021-10-01T05:00:10+00:00'], ['2021-10-01T05:08:50+00:00', '2021-10-01T06:00:00+00:00'], ['2021-10-01T06:08:01+00:00', '2021-10-01T06:59:59+00:00'], ['2021-10-01T07:03:30+00:00', '2021-10-01T08:00:01+00:00'], ['2021-10-01T08:03:01+00:00', '2021-10-01T09:00:00+00:00'], ['2021-10-01T10:52:51+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:53:49+00:00', '2021-10-01T12:48:30+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T14:44:00+00:00'], ['2021-10-01T15:05:10+00:00', '2021-10-01T15:39:00+00:00']]
+- MMSI 367189890: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:19+00:00', '2021-10-01T03:00:28+00:00'], ['2021-10-01T03:05:19+00:00', '2021-10-01T04:00:00+00:00'], ['2021-10-01T09:12:10+00:00', '2021-10-01T09:43:19+00:00'], ['2021-10-01T10:14:59+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:39:49+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T14:09:00+00:00', '2021-10-01T14:56:19+00:00'], ['2021-10-02T00:23:19+00:00', '2021-10-02T01:00:08+00:00'], ['2021-10-02T01:08:11+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-03T00:00:09+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 367192940: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T16:08:10+00:00', '2021-10-01T20:19:51+00:00'], ['2021-10-01T20:26:10+00:00', '2021-10-02T12:22:51+00:00'], ['2021-10-02T13:12:12+00:00', '2021-10-02T14:00:11+00:00'], ['2021-10-02T15:05:42+00:00', '2021-10-02T16:00:01+00:00'], ['2021-10-02T16:01:03+00:00', '2021-10-02T17:00:14+00:00'], ['2021-10-02T17:19:23+00:00', '2021-10-02T17:59:59+00:00'], ['2021-10-02T18:07:21+00:00', '2021-10-02T18:56:02+00:00'], ['2021-10-03T00:16:15+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 367196000: candidate release window ['2021-10-01T04:19:52+00:00', '2021-10-01T04:49:52+00:00'], AIS gaps: [['2021-10-01T04:14:19+00:00', '2021-10-01T05:00:00+00:00'], ['2021-10-01T07:04:29+00:00', '2021-10-01T08:00:08+00:00'], ['2021-10-01T08:07:08+00:00', '2021-10-01T09:00:09+00:00'], ['2021-10-01T10:16:12+00:00', '2021-10-01T11:17:59+00:00'], ['2021-10-01T11:39:49+00:00', '2021-10-01T12:31:17+00:00'], ['2021-10-02T16:01:09+00:00', '2021-10-02T21:49:44+00:00']]
+- MMSI 367199310: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:05:00+00:00', '2021-10-01T05:47:49+00:00'], ['2021-10-01T05:47:49+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T06:54:10+00:00', '2021-10-01T07:30:54+00:00'], ['2021-10-01T07:30:54+00:00', '2021-10-01T08:43:49+00:00'], ['2021-10-01T09:39:05+00:00', '2021-10-01T10:11:36+00:00'], ['2021-10-01T10:16:18+00:00', '2021-10-01T12:30:56+00:00'], ['2021-10-01T13:14:11+00:00', '2021-10-01T14:00:01+00:00'], ['2021-10-01T17:26:19+00:00', '2021-10-01T18:00:01+00:00'], ['2021-10-02T02:01:03+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T04:34:30+00:00', '2021-10-02T08:06:27+00:00'], ['2021-10-02T08:23:01+00:00', '2021-10-02T09:54:21+00:00'], ['2021-10-02T09:54:21+00:00', '2021-10-02T10:47:50+00:00'], ['2021-10-02T13:13:02+00:00', '2021-10-02T14:00:00+00:00'], ['2021-10-02T16:08:00+00:00', '2021-10-02T17:00:09+00:00'], ['2021-10-02T17:07:04+00:00', '2021-10-02T18:00:00+00:00'], ['2021-10-03T00:00:00+00:00', '2021-10-03T01:00:03+00:00']]
+- MMSI 367302540: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:29+00:00', '2021-10-01T12:33:34+00:00'], ['2021-10-02T23:54:35+00:00', '2021-10-03T01:00:37+00:00']]
+- MMSI 367303000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:06+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T01:01:16+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:10:47+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T14:23:46+00:00', '2021-10-02T15:00:07+00:00'], ['2021-10-02T16:07:17+00:00', '2021-10-02T17:00:07+00:00']]
+- MMSI 367308610: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:55+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T14:20:55+00:00', '2021-10-01T15:00:15+00:00'], ['2021-10-02T03:20:31+00:00', '2021-10-02T04:02:31+00:00']]
+- MMSI 367309330: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:30+00:00', '2021-10-01T03:00:00+00:00'], ['2021-10-01T03:02:00+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T07:03:30+00:00', '2021-10-01T07:47:00+00:00'], ['2021-10-01T10:17:00+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:26:50+00:00', '2021-10-01T12:30:51+00:00'], ['2021-10-01T13:18:30+00:00', '2021-10-01T13:52:11+00:00'], ['2021-10-01T14:08:31+00:00', '2021-10-01T15:00:01+00:00'], ['2021-10-02T17:15:35+00:00', '2021-10-02T18:00:36+00:00']]
+- MMSI 367309970: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:37+00:00', '2021-10-01T12:32:37+00:00']]
+- MMSI 367311590: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00']
+- MMSI 367314820: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:44+00:00', '2021-10-01T12:36:44+00:00']]
+- MMSI 367327340: candidate release window ['2021-10-02T20:19:52+00:00', '2021-10-02T20:49:52+00:00']
+- MMSI 367328510: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00']
+- MMSI 367337510: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:11+00:00', '2021-10-01T04:00:00+00:00'], ['2021-10-01T04:12:31+00:00', '2021-10-01T05:00:01+00:00'], ['2021-10-01T10:15:50+00:00', '2021-10-01T12:31:41+00:00'], ['2021-10-02T00:24:11+00:00', '2021-10-02T01:00:30+00:00'], ['2021-10-02T03:25:41+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T18:06:31+00:00', '2021-10-02T19:00:11+00:00'], ['2021-10-03T00:07:51+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 367345050: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-02T00:23:45+00:00', '2021-10-02T05:03:13+00:00']]
+- MMSI 367352670: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:05:03+00:00', '2021-10-01T15:30:05+00:00'], ['2021-10-01T18:03:00+00:00', '2021-10-01T20:16:40+00:00'], ['2021-10-02T02:25:36+00:00', '2021-10-02T14:51:57+00:00']]
+- MMSI 367367880: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00'], AIS gaps: [['2021-10-02T07:46:51+00:00', '2021-10-02T23:14:31+00:00']]
+- MMSI 367368180: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T21:40:26+00:00', '2021-10-01T22:58:05+00:00'], ['2021-10-02T00:22:37+00:00', '2021-10-02T11:53:20+00:00'], ['2021-10-02T19:19:35+00:00', '2021-10-02T22:47:35+00:00']]
+- MMSI 367378410: candidate release window ['2021-10-01T09:19:52+00:00', '2021-10-01T09:49:52+00:00'], AIS gaps: [['2021-10-01T10:15:23+00:00', '2021-10-01T12:31:49+00:00'], ['2021-10-01T14:27:01+00:00', '2021-10-02T09:42:01+00:00']]
+- MMSI 367380940: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:05:39+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T08:02:39+00:00', '2021-10-01T08:43:29+00:00'], ['2021-10-01T09:06:28+00:00', '2021-10-01T10:00:18+00:00'], ['2021-10-01T10:17:08+00:00', '2021-10-01T12:31:08+00:00'], ['2021-10-01T13:13:50+00:00', '2021-10-01T13:46:59+00:00'], ['2021-10-01T14:01:38+00:00', '2021-10-01T14:50:09+00:00'], ['2021-10-01T23:59:18+00:00', '2021-10-02T01:00:09+00:00'], ['2021-10-03T00:00:19+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 367381750: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:16+00:00', '2021-10-01T12:39:14+00:00']]
+- MMSI 367393250: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00']
+- MMSI 367393270: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:29+00:00', '2021-10-01T04:00:08+00:00'], ['2021-10-01T09:08:49+00:00', '2021-10-01T10:00:08+00:00'], ['2021-10-01T10:13:08+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-01T14:00:04+00:00', '2021-10-01T14:53:39+00:00'], ['2021-10-01T16:14:12+00:00', '2021-10-01T17:00:00+00:00'], ['2021-10-02T00:23:21+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T02:09:10+00:00', '2021-10-02T03:00:11+00:00'], ['2021-10-02T13:06:04+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T15:21:56+00:00', '2021-10-02T16:00:06+00:00'], ['2021-10-02T16:06:56+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:15:07+00:00', '2021-10-02T18:00:01+00:00'], ['2021-10-02T18:10:12+00:00', '2021-10-02T18:50:14+00:00'], ['2021-10-03T00:00:02+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 367394780: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:22:10+00:00', '2021-10-01T03:00:00+00:00'], ['2021-10-01T03:02:11+00:00', '2021-10-01T04:00:11+00:00'], ['2021-10-01T07:29:52+00:00', '2021-10-01T08:00:00+00:00'], ['2021-10-01T09:06:51+00:00', '2021-10-01T10:00:01+00:00'], ['2021-10-01T10:16:01+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:26:50+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:14:20+00:00', '2021-10-01T14:00:01+00:00'], ['2021-10-01T14:01:20+00:00', '2021-10-01T14:51:29+00:00'], ['2021-10-02T00:00:08+00:00', '2021-10-02T01:00:07+00:00'], ['2021-10-02T01:07:18+00:00', '2021-10-02T02:00:17+00:00']]
+- MMSI 367395280: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:24+00:00', '2021-10-01T12:32:24+00:00']]
+- MMSI 367396790: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:08:02+00:00', '2021-10-01T06:48:11+00:00'], ['2021-10-01T08:27:21+00:00', '2021-10-01T10:00:02+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:31:12+00:00'], ['2021-10-02T01:02:32+00:00', '2021-10-02T02:00:02+00:00'], ['2021-10-02T03:02:21+00:00', '2021-10-02T04:00:12+00:00'], ['2021-10-02T13:06:16+00:00', '2021-10-02T14:00:01+00:00'], ['2021-10-02T16:04:32+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T18:07:39+00:00', '2021-10-02T18:50:34+00:00'], ['2021-10-03T00:00:01+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 367404740: candidate release window ['2021-10-02T00:19:52+00:00', '2021-10-02T00:49:52+00:00'], AIS gaps: [['2021-10-02T01:01:26+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T03:14:20+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T08:49:51+00:00', '2021-10-02T09:20:21+00:00']]
+- MMSI 367404860: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:36+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T10:16:36+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T01:00:07+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T14:23:57+00:00', '2021-10-02T15:00:06+00:00'], ['2021-10-02T16:08:56+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:07:06+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:16:06+00:00', '2021-10-03T01:00:07+00:00']]
+- MMSI 367408930: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:09+00:00', '2021-10-01T04:00:10+00:00'], ['2021-10-01T04:14:39+00:00', '2021-10-01T07:13:20+00:00'], ['2021-10-01T07:41:09+00:00', '2021-10-01T08:45:45+00:00']]
+- MMSI 367414180: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:07:18+00:00', '2021-10-01T12:34:14+00:00'], ['2021-10-02T02:21:25+00:00', '2021-10-02T03:00:26+00:00'], ['2021-10-02T06:03:27+00:00', '2021-10-02T06:45:26+00:00'], ['2021-10-02T08:42:24+00:00', '2021-10-02T09:24:26+00:00']]
+- MMSI 367417780: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:12+00:00', '2021-10-01T12:31:13+00:00'], ['2021-10-02T15:58:15+00:00', '2021-10-02T17:01:16+00:00'], ['2021-10-02T17:01:16+00:00', '2021-10-02T18:01:15+00:00']]
+- MMSI 367422010: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:24:47+00:00', '2021-10-01T03:00:17+00:00'], ['2021-10-01T10:15:47+00:00', '2021-10-01T12:30:46+00:00'], ['2021-10-02T01:00:17+00:00', '2021-10-02T02:00:17+00:00'], ['2021-10-02T02:01:27+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T16:29:16+00:00', '2021-10-02T17:00:16+00:00'], ['2021-10-02T17:00:16+00:00', '2021-10-02T18:00:07+00:00'], ['2021-10-03T00:16:56+00:00', '2021-10-03T01:00:07+00:00']]
+- MMSI 367430660: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:26+00:00', '2021-10-01T03:00:05+00:00'], ['2021-10-01T10:16:46+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-02T15:12:55+00:00', '2021-10-02T16:00:15+00:00'], ['2021-10-02T16:00:15+00:00', '2021-10-02T17:00:06+00:00']]
+- MMSI 367452280: candidate release window ['2021-10-01T13:19:52+00:00', '2021-10-01T13:49:52+00:00'], AIS gaps: [['2021-10-02T01:00:18+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T07:05:47+00:00'], ['2021-10-02T08:16:37+00:00', '2021-10-02T13:47:08+00:00']]
+- MMSI 367461940: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:13:23+00:00', '2021-10-01T03:00:03+00:00'], ['2021-10-01T10:16:11+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T16:24:42+00:00', '2021-10-01T17:00:02+00:00'], ['2021-10-02T03:04:42+00:00', '2021-10-02T04:00:13+00:00'], ['2021-10-02T13:12:32+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T15:05:02+00:00', '2021-10-02T16:00:12+00:00'], ['2021-10-02T16:27:42+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T18:06:53+00:00', '2021-10-02T18:56:02+00:00']]
+- MMSI 367467080: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:47:49+00:00', '2021-10-01T08:01:33+00:00'], ['2021-10-01T08:01:33+00:00', '2021-10-01T10:33:59+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T19:47:09+00:00'], ['2021-10-02T00:23:19+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T01:01:10+00:00', '2021-10-02T02:00:29+00:00'], ['2021-10-02T03:19:13+00:00', '2021-10-02T04:00:07+00:00'], ['2021-10-02T05:08:16+00:00', '2021-10-02T06:28:19+00:00'], ['2021-10-02T07:06:01+00:00', '2021-10-02T09:25:31+00:00'], ['2021-10-02T09:25:31+00:00', '2021-10-02T21:10:52+00:00']]
+- MMSI 367467120: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:41+00:00', '2021-10-01T12:32:41+00:00']]
+- MMSI 367468890: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:12+00:00', '2021-10-01T12:32:04+00:00']]
+- MMSI 367470460: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T02:23:00+00:00', '2021-10-01T03:14:00+00:00'], ['2021-10-01T03:41:02+00:00', '2021-10-01T05:32:00+00:00'], ['2021-10-01T06:17:03+00:00', '2021-10-01T06:56:00+00:00'], ['2021-10-01T06:56:00+00:00', '2021-10-01T07:38:00+00:00'], ['2021-10-01T08:50:01+00:00', '2021-10-01T09:20:02+00:00'], ['2021-10-01T09:50:00+00:00', '2021-10-01T13:59:01+00:00'], ['2021-10-01T13:59:01+00:00', '2021-10-01T15:32:01+00:00'], ['2021-10-01T15:32:01+00:00', '2021-10-01T16:11:01+00:00'], ['2021-10-01T18:50:01+00:00', '2021-10-01T19:26:01+00:00'], ['2021-10-02T01:05:00+00:00', '2021-10-02T01:35:01+00:00'], ['2021-10-02T01:35:01+00:00', '2021-10-02T04:02:00+00:00'], ['2021-10-02T04:02:00+00:00', '2021-10-02T06:38:01+00:00'], ['2021-10-02T06:38:01+00:00', '2021-10-02T08:02:02+00:00'], ['2021-10-02T08:02:02+00:00', '2021-10-02T08:38:01+00:00'], ['2021-10-02T08:38:01+00:00', '2021-10-02T10:20:03+00:00'], ['2021-10-02T10:20:03+00:00', '2021-10-02T13:29:02+00:00'], ['2021-10-02T13:29:02+00:00', '2021-10-02T17:02:01+00:00'], ['2021-10-02T17:02:01+00:00', '2021-10-02T17:47:01+00:00'], ['2021-10-02T23:44:00+00:00', '2021-10-03T00:50:00+00:00']]
+- MMSI 367472050: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:32+00:00', '2021-10-01T12:32:32+00:00']]
+- MMSI 367476990: candidate release window ['2021-10-02T02:49:52+00:00', '2021-10-02T03:19:52+00:00']
+- MMSI 367486370: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:27:41+00:00', '2021-10-01T03:00:42+00:00'], ['2021-10-01T10:15:44+00:00', '2021-10-01T12:36:41+00:00']]
+- MMSI 367492920: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:11:39+00:00', '2021-10-01T10:00:17+00:00'], ['2021-10-01T10:16:18+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-02T00:00:07+00:00', '2021-10-02T01:00:08+00:00'], ['2021-10-02T01:01:29+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T02:10:38+00:00', '2021-10-02T03:00:08+00:00'], ['2021-10-02T16:07:08+00:00', '2021-10-02T17:00:17+00:00'], ['2021-10-03T00:00:08+00:00', '2021-10-03T01:00:08+00:00']]
+- MMSI 367493670: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:04+00:00', '2021-10-01T12:35:04+00:00']]
+- MMSI 367500580: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00'], AIS gaps: [['2021-10-02T21:07:57+00:00', '2021-10-02T22:24:31+00:00']]
+- MMSI 367503980: candidate release window ['2021-10-01T06:49:52+00:00', '2021-10-01T07:19:52+00:00'], AIS gaps: [['2021-10-01T07:04:30+00:00', '2021-10-01T08:00:09+00:00'], ['2021-10-01T08:02:31+00:00', '2021-10-01T09:00:00+00:00'], ['2021-10-01T09:00:00+00:00', '2021-10-01T10:00:09+00:00'], ['2021-10-01T10:13:29+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T14:44:00+00:00'], ['2021-10-01T15:05:10+00:00', '2021-10-01T15:57:29+00:00'], ['2021-10-01T15:57:29+00:00', '2021-10-01T18:23:19+00:00'], ['2021-10-01T18:23:19+00:00', '2021-10-01T19:01:21+00:00']]
+- MMSI 367506190: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:06+00:00', '2021-10-01T12:32:04+00:00']]
+- MMSI 367507960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:12:54+00:00', '2021-10-01T03:00:14+00:00'], ['2021-10-01T10:16:44+00:00', '2021-10-01T12:31:03+00:00'], ['2021-10-01T14:21:54+00:00', '2021-10-01T15:00:04+00:00'], ['2021-10-01T17:22:14+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T13:05:54+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T14:16:25+00:00', '2021-10-02T15:00:04+00:00'], ['2021-10-02T16:00:05+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-02T17:09:45+00:00', '2021-10-02T18:00:15+00:00']]
+- MMSI 367510010: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:23+00:00', '2021-10-01T12:36:42+00:00'], ['2021-10-02T16:05:45+00:00', '2021-10-02T17:02:42+00:00']]
+- MMSI 367520510: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 367525340: candidate release window ['2021-10-02T11:49:52+00:00', '2021-10-02T12:19:52+00:00'], AIS gaps: [['2021-10-02T20:34:03+00:00', '2021-10-02T22:41:00+00:00'], ['2021-10-02T22:41:00+00:00', '2021-10-02T23:21:00+00:00']]
+- MMSI 367531160: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:47+00:00', '2021-10-01T12:33:47+00:00']]
+- MMSI 367533910: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:17+00:00', '2021-10-01T12:33:18+00:00'], ['2021-10-02T00:24:19+00:00', '2021-10-02T01:00:19+00:00'], ['2021-10-02T02:09:19+00:00', '2021-10-02T03:03:18+00:00']]
+- MMSI 367538260: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:26+00:00', '2021-10-01T16:48:23+00:00'], ['2021-10-02T08:39:29+00:00', '2021-10-02T15:59:42+00:00'], ['2021-10-02T17:00:15+00:00', '2021-10-02T18:00:13+00:00']]
+- MMSI 367550710: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:54+00:00', '2021-10-01T12:31:54+00:00']]
+- MMSI 367559940: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:38+00:00', '2021-10-01T12:33:42+00:00'], ['2021-10-01T15:33:36+00:00', '2021-10-01T17:04:16+00:00'], ['2021-10-02T01:26:45+00:00', '2021-10-02T02:07:15+00:00']]
+- MMSI 367565520: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00']
+- MMSI 367570320: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:42:46+00:00', '2021-10-01T04:35:15+00:00'], ['2021-10-01T04:53:46+00:00', '2021-10-01T16:23:14+00:00'], ['2021-10-02T01:27:24+00:00', '2021-10-02T16:47:22+00:00']]
+- MMSI 367574410: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00'], AIS gaps: [['2021-10-02T00:10:06+00:00', '2021-10-02T19:06:38+00:00']]
+- MMSI 367574860: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:21+00:00', '2021-10-01T12:35:18+00:00'], ['2021-10-02T01:05:18+00:00', '2021-10-02T02:02:23+00:00']]
+- MMSI 367576240: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00'], AIS gaps: [['2021-10-01T16:13:26+00:00', '2021-10-01T22:19:24+00:00']]
+- MMSI 367580930: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:33:31+00:00', '2021-10-01T06:48:11+00:00'], ['2021-10-01T06:48:11+00:00', '2021-10-01T07:30:54+00:00'], ['2021-10-01T07:30:54+00:00', '2021-10-01T21:02:21+00:00'], ['2021-10-02T00:23:11+00:00', '2021-10-02T01:00:09+00:00'], ['2021-10-02T01:00:09+00:00', '2021-10-02T01:59:59+00:00'], ['2021-10-02T02:16:00+00:00', '2021-10-02T06:28:11+00:00'], ['2021-10-02T06:32:19+00:00', '2021-10-02T07:05:39+00:00'], ['2021-10-02T07:05:39+00:00', '2021-10-02T15:10:03+00:00'], ['2021-10-02T16:04:35+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-02T17:01:16+00:00', '2021-10-02T18:00:00+00:00'], ['2021-10-03T00:00:02+00:00', '2021-10-03T01:00:04+00:00']]
+- MMSI 367586220: candidate release window ['2021-10-02T17:19:52+00:00', '2021-10-02T17:49:52+00:00']
+- MMSI 367588190: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00'], AIS gaps: [['2021-10-01T20:56:06+00:00', '2021-10-01T21:34:39+00:00'], ['2021-10-01T22:37:37+00:00', '2021-10-01T23:59:39+00:00'], ['2021-10-02T10:31:09+00:00', '2021-10-02T11:51:02+00:00'], ['2021-10-02T12:19:32+00:00', '2021-10-02T13:00:32+00:00'], ['2021-10-02T20:05:03+00:00', '2021-10-02T20:54:29+00:00']]
+- MMSI 367589030: candidate release window ['2021-10-02T19:19:52+00:00', '2021-10-02T19:49:52+00:00']
+- MMSI 367593450: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:11:54+00:00', '2021-10-01T04:02:57+00:00'], ['2021-10-01T10:15:00+00:00', '2021-10-01T12:32:55+00:00'], ['2021-10-01T14:17:54+00:00', '2021-10-01T15:02:55+00:00'], ['2021-10-01T23:44:54+00:00', '2021-10-02T03:13:12+00:00'], ['2021-10-02T13:03:12+00:00', '2021-10-02T14:00:12+00:00'], ['2021-10-02T16:18:11+00:00', '2021-10-02T18:50:13+00:00'], ['2021-10-02T18:50:13+00:00', '2021-10-03T00:36:43+00:00']]
+- MMSI 367599960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:58+00:00', '2021-10-01T12:31:00+00:00'], ['2021-10-02T20:22:03+00:00', '2021-10-02T21:01:04+00:00']]
+- MMSI 367602170: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:31+00:00', '2021-10-01T12:31:31+00:00']]
+- MMSI 367606290: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:30+00:00', '2021-10-01T12:31:28+00:00'], ['2021-10-02T17:25:29+00:00', '2021-10-02T18:04:30+00:00']]
+- MMSI 367606790: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:49+00:00', '2021-10-01T12:30:49+00:00']]
+- MMSI 367616090: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:18+00:00', '2021-10-01T12:36:22+00:00']]
+- MMSI 367616390: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:41+00:00', '2021-10-01T12:33:37+00:00'], ['2021-10-02T14:18:38+00:00', '2021-10-02T15:00:37+00:00']]
+- MMSI 367616930: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00'], AIS gaps: [['2021-10-02T15:05:42+00:00', '2021-10-02T16:00:42+00:00']]
+- MMSI 367621070: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:55+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-02T05:51:55+00:00', '2021-10-02T06:24:54+00:00']]
+- MMSI 367621160: candidate release window ['2021-10-01T09:19:52+00:00', '2021-10-01T09:49:52+00:00'], AIS gaps: [['2021-10-01T09:08:59+00:00', '2021-10-01T10:00:09+00:00'], ['2021-10-01T10:12:48+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:30:39+00:00', '2021-10-01T14:53:39+00:00'], ['2021-10-01T15:57:29+00:00', '2021-10-02T02:35:45+00:00'], ['2021-10-02T07:00:15+00:00', '2021-10-03T01:22:37+00:00']]
+- MMSI 367621460: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:38+00:00', '2021-10-01T12:33:38+00:00']]
+- MMSI 367625810: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:18+00:00', '2021-10-01T03:00:08+00:00'], ['2021-10-01T10:16:04+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-01T14:20:14+00:00', '2021-10-01T15:00:04+00:00'], ['2021-10-01T17:02:23+00:00', '2021-10-01T18:00:03+00:00'], ['2021-10-02T13:09:33+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T16:09:24+00:00', '2021-10-02T17:00:14+00:00'], ['2021-10-02T17:15:34+00:00', '2021-10-02T18:00:04+00:00']]
+- MMSI 367627130: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:19+00:00', '2021-10-01T12:31:18+00:00']]
+- MMSI 367627850: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:56+00:00', '2021-10-01T12:34:56+00:00'], ['2021-10-03T00:13:57+00:00', '2021-10-03T01:01:57+00:00']]
+- MMSI 367632190: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:24:03+00:00', '2021-10-01T07:33:03+00:00'], ['2021-10-01T08:09:03+00:00', '2021-10-01T09:30:04+00:00'], ['2021-10-01T10:00:04+00:00', '2021-10-01T12:39:03+00:00'], ['2021-10-01T13:09:04+00:00', '2021-10-01T13:57:03+00:00'], ['2021-10-01T13:57:03+00:00', '2021-10-01T14:33:03+00:00']]
+- MMSI 367632370: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:23+00:00', '2021-10-01T12:31:23+00:00']]
+- MMSI 367636660: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:10:59+00:00', '2021-10-01T12:32:03+00:00']]
+- MMSI 367637390: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-01T14:27:34+00:00', '2021-10-01T15:05:03+00:00']]
+- MMSI 367641760: candidate release window ['2021-10-01T19:49:52+00:00', '2021-10-01T20:19:52+00:00'], AIS gaps: [['2021-10-01T20:01:39+00:00', '2021-10-02T18:05:02+00:00']]
+- MMSI 367642530: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:17:21+00:00', '2021-10-01T05:00:00+00:00'], ['2021-10-01T05:13:30+00:00', '2021-10-01T06:00:00+00:00'], ['2021-10-01T09:27:09+00:00', '2021-10-01T10:00:10+00:00'], ['2021-10-01T10:15:50+00:00', '2021-10-01T10:57:30+00:00'], ['2021-10-01T10:57:30+00:00', '2021-10-01T11:34:19+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T16:07:09+00:00', '2021-10-02T17:00:00+00:00']]
+- MMSI 367642570: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:36:23+00:00', '2021-10-01T06:08:25+00:00'], ['2021-10-01T06:08:25+00:00', '2021-10-01T07:23:54+00:00'], ['2021-10-01T07:23:54+00:00', '2021-10-01T08:04:54+00:00'], ['2021-10-01T08:04:54+00:00', '2021-10-01T12:30:54+00:00']]
+- MMSI 367642860: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:59:58+00:00', '2021-10-01T12:32:57+00:00'], ['2021-10-01T14:20:58+00:00', '2021-10-01T15:02:58+00:00']]
+- MMSI 367642960: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:34+00:00', '2021-10-01T12:32:34+00:00']]
+- MMSI 367644720: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:08+00:00', '2021-10-01T12:35:11+00:00'], ['2021-10-01T23:38:09+00:00', '2021-10-02T00:14:09+00:00'], ['2021-10-02T21:50:08+00:00', '2021-10-02T22:23:08+00:00']]
+- MMSI 367645910: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:01:28+00:00', '2021-10-01T08:01:28+00:00'], ['2021-10-01T10:13:29+00:00', '2021-10-01T12:31:31+00:00'], ['2021-10-02T16:07:28+00:00', '2021-10-02T17:01:28+00:00']]
+- MMSI 367647270: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:32+00:00', '2021-10-01T12:31:02+00:00'], ['2021-10-02T01:07:56+00:00', '2021-10-02T02:00:13+00:00'], ['2021-10-02T03:02:32+00:00', '2021-10-02T07:13:17+00:00'], ['2021-10-02T07:13:17+00:00', '2021-10-02T08:49:42+00:00']]
+- MMSI 367650150: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:56+00:00', '2021-10-01T12:30:56+00:00'], ['2021-10-02T16:03:56+00:00', '2021-10-02T17:00:57+00:00']]
+- MMSI 367653670: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:14:12+00:00', '2021-10-01T12:35:12+00:00'], ['2021-10-02T17:26:12+00:00', '2021-10-02T17:59:12+00:00']]
+- MMSI 367654170: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00'], AIS gaps: [['2021-10-02T18:07:10+00:00', '2021-10-02T19:00:13+00:00']]
+- MMSI 367655170: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:55+00:00', '2021-10-01T12:33:31+00:00']]
+- MMSI 367656250: candidate release window ['2021-10-02T00:19:52+00:00', '2021-10-02T00:49:52+00:00'], AIS gaps: [['2021-10-02T02:16:10+00:00', '2021-10-02T03:00:10+00:00'], ['2021-10-02T11:42:51+00:00', '2021-10-02T13:41:14+00:00'], ['2021-10-02T16:06:48+00:00', '2021-10-02T17:00:17+00:00']]
+- MMSI 367657060: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:52+00:00', '2021-10-01T12:31:51+00:00']]
+- MMSI 367660860: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00']
+- MMSI 367661090: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:17:50+00:00', '2021-10-01T06:08:24+00:00'], ['2021-10-01T06:08:24+00:00', '2021-10-01T07:13:20+00:00'], ['2021-10-01T07:13:20+00:00', '2021-10-01T21:25:29+00:00'], ['2021-10-02T01:01:29+00:00', '2021-10-02T02:02:25+00:00'], ['2021-10-02T02:17:25+00:00', '2021-10-02T07:06:29+00:00']]
+- MMSI 367661930: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:26:04+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:13+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T14:22:04+00:00', '2021-10-01T15:00:14+00:00'], ['2021-10-01T16:23:54+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-01T17:22:24+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T00:23:11+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T02:11:23+00:00', '2021-10-02T03:00:03+00:00'], ['2021-10-02T13:06:03+00:00', '2021-10-02T14:00:07+00:00'], ['2021-10-02T16:07:18+00:00', '2021-10-02T17:00:06+00:00']]
+- MMSI 367663980: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00'], AIS gaps: [['2021-10-02T03:04:42+00:00', '2021-10-02T04:00:12+00:00']]
+- MMSI 367666020: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-01T14:20:54+00:00', '2021-10-01T15:00:24+00:00'], ['2021-10-01T19:45:26+00:00', '2021-10-01T20:25:54+00:00']]
+- MMSI 367666080: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00']
+- MMSI 367669070: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:04+00:00', '2021-10-01T12:33:04+00:00']]
+- MMSI 367669230: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:33+00:00', '2021-10-01T12:51:34+00:00'], ['2021-10-02T02:48:32+00:00', '2021-10-02T03:18:35+00:00']]
+- MMSI 367670040: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00']
+- MMSI 367672140: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:19+00:00', '2021-10-01T04:00:00+00:00'], ['2021-10-01T04:07:00+00:00', '2021-10-01T05:00:01+00:00'], ['2021-10-01T05:02:00+00:00', '2021-10-01T06:00:02+00:00'], ['2021-10-01T07:28:22+00:00', '2021-10-01T08:00:00+00:00'], ['2021-10-01T08:03:00+00:00', '2021-10-01T08:43:30+00:00'], ['2021-10-01T10:46:29+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T14:44:00+00:00'], ['2021-10-02T00:23:21+00:00', '2021-10-02T01:00:09+00:00'], ['2021-10-02T01:00:09+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:18:20+00:00', '2021-10-02T03:00:19+00:00'], ['2021-10-02T03:14:49+00:00', '2021-10-02T04:00:10+00:00'], ['2021-10-02T16:04:51+00:00', '2021-10-02T17:00:21+00:00'], ['2021-10-03T00:06:21+00:00', '2021-10-03T01:00:10+00:00']]
+- MMSI 367676540: candidate release window ['2021-10-02T00:49:52+00:00', '2021-10-02T01:19:52+00:00'], AIS gaps: [['2021-10-02T03:39:18+00:00', '2021-10-02T17:31:13+00:00']]
+- MMSI 367681720: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00'], AIS gaps: [['2021-10-02T00:00:06+00:00', '2021-10-02T23:51:18+00:00']]
+- MMSI 367682780: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 367682910: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:50:57+00:00', '2021-10-01T10:02:57+00:00'], ['2021-10-01T10:14:56+00:00', '2021-10-01T12:35:58+00:00'], ['2021-10-02T13:53:57+00:00', '2021-10-02T14:26:57+00:00'], ['2021-10-02T21:02:57+00:00', '2021-10-02T21:41:56+00:00']]
+- MMSI 367688000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:59+00:00', '2021-10-01T12:33:55+00:00']]
+- MMSI 367691110: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:52+00:00', '2021-10-01T12:32:52+00:00']]
+- MMSI 367692520: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:29+00:00', '2021-10-01T12:33:28+00:00']]
+- MMSI 367693690: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:25+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T17:02:25+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-02T02:09:36+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T03:05:05+00:00', '2021-10-02T04:00:06+00:00'], ['2021-10-02T14:24:16+00:00', '2021-10-02T15:00:06+00:00'], ['2021-10-02T15:21:06+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:05:45+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:15:55+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 367697580: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:34+00:00', '2021-10-01T12:31:34+00:00'], ['2021-10-02T14:24:35+00:00', '2021-10-02T15:00:06+00:00']]
+- MMSI 367702980: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:45+00:00', '2021-10-01T12:30:48+00:00']]
+- MMSI 367704790: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00'], AIS gaps: [['2021-10-02T02:37:39+00:00', '2021-10-02T18:10:29+00:00']]
+- MMSI 367705180: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:49+00:00', '2021-10-01T12:32:50+00:00'], ['2021-10-01T14:08:49+00:00', '2021-10-01T15:02:49+00:00']]
+- MMSI 367709320: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:18+00:00', '2021-10-01T12:34:18+00:00']]
+- MMSI 367711690: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:52:59+00:00', '2021-10-01T06:41:01+00:00'], ['2021-10-01T06:47:00+00:00', '2021-10-01T07:34:59+00:00'], ['2021-10-01T10:16:59+00:00', '2021-10-01T12:32:01+00:00'], ['2021-10-01T12:50:00+00:00', '2021-10-01T13:28:59+00:00'], ['2021-10-01T15:20:00+00:00', '2021-10-01T16:02:00+00:00'], ['2021-10-01T16:20:01+00:00', '2021-10-01T17:13:59+00:00'], ['2021-10-02T01:58:59+00:00', '2021-10-02T02:43:59+00:00'], ['2021-10-02T04:22:59+00:00', '2021-10-02T04:55:59+00:00'], ['2021-10-02T08:55:59+00:00', '2021-10-02T09:31:59+00:00'], ['2021-10-02T11:13:59+00:00', '2021-10-02T11:46:59+00:00'], ['2021-10-02T13:20:01+00:00', '2021-10-02T14:11:00+00:00'], ['2021-10-02T14:14:00+00:00', '2021-10-02T15:23:04+00:00'], ['2021-10-02T15:53:02+00:00', '2021-10-02T17:02:00+00:00'], ['2021-10-02T17:02:00+00:00', '2021-10-02T17:43:59+00:00'], ['2021-10-02T23:00:55+00:00', '2021-10-02T23:42:55+00:00']]
+- MMSI 367717020: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:17+00:00', '2021-10-01T12:37:17+00:00'], ['2021-10-01T19:25:16+00:00', '2021-10-01T19:58:17+00:00']]
+- MMSI 367719100: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:49+00:00', '2021-10-01T03:00:05+00:00'], ['2021-10-01T03:21:46+00:00', '2021-10-01T04:00:07+00:00'], ['2021-10-01T10:16:50+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-01T14:20:56+00:00', '2021-10-01T14:55:29+00:00'], ['2021-10-02T00:22:40+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:07:56+00:00', '2021-10-02T03:00:05+00:00'], ['2021-10-02T13:05:49+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T14:23:47+00:00', '2021-10-02T15:00:06+00:00'], ['2021-10-02T15:21:15+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:05:45+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:00:15+00:00']]
+- MMSI 367719640: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:46:03+00:00', '2021-10-01T22:58:29+00:00'], ['2021-10-02T01:01:10+00:00', '2021-10-02T02:00:00+00:00']]
+- MMSI 367724740: candidate release window ['2021-10-01T21:19:52+00:00', '2021-10-01T21:49:52+00:00'], AIS gaps: [['2021-10-02T00:23:21+00:00', '2021-10-02T01:00:01+00:00'], ['2021-10-02T01:01:11+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:00:01+00:00', '2021-10-02T03:00:03+00:00'], ['2021-10-02T03:03:21+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T04:50:27+00:00', '2021-10-02T06:28:11+00:00'], ['2021-10-02T06:28:11+00:00', '2021-10-02T07:06:01+00:00'], ['2021-10-02T07:13:19+00:00', '2021-10-02T08:04:07+00:00'], ['2021-10-02T08:16:01+00:00', '2021-10-02T09:08:32+00:00'], ['2021-10-02T09:20:21+00:00', '2021-10-02T09:54:21+00:00'], ['2021-10-02T09:54:21+00:00', '2021-10-02T16:34:43+00:00']]
+- MMSI 367727960: candidate release window ['2021-10-02T15:49:52+00:00', '2021-10-02T16:19:52+00:00'], AIS gaps: [['2021-10-02T16:26:42+00:00', '2021-10-02T17:19:38+00:00']]
+- MMSI 367732480: candidate release window ['2021-10-01T09:49:52+00:00', '2021-10-01T10:19:52+00:00'], AIS gaps: [['2021-10-01T10:10:28+00:00', '2021-10-01T13:01:27+00:00'], ['2021-10-01T13:07:27+00:00', '2021-10-01T16:16:30+00:00'], ['2021-10-01T16:22:27+00:00', '2021-10-01T17:19:28+00:00'], ['2021-10-01T18:43:28+00:00', '2021-10-01T19:34:27+00:00'], ['2021-10-01T23:26:28+00:00', '2021-10-01T23:59:28+00:00'], ['2021-10-02T01:23:27+00:00', '2021-10-02T03:23:27+00:00'], ['2021-10-02T03:23:27+00:00', '2021-10-02T08:59:32+00:00'], ['2021-10-02T08:59:32+00:00', '2021-10-02T11:26:29+00:00'], ['2021-10-02T11:26:29+00:00', '2021-10-02T17:56:27+00:00'], ['2021-10-02T18:35:27+00:00', '2021-10-02T19:41:27+00:00'], ['2021-10-02T19:41:27+00:00', '2021-10-02T20:50:28+00:00'], ['2021-10-02T20:50:28+00:00', '2021-10-02T21:35:27+00:00'], ['2021-10-02T22:56:28+00:00', '2021-10-03T00:32:30+00:00']]
+- MMSI 367733880: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:03+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-02T13:05:33+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T15:06:03+00:00', '2021-10-02T16:00:03+00:00']]
+- MMSI 367743280: candidate release window ['2021-10-01T08:19:52+00:00', '2021-10-01T08:49:52+00:00'], AIS gaps: [['2021-10-01T08:31:53+00:00', '2021-10-01T09:04:52+00:00']]
+- MMSI 367744470: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:29+00:00', '2021-10-01T03:00:19+00:00'], ['2021-10-01T03:05:10+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T05:02:00+00:00', '2021-10-01T05:47:49+00:00'], ['2021-10-01T06:08:10+00:00', '2021-10-01T06:48:10+00:00'], ['2021-10-01T09:27:09+00:00', '2021-10-01T10:00:09+00:00'], ['2021-10-01T10:46:30+00:00', '2021-10-01T11:17:59+00:00'], ['2021-10-01T11:52:20+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T14:08:00+00:00', '2021-10-01T14:44:00+00:00'], ['2021-10-02T00:27:00+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:00:00+00:00', '2021-10-02T02:00:01+00:00']]
+- MMSI 367751940: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:42:31+00:00', '2021-10-01T07:15:30+00:00'], ['2021-10-01T10:12:31+00:00', '2021-10-01T12:42:32+00:00'], ['2021-10-02T08:42:29+00:00', '2021-10-02T09:12:30+00:00'], ['2021-10-02T15:42:30+00:00', '2021-10-02T16:27:31+00:00']]
+- MMSI 367753570: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:02+00:00', '2021-10-01T12:33:02+00:00']]
+- MMSI 367755610: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T02:49:27+00:00', '2021-10-01T03:43:27+00:00'], ['2021-10-01T03:43:27+00:00', '2021-10-01T07:25:28+00:00'], ['2021-10-01T08:49:27+00:00', '2021-10-01T09:22:29+00:00'], ['2021-10-01T09:22:29+00:00', '2021-10-01T10:13:27+00:00'], ['2021-10-01T10:13:27+00:00', '2021-10-01T12:55:27+00:00'], ['2021-10-01T14:07:28+00:00', '2021-10-01T14:40:27+00:00'], ['2021-10-01T15:34:27+00:00', '2021-10-01T17:16:27+00:00'], ['2021-10-01T17:16:27+00:00', '2021-10-01T17:49:28+00:00'], ['2021-10-01T18:04:29+00:00', '2021-10-01T18:37:29+00:00'], ['2021-10-01T18:52:29+00:00', '2021-10-01T22:10:27+00:00'], ['2021-10-01T22:10:27+00:00', '2021-10-01T22:46:30+00:00'], ['2021-10-01T22:46:30+00:00', '2021-10-02T00:07:27+00:00'], ['2021-10-02T02:46:28+00:00', '2021-10-02T05:19:27+00:00'], ['2021-10-02T05:19:27+00:00', '2021-10-02T06:46:28+00:00'], ['2021-10-02T08:28:29+00:00', '2021-10-02T09:34:29+00:00'], ['2021-10-02T09:58:27+00:00', '2021-10-02T10:55:28+00:00'], ['2021-10-02T10:55:28+00:00', '2021-10-02T13:25:27+00:00'], ['2021-10-02T13:25:27+00:00', '2021-10-02T15:37:28+00:00'], ['2021-10-02T19:40:28+00:00', '2021-10-02T20:52:29+00:00'], ['2021-10-02T21:52:27+00:00', '2021-10-02T23:19:28+00:00'], ['2021-10-02T23:19:28+00:00', '2021-10-03T00:04:28+00:00'], ['2021-10-03T00:55:27+00:00', '2021-10-03T01:31:27+00:00']]
+- MMSI 367758240: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T13:14:59+00:00', '2021-10-01T14:00:10+00:00'], ['2021-10-01T14:00:10+00:00', '2021-10-01T15:00:00+00:00']]
+- MMSI 367763560: candidate release window ['2021-10-01T21:49:52+00:00', '2021-10-01T22:19:52+00:00']
+- MMSI 367765860: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:17:39+00:00', '2021-10-01T09:00:09+00:00'], ['2021-10-01T09:00:09+00:00', '2021-10-01T10:00:09+00:00'], ['2021-10-01T10:16:39+00:00', '2021-10-01T14:01:39+00:00'], ['2021-10-01T14:01:39+00:00', '2021-10-01T14:44:09+00:00'], ['2021-10-01T14:50:09+00:00', '2021-10-01T15:24:29+00:00']]
+- MMSI 367767350: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:03+00:00'], ['2021-10-02T20:57:01+00:00', '2021-10-02T21:33:00+00:00']]
+- MMSI 367769740: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00']
+- MMSI 367770690: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T01:55:19+00:00', '2021-10-01T02:58:18+00:00'], ['2021-10-01T02:58:18+00:00', '2021-10-01T13:37:21+00:00'], ['2021-10-01T14:16:19+00:00', '2021-10-01T15:22:18+00:00'], ['2021-10-01T15:22:18+00:00', '2021-10-01T16:25:18+00:00'], ['2021-10-01T16:25:18+00:00', '2021-10-01T18:16:18+00:00'], ['2021-10-01T18:16:18+00:00', '2021-10-01T19:10:20+00:00'], ['2021-10-01T19:10:20+00:00', '2021-10-01T21:34:19+00:00'], ['2021-10-01T21:34:19+00:00', '2021-10-01T23:03:19+00:00'], ['2021-10-01T23:03:19+00:00', '2021-10-01T23:42:21+00:00'], ['2021-10-01T23:42:21+00:00', '2021-10-02T00:30:18+00:00'], ['2021-10-02T01:46:19+00:00', '2021-10-02T08:07:21+00:00'], ['2021-10-02T08:25:20+00:00', '2021-10-02T17:13:19+00:00'], ['2021-10-02T17:31:18+00:00', '2021-10-02T18:55:19+00:00'], ['2021-10-02T18:55:19+00:00', '2021-10-02T21:50:19+00:00'], ['2021-10-02T21:50:19+00:00', '2021-10-03T00:41:19+00:00'], ['2021-10-03T00:58:49+00:00', '2021-10-03T01:34:49+00:00']]
+- MMSI 367776050: candidate release window ['2021-10-01T13:19:52+00:00', '2021-10-01T13:49:52+00:00'], AIS gaps: [['2021-10-01T14:20:44+00:00', '2021-10-01T15:00:03+00:00'], ['2021-10-01T16:14:15+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-01T17:02:44+00:00', '2021-10-01T18:00:05+00:00'], ['2021-10-01T22:19:24+00:00', '2021-10-01T23:07:04+00:00']]
+- MMSI 367778930: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:25+00:00', '2021-10-01T12:31:25+00:00']]
+- MMSI 367790860: candidate release window ['2021-10-02T17:49:52+00:00', '2021-10-02T18:19:52+00:00']
+- MMSI 367791180: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:44+00:00', '2021-10-01T12:44:48+00:00']]
+- MMSI 367791650: candidate release window ['2021-10-01T18:19:52+00:00', '2021-10-01T18:49:52+00:00']
+- MMSI 367791820: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:59:25+00:00', '2021-10-01T12:38:25+00:00'], ['2021-10-01T19:30:56+00:00', '2021-10-01T20:03:59+00:00']]
+- MMSI 367796460: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T03:08:49+00:00', '2021-10-01T05:03:21+00:00']]
+- MMSI 368000890: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-02T00:59:59+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:01:03+00:00', '2021-10-02T03:00:05+00:00']]
+- MMSI 368006740: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:11:44+00:00', '2021-10-01T04:02:46+00:00'], ['2021-10-01T10:11:44+00:00', '2021-10-01T12:32:45+00:00']]
+- MMSI 368008180: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:15+00:00', '2021-10-01T12:32:16+00:00']]
+- MMSI 368010330: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:45+00:00', '2021-10-01T03:00:02+00:00'], ['2021-10-01T03:02:09+00:00', '2021-10-01T04:00:07+00:00'], ['2021-10-01T04:15:07+00:00', '2021-10-01T05:00:09+00:00'], ['2021-10-01T10:12:10+00:00', '2021-10-01T12:33:12+00:00'], ['2021-10-02T00:00:01+00:00', '2021-10-02T01:00:08+00:00'], ['2021-10-02T01:00:08+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T02:10:37+00:00', '2021-10-02T03:00:27+00:00']]
+- MMSI 368011010: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:13+00:00', '2021-10-01T12:33:14+00:00'], ['2021-10-01T17:27:14+00:00', '2021-10-01T18:00:13+00:00']]
+- MMSI 368011930: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T01:57:14+00:00', '2021-10-01T02:57:14+00:00'], ['2021-10-01T02:57:14+00:00', '2021-10-01T03:51:15+00:00'], ['2021-10-01T03:51:15+00:00', '2021-10-01T04:57:14+00:00'], ['2021-10-01T04:57:14+00:00', '2021-10-01T07:48:14+00:00'], ['2021-10-01T07:48:14+00:00', '2021-10-01T09:42:14+00:00'], ['2021-10-01T10:15:14+00:00', '2021-10-01T12:33:15+00:00'], ['2021-10-01T14:57:15+00:00', '2021-10-01T16:51:15+00:00'], ['2021-10-02T01:51:16+00:00', '2021-10-02T02:33:15+00:00'], ['2021-10-02T02:33:15+00:00', '2021-10-02T03:27:14+00:00'], ['2021-10-02T04:18:14+00:00', '2021-10-02T05:30:14+00:00'], ['2021-10-02T05:39:16+00:00', '2021-10-02T06:18:14+00:00'], ['2021-10-02T06:18:14+00:00', '2021-10-02T07:27:16+00:00'], ['2021-10-02T16:51:17+00:00', '2021-10-02T17:51:14+00:00'], ['2021-10-02T21:45:14+00:00', '2021-10-02T23:33:14+00:00']]
+- MMSI 368014440: candidate release window ['2021-10-01T06:19:52+00:00', '2021-10-01T06:49:52+00:00'], AIS gaps: [['2021-10-01T06:23:54+00:00', '2021-10-01T16:45:32+00:00'], ['2021-10-01T23:52:02+00:00', '2021-10-02T13:36:34+00:00'], ['2021-10-02T17:14:43+00:00', '2021-10-02T18:00:03+00:00']]
+- MMSI 368021110: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:15:09+00:00', '2021-10-01T04:00:10+00:00'], ['2021-10-01T10:15:39+00:00', '2021-10-01T12:33:44+00:00']]
+- MMSI 368024590: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:37:11+00:00', '2021-10-01T12:33:11+00:00']]
+- MMSI 368024740: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:13:09+00:00', '2021-10-01T03:00:12+00:00'], ['2021-10-01T03:03:01+00:00', '2021-10-01T04:00:04+00:00'], ['2021-10-01T04:17:44+00:00', '2021-10-01T05:00:06+00:00'], ['2021-10-01T07:23:54+00:00', '2021-10-01T07:58:33+00:00'], ['2021-10-01T10:38:40+00:00', '2021-10-01T11:39:30+00:00'], ['2021-10-01T11:39:30+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-01T14:08:15+00:00', '2021-10-01T14:48:50+00:00'], ['2021-10-01T17:27:01+00:00', '2021-10-01T18:00:01+00:00'], ['2021-10-02T00:26:48+00:00', '2021-10-02T00:59:59+00:00'], ['2021-10-02T01:01:01+00:00', '2021-10-02T02:00:02+00:00'], ['2021-10-02T02:11:29+00:00', '2021-10-02T03:00:09+00:00'], ['2021-10-02T03:04:17+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T13:10:00+00:00', '2021-10-02T14:00:01+00:00'], ['2021-10-02T15:05:15+00:00', '2021-10-02T16:00:04+00:00'], ['2021-10-02T16:00:04+00:00', '2021-10-02T17:00:02+00:00'], ['2021-10-02T17:09:26+00:00', '2021-10-02T18:00:05+00:00'], ['2021-10-03T00:16:14+00:00', '2021-10-03T01:00:06+00:00']]
+- MMSI 368027890: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T15:55:42+00:00', '2021-10-01T19:36:41+00:00'], ['2021-10-01T22:33:36+00:00', '2021-10-02T19:26:03+00:00']]
+- MMSI 368031490: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:09+00:00'], ['2021-10-02T15:58:11+00:00', '2021-10-02T18:01:12+00:00']]
+- MMSI 368032550: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00'], AIS gaps: [['2021-10-01T19:07:09+00:00', '2021-10-01T20:40:46+00:00'], ['2021-10-01T21:05:18+00:00', '2021-10-02T00:22:43+00:00'], ['2021-10-02T00:22:43+00:00', '2021-10-02T00:58:43+00:00'], ['2021-10-02T00:58:43+00:00', '2021-10-02T02:11:09+00:00'], ['2021-10-02T04:38:40+00:00', '2021-10-02T05:48:39+00:00'], ['2021-10-02T06:15:12+00:00', '2021-10-02T06:54:14+00:00'], ['2021-10-02T07:30:16+00:00', '2021-10-02T19:16:12+00:00'], ['2021-10-02T22:48:38+00:00', '2021-10-03T01:29:29+00:00']]
+- MMSI 368032910: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:36+00:00', '2021-10-01T12:33:36+00:00']]
+- MMSI 368036440: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T03:34:27+00:00', '2021-10-01T04:36:04+00:00'], ['2021-10-01T04:36:04+00:00', '2021-10-01T05:28:02+00:00'], ['2021-10-01T10:01:53+00:00', '2021-10-01T12:55:25+00:00'], ['2021-10-01T16:42:01+00:00', '2021-10-01T17:13:06+00:00'], ['2021-10-01T23:07:26+00:00', '2021-10-01T23:37:27+00:00'], ['2021-10-02T13:18:32+00:00', '2021-10-02T13:52:01+00:00'], ['2021-10-02T22:03:32+00:00', '2021-10-02T22:47:03+00:00'], ['2021-10-02T23:10:01+00:00', '2021-10-02T23:41:00+00:00'], ['2021-10-02T23:41:00+00:00', '2021-10-03T00:17:01+00:00']]
+- MMSI 368037690: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:55+00:00', '2021-10-01T12:30:53+00:00']]
+- MMSI 368040680: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:06+00:00', '2021-10-01T12:35:05+00:00'], ['2021-10-01T18:56:05+00:00', '2021-10-01T19:32:06+00:00'], ['2021-10-02T16:08:07+00:00', '2021-10-02T17:02:07+00:00'], ['2021-10-02T17:08:06+00:00', '2021-10-02T19:21:34+00:00'], ['2021-10-02T20:48:34+00:00', '2021-10-02T21:51:07+00:00'], ['2021-10-02T21:51:07+00:00', '2021-10-02T23:56:26+00:00']]
+- MMSI 368047040: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:18+00:00', '2021-10-01T12:35:34+00:00']]
+- MMSI 368048380: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:33:59+00:00', '2021-10-01T12:31:58+00:00']]
+- MMSI 368051830: candidate release window ['2021-10-02T15:19:52+00:00', '2021-10-02T15:49:52+00:00']
+- MMSI 368059280: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00']
+- MMSI 368064650: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:21:50+00:00', '2021-10-01T03:00:11+00:00'], ['2021-10-01T03:16:21+00:00', '2021-10-01T04:00:10+00:00'], ['2021-10-01T05:02:21+00:00', '2021-10-01T05:56:29+00:00'], ['2021-10-01T09:05:00+00:00', '2021-10-01T09:36:40+00:00'], ['2021-10-01T10:46:30+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:26:50+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-01T14:01:10+00:00', '2021-10-01T14:48:50+00:00'], ['2021-10-02T00:23:11+00:00', '2021-10-02T01:00:11+00:00'], ['2021-10-02T01:02:41+00:00', '2021-10-02T02:00:11+00:00'], ['2021-10-02T02:16:41+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:14:21+00:00', '2021-10-02T04:00:10+00:00'], ['2021-10-03T00:00:09+00:00', '2021-10-03T01:00:08+00:00']]
+- MMSI 368066260: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:43+00:00', '2021-10-01T12:38:43+00:00'], ['2021-10-01T17:35:44+00:00', '2021-10-01T18:49:24+00:00'], ['2021-10-01T19:10:25+00:00', '2021-10-01T23:00:18+00:00'], ['2021-10-02T00:27:51+00:00', '2021-10-02T00:58:54+00:00'], ['2021-10-02T02:08:59+00:00', '2021-10-02T03:12:01+00:00']]
+- MMSI 368067370: candidate release window ['2021-10-01T12:49:52+00:00', '2021-10-01T13:19:52+00:00'], AIS gaps: [['2021-10-01T16:41:39+00:00', '2021-10-02T20:35:25+00:00'], ['2021-10-02T21:15:26+00:00', '2021-10-02T22:06:13+00:00'], ['2021-10-02T22:44:13+00:00', '2021-10-02T23:47:42+00:00']]
+- MMSI 368071660: candidate release window ['2021-10-02T14:19:52+00:00', '2021-10-02T14:49:52+00:00'], AIS gaps: [['2021-10-02T14:24:36+00:00', '2021-10-02T15:00:36+00:00'], ['2021-10-02T16:09:46+00:00', '2021-10-02T17:00:11+00:00'], ['2021-10-02T17:35:43+00:00', '2021-10-02T20:29:36+00:00'], ['2021-10-02T20:29:36+00:00', '2021-10-02T21:53:46+00:00'], ['2021-10-02T21:53:46+00:00', '2021-10-02T23:30:49+00:00'], ['2021-10-02T23:59:41+00:00', '2021-10-03T01:00:13+00:00']]
+- MMSI 368073090: candidate release window ['2021-10-01T14:19:52+00:00', '2021-10-01T14:49:52+00:00'], AIS gaps: [['2021-10-02T01:01:12+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T03:19:12+00:00', '2021-10-02T04:05:25+00:00']]
+- MMSI 368073410: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:31:24+00:00']]
+- MMSI 368073680: candidate release window ['2021-10-01T16:19:52+00:00', '2021-10-01T16:49:52+00:00'], AIS gaps: [['2021-10-01T16:16:29+00:00', '2021-10-01T16:52:29+00:00'], ['2021-10-01T19:09:25+00:00', '2021-10-01T19:42:25+00:00'], ['2021-10-01T19:42:25+00:00', '2021-10-01T20:42:26+00:00'], ['2021-10-01T21:06:26+00:00', '2021-10-01T22:00:28+00:00'], ['2021-10-01T22:18:27+00:00', '2021-10-02T00:15:26+00:00'], ['2021-10-02T00:15:26+00:00', '2021-10-02T17:56:47+00:00']]
+- MMSI 368074370: candidate release window ['2021-10-02T03:19:52+00:00', '2021-10-02T03:49:52+00:00']
+- MMSI 368076520: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:00+00:00', '2021-10-01T12:32:00+00:00'], ['2021-10-01T13:58:59+00:00', '2021-10-01T15:02:00+00:00']]
+- MMSI 368078070: candidate release window ['2021-10-01T10:19:52+00:00', '2021-10-01T10:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:50+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T16:35:21+00:00', '2021-10-01T20:15:19+00:00'], ['2021-10-01T20:15:19+00:00', '2021-10-02T02:24:05+00:00']]
+- MMSI 368084540: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:45+00:00', '2021-10-01T03:00:04+00:00'], ['2021-10-01T10:16:45+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-02T03:04:45+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:28:24+00:00', '2021-10-02T14:00:04+00:00'], ['2021-10-02T14:16:15+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T16:09:15+00:00', '2021-10-02T17:00:04+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:00:04+00:00'], ['2021-10-03T00:20:44+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 368085340: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:39+00:00', '2021-10-01T12:31:36+00:00']]
+- MMSI 368088820: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00']
+- MMSI 368089050: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:08:14+00:00', '2021-10-01T12:38:14+00:00'], ['2021-10-02T02:17:12+00:00', '2021-10-02T03:05:15+00:00']]
+- MMSI 368090330: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:15+00:00', '2021-10-01T12:58:15+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:15+00:00'], ['2021-10-02T17:18:44+00:00', '2021-10-02T18:01:15+00:00']]
+- MMSI 368090380: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:51+00:00', '2021-10-01T12:31:48+00:00']]
+- MMSI 368092130: candidate release window ['2021-10-01T07:19:52+00:00', '2021-10-01T07:49:52+00:00'], AIS gaps: [['2021-10-01T10:16:41+00:00', '2021-10-01T12:31:11+00:00'], ['2021-10-01T15:42:12+00:00', '2021-10-01T17:23:34+00:00'], ['2021-10-01T22:01:33+00:00', '2021-10-02T17:01:01+00:00']]
+- MMSI 368101520: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:34:25+00:00'], ['2021-10-02T16:04:24+00:00', '2021-10-02T17:01:23+00:00']]
+- MMSI 368104220: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:12+00:00', '2021-10-01T12:31:13+00:00']]
+- MMSI 368106450: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:11:19+00:00', '2021-10-01T12:35:21+00:00']]
+- MMSI 368106540: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:48+00:00', '2021-10-01T12:31:48+00:00']]
+- MMSI 368111810: candidate release window ['2021-10-01T15:19:52+00:00', '2021-10-01T15:49:52+00:00'], AIS gaps: [['2021-10-01T18:26:11+00:00', '2021-10-02T15:29:34+00:00']]
+- MMSI 368112360: candidate release window ['2021-10-01T23:19:52+00:00', '2021-10-01T23:49:52+00:00'], AIS gaps: [['2021-10-01T23:45:12+00:00', '2021-10-02T16:19:55+00:00'], ['2021-10-02T18:08:52+00:00', '2021-10-02T23:20:28+00:00']]
+- MMSI 368114150: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00']
+- MMSI 368117610: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:37+00:00', '2021-10-01T12:34:37+00:00']]
+- MMSI 368117820: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:48+00:00', '2021-10-01T12:31:49+00:00']]
+- MMSI 368117830: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T02:34:31+00:00', '2021-10-01T03:28:15+00:00'], ['2021-10-01T04:16:05+00:00', '2021-10-01T04:58:21+00:00'], ['2021-10-01T04:58:21+00:00', '2021-10-01T05:55:24+00:00'], ['2021-10-01T05:55:24+00:00', '2021-10-01T06:52:01+00:00'], ['2021-10-01T07:01:06+00:00', '2021-10-01T07:31:34+00:00'], ['2021-10-01T09:37:14+00:00', '2021-10-01T12:34:10+00:00'], ['2021-10-01T14:37:31+00:00', '2021-10-01T15:37:31+00:00'], ['2021-10-01T15:37:31+00:00', '2021-10-01T16:10:17+00:00'], ['2021-10-01T20:22:23+00:00', '2021-10-01T21:04:23+00:00'], ['2021-10-01T23:58:02+00:00', '2021-10-02T01:32:57+00:00'], ['2021-10-02T02:00:28+00:00', '2021-10-02T08:06:27+00:00'], ['2021-10-02T08:16:28+00:00', '2021-10-02T19:22:45+00:00']]
+- MMSI 368118630: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00'], AIS gaps: [['2021-10-03T00:18:21+00:00', '2021-10-03T01:01:24+00:00']]
+- MMSI 368119780: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00']
+- MMSI 368121180: candidate release window ['2021-10-01T05:19:52+00:00', '2021-10-01T05:49:52+00:00']
+- MMSI 368121980: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:16+00:00', '2021-10-01T12:31:16+00:00']]
+- MMSI 368125540: candidate release window ['2021-10-01T03:19:52+00:00', '2021-10-01T03:49:52+00:00'], AIS gaps: [['2021-10-01T04:24:02+00:00', '2021-10-01T23:08:13+00:00'], ['2021-10-02T01:18:51+00:00', '2021-10-02T04:06:30+00:00'], ['2021-10-02T05:09:38+00:00', '2021-10-02T15:17:00+00:00']]
+- MMSI 368126590: candidate release window ['2021-10-01T20:49:52+00:00', '2021-10-01T21:19:52+00:00'], AIS gaps: [['2021-10-01T21:32:34+00:00', '2021-10-01T22:20:35+00:00'], ['2021-10-01T22:35:36+00:00', '2021-10-01T23:47:36+00:00']]
+- MMSI 368129380: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:58:23+00:00', '2021-10-01T12:31:22+00:00']]
+- MMSI 368131680: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:21+00:00', '2021-10-01T02:44:21+00:00'], ['2021-10-01T04:05:20+00:00', '2021-10-01T04:38:21+00:00'], ['2021-10-01T04:38:21+00:00', '2021-10-01T05:29:20+00:00'], ['2021-10-01T05:29:20+00:00', '2021-10-01T06:05:20+00:00'], ['2021-10-01T08:50:21+00:00', '2021-10-01T09:38:21+00:00'], ['2021-10-01T10:08:21+00:00', '2021-10-01T13:08:21+00:00'], ['2021-10-01T14:32:23+00:00', '2021-10-01T15:02:26+00:00'], ['2021-10-01T16:47:22+00:00', '2021-10-01T17:17:23+00:00'], ['2021-10-01T18:32:21+00:00', '2021-10-01T19:26:21+00:00'], ['2021-10-01T19:41:22+00:00', '2021-10-01T20:23:21+00:00'], ['2021-10-01T20:41:21+00:00', '2021-10-01T21:23:21+00:00'], ['2021-10-01T21:38:21+00:00', '2021-10-01T23:32:21+00:00'], ['2021-10-01T23:32:21+00:00', '2021-10-02T00:08:23+00:00'], ['2021-10-02T00:08:23+00:00', '2021-10-02T00:41:21+00:00'], ['2021-10-02T01:26:23+00:00', '2021-10-02T02:41:23+00:00'], ['2021-10-02T03:32:22+00:00', '2021-10-02T04:11:22+00:00'], ['2021-10-02T07:20:22+00:00', '2021-10-02T08:50:23+00:00'], ['2021-10-02T12:20:23+00:00', '2021-10-02T13:11:22+00:00'], ['2021-10-02T14:08:23+00:00', '2021-10-02T14:41:22+00:00'], ['2021-10-02T14:41:22+00:00', '2021-10-02T15:17:23+00:00'], ['2021-10-02T15:17:23+00:00', '2021-10-02T15:50:22+00:00'], ['2021-10-02T17:17:23+00:00', '2021-10-02T17:56:23+00:00'], ['2021-10-02T18:32:23+00:00', '2021-10-02T19:08:24+00:00'], ['2021-10-02T21:20:23+00:00', '2021-10-02T22:08:23+00:00'], ['2021-10-02T22:08:23+00:00', '2021-10-02T22:44:23+00:00'], ['2021-10-02T23:08:24+00:00', '2021-10-02T23:47:22+00:00'], ['2021-10-02T23:59:24+00:00', '2021-10-03T00:35:24+00:00'], ['2021-10-03T00:35:24+00:00', '2021-10-03T01:11:23+00:00']]
+- MMSI 368136440: candidate release window ['2021-10-01T18:49:52+00:00', '2021-10-01T19:19:52+00:00'], AIS gaps: [['2021-10-02T00:00:18+00:00', '2021-10-02T01:00:16+00:00'], ['2021-10-02T01:08:17+00:00', '2021-10-02T02:00:16+00:00'], ['2021-10-02T02:11:19+00:00', '2021-10-02T07:13:17+00:00'], ['2021-10-02T07:13:17+00:00', '2021-10-02T08:17:17+00:00'], ['2021-10-02T08:17:17+00:00', '2021-10-02T12:01:46+00:00'], ['2021-10-02T16:14:19+00:00', '2021-10-02T21:58:19+00:00'], ['2021-10-02T22:09:48+00:00', '2021-10-02T23:51:18+00:00']]
+- MMSI 368136950: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:22:30+00:00', '2021-10-01T03:00:10+00:00'], ['2021-10-01T04:11:59+00:00', '2021-10-01T05:00:00+00:00'], ['2021-10-01T08:29:10+00:00', '2021-10-01T09:00:00+00:00'], ['2021-10-01T09:01:06+00:00', '2021-10-01T09:56:50+00:00'], ['2021-10-01T10:16:13+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T14:44:09+00:00'], ['2021-10-02T00:26:39+00:00', '2021-10-02T01:00:19+00:00'], ['2021-10-02T01:01:29+00:00', '2021-10-02T02:00:20+00:00'], ['2021-10-02T02:15:50+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:15:20+00:00', '2021-10-02T03:59:59+00:00'], ['2021-10-02T16:05:39+00:00', '2021-10-02T17:00:10+00:00'], ['2021-10-03T00:06:09+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 368139590: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:04+00:00', '2021-10-01T12:36:01+00:00'], ['2021-10-02T00:25:39+00:00', '2021-10-02T01:04:08+00:00'], ['2021-10-02T01:07:06+00:00', '2021-10-02T02:19:07+00:00'], ['2021-10-02T02:19:07+00:00', '2021-10-02T16:04:08+00:00'], ['2021-10-02T16:04:08+00:00', '2021-10-02T17:58:09+00:00'], ['2021-10-02T18:07:06+00:00', '2021-10-02T18:58:08+00:00'], ['2021-10-02T18:58:08+00:00', '2021-10-02T20:10:07+00:00'], ['2021-10-02T20:16:09+00:00', '2021-10-02T20:49:08+00:00'], ['2021-10-02T20:49:08+00:00', '2021-10-02T21:34:09+00:00'], ['2021-10-02T21:34:09+00:00', '2021-10-02T22:16:09+00:00'], ['2021-10-02T22:16:09+00:00', '2021-10-02T23:43:08+00:00']]
+- MMSI 368141710: candidate release window ['2021-10-01T17:49:52+00:00', '2021-10-01T18:19:52+00:00'], AIS gaps: [['2021-10-01T19:15:18+00:00', '2021-10-01T22:40:49+00:00']]
+- MMSI 368146890: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:34:22+00:00']]
+- MMSI 368148950: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:09+00:00', '2021-10-01T12:32:09+00:00']]
+- MMSI 368152670: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:56:11+00:00', '2021-10-01T04:02:08+00:00'], ['2021-10-01T10:15:08+00:00', '2021-10-01T12:32:39+00:00']]
+- MMSI 368153940: candidate release window ['2021-10-02T16:49:52+00:00', '2021-10-02T17:19:52+00:00']
+- MMSI 368154350: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:10:03+00:00', '2021-10-01T04:40:04+00:00'], ['2021-10-01T05:34:32+00:00', '2021-10-01T06:19:13+00:00'], ['2021-10-01T10:13:31+00:00', '2021-10-01T12:34:30+00:00'], ['2021-10-01T14:13:12+00:00', '2021-10-01T14:58:21+00:00'], ['2021-10-01T16:22:07+00:00', '2021-10-01T17:01:16+00:00'], ['2021-10-02T08:28:28+00:00', '2021-10-02T09:13:26+00:00'], ['2021-10-02T09:49:24+00:00', '2021-10-02T10:22:21+00:00'], ['2021-10-02T13:34:01+00:00', '2021-10-02T14:07:13+00:00'], ['2021-10-02T23:49:12+00:00', '2021-10-03T00:19:29+00:00']]
+- MMSI 368155570: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:23+00:00', '2021-10-01T12:33:25+00:00']]
+- MMSI 368158150: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:05+00:00', '2021-10-01T12:33:06+00:00'], ['2021-10-02T18:52:33+00:00', '2021-10-02T23:06:08+00:00']]
+- MMSI 368159190: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:23+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T06:08:03+00:00', '2021-10-01T06:48:11+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-02T02:16:33+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:19:23+00:00', '2021-10-02T04:00:11+00:00'], ['2021-10-02T13:05:41+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-03T00:00:00+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 368164530: candidate release window ['2021-10-01T06:49:52+00:00', '2021-10-01T07:19:52+00:00'], AIS gaps: [['2021-10-01T07:34:30+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T13:56:04+00:00', '2021-10-01T20:38:49+00:00'], ['2021-10-01T21:24:00+00:00', '2021-10-02T01:10:02+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:01:03+00:00', '2021-10-02T08:04:07+00:00'], ['2021-10-02T11:00:00+00:00', '2021-10-02T20:02:12+00:00']]
+- MMSI 368164540: candidate release window ['2021-10-01T14:49:52+00:00', '2021-10-01T15:19:52+00:00'], AIS gaps: [['2021-10-01T16:13:38+00:00', '2021-10-01T17:00:08+00:00'], ['2021-10-01T21:49:18+00:00', '2021-10-01T22:19:24+00:00']]
+- MMSI 368165770: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:10:54+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:15+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-01T14:21:55+00:00', '2021-10-01T15:00:00+00:00'], ['2021-10-02T01:29:21+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:00:06+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:04:30+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:05:53+00:00', '2021-10-02T14:00:14+00:00'], ['2021-10-02T15:16:03+00:00', '2021-10-02T16:00:04+00:00']]
+- MMSI 368171260: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:16:48+00:00', '2021-10-01T09:00:09+00:00'], ['2021-10-01T09:00:09+00:00', '2021-10-01T10:00:36+00:00'], ['2021-10-01T10:15:41+00:00', '2021-10-01T12:34:39+00:00']]
+- MMSI 368171390: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:21+00:00', '2021-10-01T02:59:01+00:00'], ['2021-10-01T03:02:00+00:00', '2021-10-01T04:00:00+00:00'], ['2021-10-01T04:12:10+00:00', '2021-10-01T05:00:01+00:00'], ['2021-10-01T05:02:21+00:00', '2021-10-01T06:00:02+00:00'], ['2021-10-01T09:00:40+00:00', '2021-10-01T09:36:41+00:00'], ['2021-10-01T10:01:10+00:00', '2021-10-01T10:37:11+00:00'], ['2021-10-01T10:46:29+00:00', '2021-10-01T11:39:30+00:00'], ['2021-10-01T14:00:00+00:00', '2021-10-01T14:44:01+00:00'], ['2021-10-02T01:08:20+00:00', '2021-10-02T02:00:01+00:00'], ['2021-10-02T02:09:10+00:00', '2021-10-02T03:00:01+00:00'], ['2021-10-02T03:19:21+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-03T00:00:07+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 368172870: candidate release window ['2021-10-02T18:19:52+00:00', '2021-10-02T18:49:52+00:00']
+- MMSI 368174350: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:05:53+00:00', '2021-10-01T12:33:00+00:00']]
+- MMSI 368180040: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:59:53+00:00', '2021-10-01T04:02:25+00:00'], ['2021-10-01T10:14:18+00:00', '2021-10-01T12:35:28+00:00'], ['2021-10-02T02:02:42+00:00', '2021-10-02T02:38:44+00:00'], ['2021-10-02T15:37:56+00:00', '2021-10-02T16:10:47+00:00']]
+- MMSI 368180390: candidate release window ['2021-10-01T17:19:52+00:00', '2021-10-01T17:49:52+00:00']
+- MMSI 368190590: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:17+00:00', '2021-10-01T12:34:23+00:00'], ['2021-10-02T16:07:25+00:00', '2021-10-02T17:01:25+00:00']]
+- MMSI 368192980: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-02T00:27:08+00:00', '2021-10-02T01:00:18+00:00'], ['2021-10-02T01:00:18+00:00', '2021-10-02T06:32:19+00:00']]
+- MMSI 368200240: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T18:03:46+00:00', '2021-10-02T10:41:46+00:00'], ['2021-10-02T19:17:39+00:00', '2021-10-02T21:17:33+00:00']]
+- MMSI 368202310: candidate release window ['2021-10-01T22:19:52+00:00', '2021-10-01T22:49:52+00:00'], AIS gaps: [['2021-10-01T22:37:30+00:00', '2021-10-02T17:01:47+00:00'], ['2021-10-02T17:14:55+00:00', '2021-10-02T18:04:12+00:00']]
+- MMSI 368204860: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T03:02:10+00:00', '2021-10-01T04:05:08+00:00'], ['2021-10-01T08:08:09+00:00', '2021-10-01T08:45:10+00:00'], ['2021-10-01T10:11:09+00:00', '2021-10-01T12:32:10+00:00']]
+- MMSI 368208010: candidate release window ['2021-10-01T19:19:52+00:00', '2021-10-01T19:49:52+00:00']
+- MMSI 368208950: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:44+00:00', '2021-10-01T12:36:37+00:00']]
+- MMSI 368212610: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:14+00:00', '2021-10-01T12:31:15+00:00']]
+- MMSI 368214080: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:39+00:00', '2021-10-01T12:31:42+00:00']]
+- MMSI 368215830: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-01T14:05:38+00:00', '2021-10-01T15:20:38+00:00'], ['2021-10-01T15:20:38+00:00', '2021-10-02T00:11:39+00:00'], ['2021-10-02T00:32:38+00:00', '2021-10-02T08:29:38+00:00']]
+- MMSI 368215840: candidate release window ['2021-10-01T22:49:52+00:00', '2021-10-01T23:19:52+00:00']
+- MMSI 368216620: candidate release window ['2021-10-01T15:49:52+00:00', '2021-10-01T16:19:52+00:00']
+- MMSI 368850000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:31+00:00', '2021-10-01T12:33:32+00:00'], ['2021-10-02T03:03:32+00:00', '2021-10-02T04:00:32+00:00'], ['2021-10-02T13:03:33+00:00', '2021-10-02T14:00:34+00:00'], ['2021-10-02T17:15:34+00:00', '2021-10-02T18:00:34+00:00']]
+- MMSI 368948000: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-01T14:01:10+00:00', '2021-10-01T15:00:00+00:00'], ['2021-10-02T00:26:20+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T03:15:10+00:00', '2021-10-02T03:59:59+00:00'], ['2021-10-02T16:07:59+00:00', '2021-10-02T17:00:09+00:00'], ['2021-10-02T17:24:20+00:00', '2021-10-02T18:00:01+00:00'], ['2021-10-03T00:28:01+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 369322000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:28+00:00', '2021-10-01T12:32:27+00:00'], ['2021-10-01T14:02:00+00:00', '2021-10-01T15:01:33+00:00'], ['2021-10-02T00:23:11+00:00', '2021-10-02T00:59:59+00:00'], ['2021-10-02T00:59:59+00:00', '2021-10-02T01:59:59+00:00'], ['2021-10-02T02:24:00+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T04:22:50+00:00', '2021-10-02T06:28:10+00:00'], ['2021-10-02T06:28:10+00:00', '2021-10-02T07:05:39+00:00'], ['2021-10-02T07:13:19+00:00', '2021-10-02T08:29:30+00:00']]
+- MMSI 369725000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:09:34+00:00', '2021-10-01T12:36:39+00:00'], ['2021-10-02T01:01:16+00:00', '2021-10-02T02:00:05+00:00']]
+- MMSI 369970408: candidate release window ['2021-10-01T13:49:52+00:00', '2021-10-01T14:19:52+00:00'], AIS gaps: [['2021-10-01T14:08:01+00:00', '2021-10-01T15:00:00+00:00'], ['2021-10-01T15:07:37+00:00', '2021-10-01T16:00:00+00:00'], ['2021-10-01T16:13:55+00:00', '2021-10-01T17:00:06+00:00'], ['2021-10-01T17:02:10+00:00', '2021-10-01T19:52:50+00:00'], ['2021-10-01T20:16:00+00:00', '2021-10-01T20:52:55+00:00'], ['2021-10-01T21:12:43+00:00', '2021-10-01T22:19:24+00:00'], ['2021-10-01T22:19:24+00:00', '2021-10-01T23:07:04+00:00']]
+- MMSI 370892000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:24+00:00', '2021-10-01T12:33:24+00:00'], ['2021-10-02T16:09:24+00:00', '2021-10-02T17:00:24+00:00']]
+- MMSI 370930000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:24+00:00', '2021-10-01T03:00:04+00:00'], ['2021-10-01T03:01:14+00:00', '2021-10-01T04:00:05+00:00'], ['2021-10-01T10:16:24+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-01T14:22:05+00:00', '2021-10-01T15:00:05+00:00'], ['2021-10-01T16:13:55+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-01T17:02:24+00:00', '2021-10-01T18:00:05+00:00']]
+- MMSI 371274000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:04:29+00:00', '2021-10-01T08:01:35+00:00'], ['2021-10-01T10:16:33+00:00', '2021-10-01T12:31:37+00:00']]
+- MMSI 371713000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:47+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-01T14:08:19+00:00', '2021-10-01T15:00:08+00:00'], ['2021-10-01T18:26:48+00:00', '2021-10-01T19:16:19+00:00']]
+- MMSI 372914000: candidate release window ['2021-10-01T09:19:52+00:00', '2021-10-01T09:49:52+00:00'], AIS gaps: [['2021-10-01T09:00:00+00:00', '2021-10-01T10:00:01+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:30:50+00:00'], ['2021-10-01T13:11:12+00:00', '2021-10-01T14:00:00+00:00'], ['2021-10-01T22:54:22+00:00', '2021-10-01T23:39:02+00:00']]
+- MMSI 373069000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:59+00:00', '2021-10-01T12:30:58+00:00'], ['2021-10-02T13:10:06+00:00', '2021-10-02T14:01:03+00:00']]
+- MMSI 374136000: candidate release window ['2021-10-01T02:19:52+00:00', '2021-10-01T02:49:52+00:00'], AIS gaps: [['2021-10-01T10:17:02+00:00', '2021-10-01T12:32:00+00:00'], ['2021-10-02T00:26:30+00:00', '2021-10-02T00:59:59+00:00'], ['2021-10-02T01:07:59+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-02T02:19:39+00:00', '2021-10-02T06:32:20+00:00']]
+- MMSI 374158000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T08:06:02+00:00', '2021-10-01T09:00:00+00:00'], ['2021-10-01T10:15:00+00:00', '2021-10-01T12:42:01+00:00'], ['2021-10-02T06:27:03+00:00', '2021-10-02T08:09:00+00:00'], ['2021-10-02T10:15:01+00:00', '2021-10-02T12:15:00+00:00']]
+- MMSI 374527000: candidate release window ['2021-10-02T12:19:52+00:00', '2021-10-02T12:49:52+00:00'], AIS gaps: [['2021-10-02T13:05:54+00:00', '2021-10-02T14:00:05+00:00'], ['2021-10-02T14:23:34+00:00', '2021-10-02T15:00:01+00:00'], ['2021-10-02T15:21:46+00:00', '2021-10-02T16:01:59+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:02:00+00:00']]
+- MMSI 376404000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:05+00:00', '2021-10-01T12:33:03+00:00']]
+- MMSI 377769000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:04:23+00:00', '2021-10-01T12:39:01+00:00'], ['2021-10-01T18:34:12+00:00', '2021-10-01T19:16:19+00:00']]
+- MMSI 378113463: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:17:44+00:00', '2021-10-01T15:38:42+00:00'], ['2021-10-02T03:14:41+00:00', '2021-10-02T15:30:58+00:00']]
+- MMSI 414239000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:09+00:00', '2021-10-01T12:33:07+00:00'], ['2021-10-02T02:08:05+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T13:05:55+00:00', '2021-10-02T14:00:06+00:00'], ['2021-10-02T16:29:05+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:01:16+00:00', '2021-10-02T18:00:07+00:00']]
+- MMSI 414348000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:16:41+00:00', '2021-10-01T04:01:38+00:00'], ['2021-10-01T08:07:39+00:00', '2021-10-01T09:00:40+00:00'], ['2021-10-01T10:16:39+00:00', '2021-10-01T12:31:39+00:00'], ['2021-10-01T14:22:41+00:00', '2021-10-01T15:01:41+00:00'], ['2021-10-02T16:25:41+00:00', '2021-10-02T17:01:41+00:00']]
+- MMSI 414349000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:21+00:00', '2021-10-01T12:31:21+00:00'], ['2021-10-03T00:13:53+00:00', '2021-10-03T01:01:56+00:00']]
+- MMSI 414366000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:36+00:00', '2021-10-01T12:32:26+00:00'], ['2021-10-02T16:08:00+00:00', '2021-10-02T17:00:09+00:00'], ['2021-10-02T17:00:09+00:00', '2021-10-02T21:52:49+00:00']]
+- MMSI 431027000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:36+00:00', '2021-10-01T12:38:35+00:00']]
+- MMSI 431080000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:03+00:00', '2021-10-01T12:32:03+00:00']]
+- MMSI 431772000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:04+00:00', '2021-10-01T12:31:03+00:00'], ['2021-10-01T14:22:02+00:00', '2021-10-01T15:00:03+00:00'], ['2021-10-01T15:06:53+00:00', '2021-10-01T16:00:02+00:00'], ['2021-10-02T03:04:45+00:00', '2021-10-02T04:00:03+00:00'], ['2021-10-02T13:05:54+00:00', '2021-10-02T14:00:03+00:00'], ['2021-10-02T16:00:14+00:00', '2021-10-02T17:00:04+00:00']]
+- MMSI 441487000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:53+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-02T03:02:23+00:00', '2021-10-02T04:00:02+00:00'], ['2021-10-02T13:05:33+00:00', '2021-10-02T14:00:02+00:00'], ['2021-10-02T14:16:54+00:00', '2021-10-02T15:00:03+00:00'], ['2021-10-02T15:05:43+00:00', '2021-10-02T16:00:03+00:00']]
+- MMSI 477056400: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:21:00+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T08:03:00+00:00', '2021-10-01T09:03:01+00:00'], ['2021-10-01T10:15:04+00:00', '2021-10-01T12:32:59+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T15:03:06+00:00', '2021-10-02T16:00:12+00:00'], ['2021-10-02T23:57:08+00:00', '2021-10-03T01:00:13+00:00']]
+- MMSI 477096300: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:46+00:00', '2021-10-01T12:30:46+00:00'], ['2021-10-02T16:06:46+00:00', '2021-10-02T17:00:46+00:00']]
+- MMSI 477107200: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:15:52+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T09:00:41+00:00', '2021-10-01T10:00:02+00:00'], ['2021-10-01T10:17:03+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T15:06:52+00:00', '2021-10-01T16:00:02+00:00'], ['2021-10-02T00:24:02+00:00', '2021-10-02T01:00:03+00:00'], ['2021-10-02T02:17:01+00:00', '2021-10-02T03:00:02+00:00'], ['2021-10-02T03:04:43+00:00', '2021-10-02T04:00:01+00:00'], ['2021-10-02T13:12:33+00:00', '2021-10-02T14:00:01+00:00'], ['2021-10-02T18:06:53+00:00', '2021-10-02T18:56:02+00:00']]
+- MMSI 477110700: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:36+00:00', '2021-10-01T12:31:37+00:00'], ['2021-10-01T16:14:06+00:00', '2021-10-01T17:00:06+00:00'], ['2021-10-01T18:30:45+00:00', '2021-10-01T22:19:25+00:00']]
+- MMSI 477139200: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:24:57+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T10:16:05+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T14:20:07+00:00', '2021-10-01T15:00:06+00:00'], ['2021-10-02T01:02:27+00:00', '2021-10-02T02:00:07+00:00'], ['2021-10-02T02:00:07+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T15:21:37+00:00', '2021-10-02T16:00:07+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:00:05+00:00'], ['2021-10-03T00:16:16+00:00', '2021-10-03T01:00:07+00:00']]
+- MMSI 477189300: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:38+00:00', '2021-10-01T12:31:39+00:00'], ['2021-10-02T03:25:41+00:00', '2021-10-02T04:01:41+00:00']]
+- MMSI 477271300: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:36+00:00', '2021-10-01T12:32:36+00:00']]
+- MMSI 477293900: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:02:24+00:00', '2021-10-01T04:01:54+00:00'], ['2021-10-01T10:16:54+00:00', '2021-10-01T12:31:54+00:00']]
+- MMSI 477620700: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:59:31+00:00', '2021-10-01T06:02:30+00:00'], ['2021-10-01T10:14:30+00:00', '2021-10-01T10:46:30+00:00'], ['2021-10-01T10:46:30+00:00', '2021-10-01T12:32:30+00:00']]
+- MMSI 477634700: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:31:22+00:00']]
+- MMSI 477637600: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:35+00:00', '2021-10-01T04:00:04+00:00'], ['2021-10-01T10:16:24+00:00', '2021-10-01T12:30:54+00:00'], ['2021-10-01T17:26:24+00:00', '2021-10-01T18:00:05+00:00']]
+- MMSI 477654500: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:28+00:00', '2021-10-01T12:34:31+00:00'], ['2021-10-01T14:22:23+00:00', '2021-10-01T15:01:28+00:00']]
+- MMSI 477684600: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:28:51+00:00', '2021-10-01T08:00:09+00:00'], ['2021-10-01T08:02:30+00:00', '2021-10-01T09:00:00+00:00'], ['2021-10-01T10:16:31+00:00', '2021-10-01T12:31:31+00:00']]
+- MMSI 477686700: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:44+00:00', '2021-10-01T12:33:44+00:00']]
+- MMSI 477830800: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:13:43+00:00', '2021-10-01T03:00:03+00:00'], ['2021-10-01T03:04:33+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:04+00:00', '2021-10-01T12:30:52+00:00'], ['2021-10-01T14:21:54+00:00', '2021-10-01T15:00:02+00:00'], ['2021-10-01T17:02:23+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T03:04:34+00:00', '2021-10-02T04:00:04+00:00'], ['2021-10-02T13:05:44+00:00', '2021-10-02T14:00:04+00:00']]
+- MMSI 477845600: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:13:30+00:00', '2021-10-01T06:01:30+00:00'], ['2021-10-01T10:16:33+00:00', '2021-10-01T10:57:30+00:00'], ['2021-10-01T10:57:30+00:00', '2021-10-01T12:31:31+00:00']]
+- MMSI 477914200: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:18+00:00', '2021-10-01T12:32:16+00:00'], ['2021-10-02T00:23:19+00:00', '2021-10-02T01:02:21+00:00'], ['2021-10-02T01:08:19+00:00', '2021-10-02T02:02:24+00:00'], ['2021-10-02T16:29:27+00:00', '2021-10-02T17:02:25+00:00']]
+- MMSI 518100533: candidate release window ['2021-10-02T22:19:52+00:00', '2021-10-02T22:49:52+00:00']
+- MMSI 538001664: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:55+00:00', '2021-10-01T12:36:55+00:00'], ['2021-10-02T15:18:56+00:00', '2021-10-02T16:00:56+00:00'], ['2021-10-02T16:00:56+00:00', '2021-10-02T17:00:55+00:00'], ['2021-10-02T17:06:56+00:00', '2021-10-02T18:00:55+00:00']]
+- MMSI 538002953: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:12:30+00:00', '2021-10-01T12:33:38+00:00']]
+- MMSI 538002955: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:26+00:00', '2021-10-01T12:33:30+00:00'], ['2021-10-02T02:09:31+00:00', '2021-10-02T03:00:35+00:00'], ['2021-10-02T03:03:32+00:00', '2021-10-02T04:00:34+00:00'], ['2021-10-02T16:09:36+00:00', '2021-10-02T18:00:33+00:00']]
+- MMSI 538003817: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T04:30:08+00:00', '2021-10-01T05:00:09+00:00'], ['2021-10-01T06:05:59+00:00', '2021-10-01T07:00:08+00:00'], ['2021-10-01T09:06:58+00:00', '2021-10-01T10:00:08+00:00'], ['2021-10-01T10:33:59+00:00', '2021-10-01T11:36:39+00:00'], ['2021-10-01T13:17:08+00:00', '2021-10-01T14:00:09+00:00'], ['2021-10-02T01:00:09+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T02:10:28+00:00', '2021-10-02T03:00:09+00:00'], ['2021-10-02T16:06:57+00:00', '2021-10-02T17:00:08+00:00'], ['2021-10-02T17:25:18+00:00', '2021-10-02T18:00:09+00:00'], ['2021-10-03T00:05:57+00:00', '2021-10-03T01:00:17+00:00']]
+- MMSI 538004329: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:22+00:00', '2021-10-01T12:31:22+00:00']]
+- MMSI 538004784: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T06:05:20+00:00', '2021-10-01T07:02:21+00:00'], ['2021-10-01T10:14:21+00:00', '2021-10-01T11:52:21+00:00'], ['2021-10-01T11:52:21+00:00', '2021-10-01T12:32:21+00:00'], ['2021-10-02T01:01:29+00:00', '2021-10-02T02:01:38+00:00'], ['2021-10-02T17:28:39+00:00', '2021-10-02T18:01:35+00:00']]
+- MMSI 538005503: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T13:05:27+00:00', '2021-10-01T14:00:02+00:00'], ['2021-10-01T20:13:32+00:00', '2021-10-01T20:52:54+00:00'], ['2021-10-01T20:52:54+00:00', '2021-10-01T23:39:02+00:00']]
+- MMSI 538005592: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:46+00:00', '2021-10-01T03:00:08+00:00'], ['2021-10-01T10:16:17+00:00', '2021-10-01T12:30:48+00:00'], ['2021-10-02T00:00:08+00:00', '2021-10-02T01:00:08+00:00'], ['2021-10-02T01:02:27+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T02:11:38+00:00', '2021-10-02T03:00:08+00:00'], ['2021-10-02T14:24:17+00:00', '2021-10-02T15:00:07+00:00'], ['2021-10-02T15:21:17+00:00', '2021-10-02T16:00:08+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-03T00:28:01+00:00', '2021-10-03T01:00:02+00:00']]
+- MMSI 538005994: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:31:26+00:00', '2021-10-01T10:01:27+00:00'], ['2021-10-01T10:16:25+00:00', '2021-10-01T12:31:29+00:00'], ['2021-10-02T13:10:33+00:00', '2021-10-02T14:01:31+00:00'], ['2021-10-02T15:10:33+00:00', '2021-10-02T16:01:37+00:00']]
+- MMSI 538006207: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:57+00:00', '2021-10-01T03:00:07+00:00'], ['2021-10-01T10:16:56+00:00', '2021-10-01T12:30:46+00:00'], ['2021-10-01T14:20:06+00:00', '2021-10-01T15:00:07+00:00'], ['2021-10-02T01:10:37+00:00', '2021-10-02T02:00:16+00:00'], ['2021-10-02T02:07:16+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T16:04:46+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:00:06+00:00', '2021-10-02T18:00:06+00:00']]
+- MMSI 538007596: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:17+00:00', '2021-10-01T12:36:38+00:00'], ['2021-10-02T01:00:39+00:00', '2021-10-02T02:00:11+00:00'], ['2021-10-02T02:16:00+00:00', '2021-10-02T03:02:16+00:00'], ['2021-10-02T16:08:01+00:00', '2021-10-02T17:00:01+00:00'], ['2021-10-03T00:08:10+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 538007622: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T07:19:30+00:00', '2021-10-01T08:01:28+00:00'], ['2021-10-01T10:16:28+00:00', '2021-10-01T12:31:28+00:00']]
+- MMSI 538007692: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:25+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T03:04:45+00:00', '2021-10-01T04:00:05+00:00'], ['2021-10-01T10:16:16+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T14:20:35+00:00', '2021-10-01T15:00:06+00:00'], ['2021-10-01T16:14:04+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-01T17:02:26+00:00', '2021-10-01T18:00:04+00:00'], ['2021-10-02T01:01:05+00:00', '2021-10-02T02:00:05+00:00'], ['2021-10-02T02:07:05+00:00', '2021-10-02T03:00:05+00:00'], ['2021-10-02T13:05:54+00:00', '2021-10-02T14:00:06+00:00'], ['2021-10-02T14:24:26+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T15:21:55+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:06+00:00'], ['2021-10-02T17:00:06+00:00', '2021-10-02T18:00:05+00:00'], ['2021-10-03T00:16:15+00:00', '2021-10-03T01:00:05+00:00']]
+- MMSI 538009073: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:02:20+00:00', '2021-10-01T02:59:59+00:00'], ['2021-10-01T03:05:39+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T04:14:30+00:00', '2021-10-01T05:00:00+00:00'], ['2021-10-01T06:05:20+00:00', '2021-10-01T06:41:10+00:00'], ['2021-10-01T10:38:40+00:00', '2021-10-01T11:34:19+00:00'], ['2021-10-02T00:22:19+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:01:10+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T16:08:00+00:00', '2021-10-02T17:00:10+00:00'], ['2021-10-02T17:25:20+00:00', '2021-10-02T18:00:09+00:00'], ['2021-10-03T00:00:00+00:00', '2021-10-03T01:00:00+00:00']]
+- MMSI 538071492: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:21+00:00', '2021-10-01T12:32:20+00:00'], ['2021-10-02T00:23:19+00:00', '2021-10-02T01:02:22+00:00']]
+- MMSI 563022200: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:17:24+00:00', '2021-10-01T04:00:03+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-01T15:06:54+00:00', '2021-10-01T16:00:03+00:00'], ['2021-10-01T17:22:44+00:00', '2021-10-01T18:00:03+00:00'], ['2021-10-02T02:11:46+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T15:20:56+00:00', '2021-10-02T16:00:06+00:00'], ['2021-10-02T16:06:56+00:00', '2021-10-02T17:00:07+00:00'], ['2021-10-02T17:00:07+00:00', '2021-10-02T18:00:07+00:00'], ['2021-10-03T00:16:27+00:00', '2021-10-03T01:00:06+00:00']]
+- MMSI 563048400: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:33+00:00', '2021-10-01T12:30:55+00:00'], ['2021-10-01T14:20:55+00:00', '2021-10-01T15:00:05+00:00'], ['2021-10-01T16:14:05+00:00', '2021-10-01T17:00:04+00:00'], ['2021-10-01T17:02:24+00:00', '2021-10-01T20:25:55+00:00'], ['2021-10-01T20:46:34+00:00', '2021-10-01T22:19:24+00:00'], ['2021-10-01T22:19:24+00:00', '2021-10-01T23:07:04+00:00']]
+- MMSI 563052600: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:05+00:00', '2021-10-01T12:30:49+00:00']]
+- MMSI 563075900: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:21:40+00:00', '2021-10-01T03:00:10+00:00'], ['2021-10-01T03:20:00+00:00', '2021-10-01T04:00:19+00:00'], ['2021-10-01T04:18:10+00:00', '2021-10-01T05:00:10+00:00'], ['2021-10-01T05:02:19+00:00', '2021-10-01T06:00:02+00:00'], ['2021-10-01T06:07:51+00:00', '2021-10-01T06:54:10+00:00'], ['2021-10-01T10:52:51+00:00', '2021-10-01T11:26:50+00:00'], ['2021-10-01T11:52:20+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:16:49+00:00', '2021-10-01T13:46:50+00:00'], ['2021-10-02T00:26:50+00:00', '2021-10-02T01:00:00+00:00'], ['2021-10-02T01:01:01+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:23:30+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T16:04:32+00:00', '2021-10-02T17:00:00+00:00'], ['2021-10-02T17:25:11+00:00', '2021-10-02T18:00:09+00:00'], ['2021-10-02T18:10:41+00:00', '2021-10-02T18:59:59+00:00']]
+- MMSI 563076400: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:07+00:00', '2021-10-01T12:32:07+00:00']]
+- MMSI 563079000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:04+00:00', '2021-10-01T12:35:04+00:00'], ['2021-10-01T17:35:02+00:00', '2021-10-01T18:05:04+00:00'], ['2021-10-03T00:29:05+00:00', '2021-10-03T01:02:03+00:00']]
+- MMSI 563118100: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:24:47+00:00', '2021-10-01T03:00:06+00:00'], ['2021-10-01T10:16:06+00:00', '2021-10-01T12:30:47+00:00'], ['2021-10-02T01:01:16+00:00', '2021-10-02T02:00:06+00:00'], ['2021-10-02T02:09:26+00:00', '2021-10-02T03:00:06+00:00']]
+- MMSI 563131600: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:25:28+00:00', '2021-10-01T03:00:18+00:00'], ['2021-10-01T03:02:27+00:00', '2021-10-01T04:00:09+00:00'], ['2021-10-01T06:05:38+00:00', '2021-10-01T07:00:09+00:00'], ['2021-10-01T10:16:17+00:00', '2021-10-01T11:49:09+00:00'], ['2021-10-01T11:49:09+00:00', '2021-10-01T12:30:49+00:00'], ['2021-10-01T13:13:59+00:00', '2021-10-01T13:46:49+00:00'], ['2021-10-02T01:00:09+00:00', '2021-10-02T02:00:08+00:00'], ['2021-10-02T02:11:18+00:00', '2021-10-02T03:00:09+00:00'], ['2021-10-02T16:04:39+00:00', '2021-10-02T17:00:09+00:00'], ['2021-10-03T00:00:09+00:00', '2021-10-03T01:00:08+00:00']]
+- MMSI 563313000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:42+00:00', '2021-10-01T12:32:42+00:00']]
+- MMSI 564853000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:16:01+00:00', '2021-10-01T04:00:01+00:00'], ['2021-10-01T04:12:22+00:00', '2021-10-01T05:00:01+00:00'], ['2021-10-01T05:12:41+00:00', '2021-10-01T06:00:00+00:00'], ['2021-10-01T06:27:10+00:00', '2021-10-01T07:00:01+00:00'], ['2021-10-01T10:57:30+00:00', '2021-10-01T11:52:20+00:00'], ['2021-10-01T11:52:20+00:00', '2021-10-01T12:26:40+00:00'], ['2021-10-02T01:03:00+00:00', '2021-10-02T02:00:00+00:00'], ['2021-10-02T02:16:01+00:00', '2021-10-02T03:00:00+00:00'], ['2021-10-02T03:20:31+00:00', '2021-10-02T04:00:00+00:00'], ['2021-10-02T16:28:10+00:00', '2021-10-02T17:00:01+00:00'], ['2021-10-03T00:00:01+00:00', '2021-10-03T01:00:01+00:00']]
+- MMSI 565155000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:11+00:00', '2021-10-01T11:17:59+00:00'], ['2021-10-01T11:17:59+00:00', '2021-10-01T12:31:11+00:00'], ['2021-10-02T01:01:02+00:00', '2021-10-02T02:03:03+00:00'], ['2021-10-02T02:11:05+00:00', '2021-10-02T03:00:14+00:00'], ['2021-10-02T16:05:23+00:00', '2021-10-02T17:02:45+00:00']]
+- MMSI 565425000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:26+00:00', '2021-10-01T12:31:26+00:00'], ['2021-10-02T00:59:00+00:00', '2021-10-02T02:01:58+00:00']]
+- MMSI 565565000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:14+00:00', '2021-10-01T12:31:14+00:00'], ['2021-10-02T01:01:14+00:00', '2021-10-02T02:00:04+00:00'], ['2021-10-02T06:12:45+00:00', '2021-10-02T07:06:45+00:00']]
+- MMSI 565747000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:54+00:00', '2021-10-01T12:31:55+00:00']]
+- MMSI 566828000: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:43+00:00', '2021-10-01T12:33:44+00:00']]
+- MMSI 636013530: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:23+00:00', '2021-10-01T12:33:22+00:00'], ['2021-10-02T16:09:21+00:00', '2021-10-02T17:00:22+00:00']]
+- MMSI 636014128: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:57+00:00', '2021-10-01T12:32:57+00:00']]
+- MMSI 636014430: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:03+00:00', '2021-10-01T12:33:03+00:00']]
+- MMSI 636014690: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:58+00:00', '2021-10-01T04:00:00+00:00'], ['2021-10-01T04:07:49+00:00', '2021-10-01T05:00:08+00:00'], ['2021-10-01T05:01:19+00:00', '2021-10-01T05:47:49+00:00'], ['2021-10-01T06:04:59+00:00', '2021-10-01T06:52:39+00:00'], ['2021-10-01T07:21:49+00:00', '2021-10-01T08:00:09+00:00'], ['2021-10-01T10:14:59+00:00', '2021-10-01T10:46:30+00:00'], ['2021-10-01T13:10:30+00:00', '2021-10-01T13:46:50+00:00'], ['2021-10-01T14:11:40+00:00', '2021-10-01T14:50:10+00:00'], ['2021-10-02T01:00:29+00:00', '2021-10-02T02:00:09+00:00'], ['2021-10-03T00:08:10+00:00', '2021-10-03T01:00:09+00:00']]
+- MMSI 636015660: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:23+00:00', '2021-10-01T12:30:51+00:00'], ['2021-10-01T16:24:21+00:00', '2021-10-01T22:29:52+00:00']]
+- MMSI 636015806: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:10:27+00:00', '2021-10-01T03:00:07+00:00'], ['2021-10-01T10:16:57+00:00', '2021-10-01T12:30:57+00:00'], ['2021-10-01T17:27:06+00:00', '2021-10-01T18:00:07+00:00'], ['2021-10-02T01:07:56+00:00', '2021-10-02T02:00:16+00:00'], ['2021-10-02T02:09:26+00:00', '2021-10-02T03:00:07+00:00'], ['2021-10-02T15:21:56+00:00', '2021-10-02T16:00:06+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:17+00:00'], ['2021-10-02T17:00:17+00:00', '2021-10-02T18:00:05+00:00'], ['2021-10-03T00:20:46+00:00', '2021-10-03T01:00:06+00:00']]
+- MMSI 636015950: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:33+00:00', '2021-10-01T12:31:33+00:00']]
+- MMSI 636016179: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T05:02:30+00:00', '2021-10-01T06:02:31+00:00'], ['2021-10-01T10:14:30+00:00', '2021-10-01T10:46:30+00:00'], ['2021-10-01T10:46:30+00:00', '2021-10-01T12:32:32+00:00']]
+- MMSI 636016203: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:43+00:00', '2021-10-01T12:33:43+00:00'], ['2021-10-02T17:15:41+00:00', '2021-10-02T18:00:41+00:00']]
+- MMSI 636016988: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:30+00:00', '2021-10-01T12:33:34+00:00'], ['2021-10-02T03:03:32+00:00', '2021-10-02T04:03:31+00:00']]
+- MMSI 636017730: candidate release window ['2021-10-01T03:49:52+00:00', '2021-10-01T04:19:52+00:00'], AIS gaps: [['2021-10-01T06:18:29+00:00', '2021-10-01T07:00:05+00:00'], ['2021-10-01T07:04:29+00:00', '2021-10-01T09:00:41+00:00'], ['2021-10-01T09:36:41+00:00', '2021-10-01T10:37:11+00:00'], ['2021-10-01T10:37:11+00:00', '2021-10-01T11:17:59+00:00'], ['2021-10-01T11:17:59+00:00', '2021-10-01T12:02:10+00:00'], ['2021-10-01T12:02:10+00:00', '2021-10-01T12:32:12+00:00']]
+- MMSI 636017857: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:13:48+00:00', '2021-10-01T12:43:48+00:00'], ['2021-10-01T20:43:48+00:00', '2021-10-01T21:19:48+00:00'], ['2021-10-02T17:31:17+00:00', '2021-10-02T20:16:19+00:00'], ['2021-10-02T20:22:19+00:00', '2021-10-02T23:28:19+00:00'], ['2021-10-02T23:52:19+00:00', '2021-10-03T00:28:19+00:00']]
+- MMSI 636018271: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:04:55+00:00', '2021-10-01T04:01:55+00:00'], ['2021-10-01T10:16:55+00:00', '2021-10-01T12:31:55+00:00'], ['2021-10-02T16:06:46+00:00', '2021-10-02T17:00:46+00:00']]
+- MMSI 636018276: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:17:06+00:00', '2021-10-01T12:32:07+00:00']]
+- MMSI 636018471: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T09:09:21+00:00', '2021-10-01T10:00:20+00:00'], ['2021-10-01T10:15:20+00:00', '2021-10-01T12:33:19+00:00'], ['2021-10-02T00:27:19+00:00', '2021-10-02T01:00:19+00:00'], ['2021-10-02T01:03:21+00:00', '2021-10-02T02:00:20+00:00'], ['2021-10-02T18:11:11+00:00', '2021-10-02T19:00:08+00:00']]
+- MMSI 636019086: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:01:12+00:00', '2021-10-01T04:00:02+00:00'], ['2021-10-01T10:16:03+00:00', '2021-10-01T12:30:53+00:00'], ['2021-10-01T16:14:25+00:00', '2021-10-01T17:00:05+00:00'], ['2021-10-01T17:27:15+00:00', '2021-10-01T18:00:03+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:01:13+00:00']]
+- MMSI 636019984: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:16+00:00', '2021-10-01T12:33:16+00:00'], ['2021-10-02T16:28:31+00:00', '2021-10-02T17:01:31+00:00']]
+- MMSI 636020912: candidate release window ['2021-10-01T12:19:52+00:00', '2021-10-01T12:49:52+00:00'], AIS gaps: [['2021-10-01T17:02:24+00:00', '2021-10-01T18:00:05+00:00']]
+- MMSI 636021005: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T03:05:45+00:00', '2021-10-01T04:00:05+00:00'], ['2021-10-01T10:16:25+00:00', '2021-10-01T12:31:04+00:00'], ['2021-10-01T14:20:36+00:00', '2021-10-01T15:00:05+00:00'], ['2021-10-02T01:01:15+00:00', '2021-10-02T02:00:05+00:00'], ['2021-10-02T02:08:15+00:00', '2021-10-02T03:00:06+00:00'], ['2021-10-02T14:24:06+00:00', '2021-10-02T15:00:05+00:00'], ['2021-10-02T15:12:45+00:00', '2021-10-02T16:00:05+00:00'], ['2021-10-02T16:05:46+00:00', '2021-10-02T17:00:05+00:00'], ['2021-10-02T17:00:05+00:00', '2021-10-02T18:00:06+00:00'], ['2021-10-03T00:16:06+00:00', '2021-10-03T01:00:06+00:00']]
+- MMSI 636090862: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T02:22:30+00:00', '2021-10-01T03:01:32+00:00'], ['2021-10-01T10:16:18+00:00', '2021-10-01T12:31:21+00:00'], ['2021-10-01T14:22:24+00:00', '2021-10-01T15:02:44+00:00']]
+- MMSI 636091232: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:27+00:00', '2021-10-01T12:32:27+00:00']]
+- MMSI 636091385: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:16:15+00:00', '2021-10-01T12:31:16+00:00'], ['2021-10-02T16:01:15+00:00', '2021-10-02T17:01:15+00:00'], ['2021-10-02T17:01:15+00:00', '2021-10-02T18:01:14+00:00']]
+- MMSI 636091473: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:15:12+00:00', '2021-10-01T12:34:14+00:00']]
+- MMSI 636091959: candidate release window ['2021-10-01T01:49:52+00:00', '2021-10-01T02:19:52+00:00'], AIS gaps: [['2021-10-01T10:14:41+00:00', '2021-10-01T12:32:41+00:00']]
+
+## Repeat-offender history
+- MMSI 338222231: 1 recorded sighting(s)
+- MMSI 367720740: 1 recorded sighting(s)
+- MMSI 367468470: 2 recorded sighting(s)
+- MMSI 338353395: 2 recorded sighting(s)
+- MMSI 367321470: 1 recorded sighting(s)
+- MMSI 368006050: 2 recorded sighting(s)
+- MMSI 338345509: 2 recorded sighting(s)
+- MMSI 367727860: 2 recorded sighting(s)
+- MMSI 338033594: 2 recorded sighting(s)
+- MMSI 338353394: 2 recorded sighting(s)
+- MMSI 338363417: 2 recorded sighting(s)
+- MMSI 338400079: 2 recorded sighting(s)
+- MMSI 368210670: 2 recorded sighting(s)
+- MMSI 367770240: 2 recorded sighting(s)
+- MMSI 338182576: 2 recorded sighting(s)
+- MMSI 367548450: 1 recorded sighting(s)
+- MMSI 367623980: 1 recorded sighting(s)
+- MMSI 367676070: 2 recorded sighting(s)
+- MMSI 368149710: 2 recorded sighting(s)
+- MMSI 338125218: 2 recorded sighting(s)
+- MMSI 338347197: 2 recorded sighting(s)
+- MMSI 338347057: 2 recorded sighting(s)
+- MMSI 338392038: 2 recorded sighting(s)
+- MMSI 338397875: 2 recorded sighting(s)
+- MMSI 367691660: 2 recorded sighting(s)
+- MMSI 367036960: 2 recorded sighting(s)
+- MMSI 338356245: 1 recorded sighting(s)
+- MMSI 338380021: 2 recorded sighting(s)
+- MMSI 367163340: 2 recorded sighting(s)
+- MMSI 367399740: 2 recorded sighting(s)
+- MMSI 338155973: 2 recorded sighting(s)
+- MMSI 338238365: 1 recorded sighting(s)
+- MMSI 244710934: 2 recorded sighting(s)
+- MMSI 338330262: 1 recorded sighting(s)
+- MMSI 367712710: 2 recorded sighting(s)
+- MMSI 368030420: 1 recorded sighting(s)
+- MMSI 338353348: 2 recorded sighting(s)
+- MMSI 338179205: 2 recorded sighting(s)
+- MMSI 338179266: 2 recorded sighting(s)
+- MMSI 338223624: 2 recorded sighting(s)
+- MMSI 338175473: 1 recorded sighting(s)
+- MMSI 338310616: 2 recorded sighting(s)
+- MMSI 338156658: 2 recorded sighting(s)
+- MMSI 338316792: 2 recorded sighting(s)
+- MMSI 338330992: 2 recorded sighting(s)
+- MMSI 368123940: 2 recorded sighting(s)
+- MMSI 338217739: 2 recorded sighting(s)
+- MMSI 338149432: 2 recorded sighting(s)
+- MMSI 338162651: 1 recorded sighting(s)
+- MMSI 367312850: 1 recorded sighting(s)
+- MMSI 338388562: 1 recorded sighting(s)
+- MMSI 338390278: 2 recorded sighting(s)
+- MMSI 367652650: 2 recorded sighting(s)
+- MMSI 338254766: 2 recorded sighting(s)
+- MMSI 319086100: 2 recorded sighting(s)
+- MMSI 338326832: 2 recorded sighting(s)
+- MMSI 368082510: 2 recorded sighting(s)
+- MMSI 367559470: 2 recorded sighting(s)
+- MMSI 368112610: 2 recorded sighting(s)
+- MMSI 367795790: 2 recorded sighting(s)
+- MMSI 338396035: 2 recorded sighting(s)
+- MMSI 338228058: 2 recorded sighting(s)
+- MMSI 338680000: 2 recorded sighting(s)
+- MMSI 367547310: 2 recorded sighting(s)
+- MMSI 368042980: 2 recorded sighting(s)
+- MMSI 338233446: 2 recorded sighting(s)
+- MMSI 338145832: 2 recorded sighting(s)
+- MMSI 366983980: 2 recorded sighting(s)
+- MMSI 368048740: 1 recorded sighting(s)
+- MMSI 338231624: 2 recorded sighting(s)
+- MMSI 367158550: 2 recorded sighting(s)
+- MMSI 367546320: 2 recorded sighting(s)
+- MMSI 338317292: 1 recorded sighting(s)
+- MMSI 367450790: 2 recorded sighting(s)
+- MMSI 338377026: 2 recorded sighting(s)
+- MMSI 338186393: 1 recorded sighting(s)
+- MMSI 368190720: 2 recorded sighting(s)
+- MMSI 338228516: 2 recorded sighting(s)
+- MMSI 338336066: 2 recorded sighting(s)
+- MMSI 367488450: 2 recorded sighting(s)
+- MMSI 367799570: 2 recorded sighting(s)
+- MMSI 367573720: 2 recorded sighting(s)
+- MMSI 368090620: 2 recorded sighting(s)
+- MMSI 538070708: 2 recorded sighting(s)
+- MMSI 338338114: 2 recorded sighting(s)
+- MMSI 338364031: 2 recorded sighting(s)
+- MMSI 367464150: 2 recorded sighting(s)
+- MMSI 367760290: 2 recorded sighting(s)
+- MMSI 368121190: 2 recorded sighting(s)
+- MMSI 338239389: 2 recorded sighting(s)
+- MMSI 338383928: 2 recorded sighting(s)
+- MMSI 338321972: 2 recorded sighting(s)
+- MMSI 338181757: 2 recorded sighting(s)
+- MMSI 338313036: 2 recorded sighting(s)
+- MMSI 366918910: 2 recorded sighting(s)
+- MMSI 338380563: 2 recorded sighting(s)
+- MMSI 338394511: 2 recorded sighting(s)
+- MMSI 338034287: 2 recorded sighting(s)
+- MMSI 367320870: 2 recorded sighting(s)
+- MMSI 338921000: 2 recorded sighting(s)
+- MMSI 538005806: 2 recorded sighting(s)
+- MMSI 338345162: 2 recorded sighting(s)
+- MMSI 338354382: 2 recorded sighting(s)
+- MMSI 338398526: 2 recorded sighting(s)
+- MMSI 368069570: 2 recorded sighting(s)
+- MMSI 338398675: 2 recorded sighting(s)
+- MMSI 236000990: 2 recorded sighting(s)
+- MMSI 367676990: 2 recorded sighting(s)
+- MMSI 338425335: 2 recorded sighting(s)
+- MMSI 367371520: 2 recorded sighting(s)
+- MMSI 368190990: 2 recorded sighting(s)
+- MMSI 338404427: 1 recorded sighting(s)
+- MMSI 338336818: 2 recorded sighting(s)
+- MMSI 338116397: 2 recorded sighting(s)
+- MMSI 368134270: 2 recorded sighting(s)
+- MMSI 338109181: 2 recorded sighting(s)
+- MMSI 367348670: 2 recorded sighting(s)
+- MMSI 338213694: 1 recorded sighting(s)
+- MMSI 338300994: 2 recorded sighting(s)
+- MMSI 368153440: 2 recorded sighting(s)
+- MMSI 338238542: 2 recorded sighting(s)
+- MMSI 338219371: 1 recorded sighting(s)
+- MMSI 367565270: 2 recorded sighting(s)
+- MMSI 338243148: 2 recorded sighting(s)
+- MMSI 367385920: 2 recorded sighting(s)
+- MMSI 368182570: 2 recorded sighting(s)
+- MMSI 367689860: 2 recorded sighting(s)
+- MMSI 368168980: 2 recorded sighting(s)
+- MMSI 338107334: 2 recorded sighting(s)
+- MMSI 338181008: 2 recorded sighting(s)
+- MMSI 338164079: 2 recorded sighting(s)
+- MMSI 367526120: 2 recorded sighting(s)
+- MMSI 367691350: 2 recorded sighting(s)
+- MMSI 367427670: 2 recorded sighting(s)
+- MMSI 368167990: 2 recorded sighting(s)
+- MMSI 215125000: 2 recorded sighting(s)
+- MMSI 368052730: 2 recorded sighting(s)
+- MMSI 338143515: 2 recorded sighting(s)
+- MMSI 338400989: 2 recorded sighting(s)
+- MMSI 370320000: 2 recorded sighting(s)
+- MMSI 367625790: 2 recorded sighting(s)
+- MMSI 338160718: 2 recorded sighting(s)
+- MMSI 367740030: 1 recorded sighting(s)
+- MMSI 477139800: 2 recorded sighting(s)
+- MMSI 338327055: 2 recorded sighting(s)
+- MMSI 366745460: 2 recorded sighting(s)
+- MMSI 338368323: 2 recorded sighting(s)
+- MMSI 338385737: 2 recorded sighting(s)
+- MMSI 338388155: 2 recorded sighting(s)
+- MMSI 367016050: 2 recorded sighting(s)
+- MMSI 367698890: 2 recorded sighting(s)
+- MMSI 368104230: 2 recorded sighting(s)
+- MMSI 368117160: 2 recorded sighting(s)
+- MMSI 338201733: 2 recorded sighting(s)
+- MMSI 338218673: 2 recorded sighting(s)
+- MMSI 338303696: 2 recorded sighting(s)
+- MMSI 368127670: 1 recorded sighting(s)
+- MMSI 338396102: 2 recorded sighting(s)
+- MMSI 367189840: 2 recorded sighting(s)
+- MMSI 367395330: 2 recorded sighting(s)
+- MMSI 367678390: 2 recorded sighting(s)
+- MMSI 367783220: 2 recorded sighting(s)
+- MMSI 338394371: 2 recorded sighting(s)
+- MMSI 367766470: 2 recorded sighting(s)
+- MMSI 366740660: 2 recorded sighting(s)
+- MMSI 33821234: 2 recorded sighting(s)
+- MMSI 209795000: 2 recorded sighting(s)
+- MMSI 211327410: 2 recorded sighting(s)
+- MMSI 211335760: 2 recorded sighting(s)
+- MMSI 215165000: 2 recorded sighting(s)
+- MMSI 215192000: 2 recorded sighting(s)
+- MMSI 215197000: 2 recorded sighting(s)
+- MMSI 215251000: 2 recorded sighting(s)
+- MMSI 215347000: 2 recorded sighting(s)
+- MMSI 218441000: 2 recorded sighting(s)
+- MMSI 219155000: 2 recorded sighting(s)
+- MMSI 219196000: 2 recorded sighting(s)
+- MMSI 229394000: 2 recorded sighting(s)
+- MMSI 229961000: 2 recorded sighting(s)
+- MMSI 232018900: 2 recorded sighting(s)
+- MMSI 232024772: 2 recorded sighting(s)
+- MMSI 235076283: 1 recorded sighting(s)
+- MMSI 235102678: 2 recorded sighting(s)
+- MMSI 235102679: 2 recorded sighting(s)
+- MMSI 249414000: 2 recorded sighting(s)
+- MMSI 249666000: 2 recorded sighting(s)
+- MMSI 255806029: 2 recorded sighting(s)
+- MMSI 255806072: 2 recorded sighting(s)
+- MMSI 255806335: 2 recorded sighting(s)
+- MMSI 255806338: 2 recorded sighting(s)
+- MMSI 255806502: 2 recorded sighting(s)
+- MMSI 256989000: 2 recorded sighting(s)
+- MMSI 265798200: 2 recorded sighting(s)
+- MMSI 266282000: 2 recorded sighting(s)
+- MMSI 303200000: 2 recorded sighting(s)
+- MMSI 303352000: 2 recorded sighting(s)
+- MMSI 303849000: 1 recorded sighting(s)
+- MMSI 308717000: 2 recorded sighting(s)
+- MMSI 310327000: 2 recorded sighting(s)
+- MMSI 311000111: 2 recorded sighting(s)
+- MMSI 311000112: 2 recorded sighting(s)
+- MMSI 311000742: 2 recorded sighting(s)
+- MMSI 311492000: 2 recorded sighting(s)
+- MMSI 311603000: 2 recorded sighting(s)
+- MMSI 316022394: 2 recorded sighting(s)
+- MMSI 319127100: 2 recorded sighting(s)
+- MMSI 319147800: 2 recorded sighting(s)
+- MMSI 319167300: 2 recorded sighting(s)
+- MMSI 319219200: 2 recorded sighting(s)
+- MMSI 319247000: 2 recorded sighting(s)
+- MMSI 319707000: 2 recorded sighting(s)
+- MMSI 319863000: 2 recorded sighting(s)
+- MMSI 338002098: 2 recorded sighting(s)
+- MMSI 338003172: 2 recorded sighting(s)
+- MMSI 338004801: 2 recorded sighting(s)
+- MMSI 338010097: 2 recorded sighting(s)
+- MMSI 338010616: 2 recorded sighting(s)
+- MMSI 338031941: 2 recorded sighting(s)
+- MMSI 338032241: 2 recorded sighting(s)
+- MMSI 338041699: 2 recorded sighting(s)
+- MMSI 338053214: 2 recorded sighting(s)
+- MMSI 338055661: 2 recorded sighting(s)
+- MMSI 338058815: 2 recorded sighting(s)
+- MMSI 338060204: 2 recorded sighting(s)
+- MMSI 338067371: 2 recorded sighting(s)
+- MMSI 338067800: 2 recorded sighting(s)
+- MMSI 338068521: 2 recorded sighting(s)
+- MMSI 338081579: 2 recorded sighting(s)
+- MMSI 338083011: 2 recorded sighting(s)
+- MMSI 338084175: 2 recorded sighting(s)
+- MMSI 338087117: 2 recorded sighting(s)
+- MMSI 338089676: 2 recorded sighting(s)
+- MMSI 338092107: 2 recorded sighting(s)
+- MMSI 338093719: 2 recorded sighting(s)
+- MMSI 338093828: 2 recorded sighting(s)
+- MMSI 338094919: 2 recorded sighting(s)
+- MMSI 338095126: 2 recorded sighting(s)
+- MMSI 338098732: 2 recorded sighting(s)
+- MMSI 338100018: 2 recorded sighting(s)
+- MMSI 338106627: 2 recorded sighting(s)
+- MMSI 338106647: 2 recorded sighting(s)
+- MMSI 338107818: 2 recorded sighting(s)
+- MMSI 338108106: 2 recorded sighting(s)
+- MMSI 338108231: 2 recorded sighting(s)
+- MMSI 338108493: 2 recorded sighting(s)
+- MMSI 338108662: 2 recorded sighting(s)
+- MMSI 338115994: 2 recorded sighting(s)
+- MMSI 338116961: 2 recorded sighting(s)
+- MMSI 338118674: 2 recorded sighting(s)
+- MMSI 338120363: 2 recorded sighting(s)
+- MMSI 338120738: 2 recorded sighting(s)
+- MMSI 338123935: 2 recorded sighting(s)
+- MMSI 338127501: 2 recorded sighting(s)
+- MMSI 338128365: 2 recorded sighting(s)
+- MMSI 338128375: 2 recorded sighting(s)
+- MMSI 338130192: 2 recorded sighting(s)
+- MMSI 338131199: 2 recorded sighting(s)
+- MMSI 338131454: 2 recorded sighting(s)
+- MMSI 338133532: 2 recorded sighting(s)
+- MMSI 338135844: 2 recorded sighting(s)
+- MMSI 338137334: 2 recorded sighting(s)
+- MMSI 338138147: 2 recorded sighting(s)
+- MMSI 338139535: 2 recorded sighting(s)
+- MMSI 338139723: 2 recorded sighting(s)
+- MMSI 338140515: 2 recorded sighting(s)
+- MMSI 338142675: 2 recorded sighting(s)
+- MMSI 338142866: 2 recorded sighting(s)
+- MMSI 338144592: 2 recorded sighting(s)
+- MMSI 338145686: 2 recorded sighting(s)
+- MMSI 338145691: 2 recorded sighting(s)
+- MMSI 338145694: 2 recorded sighting(s)
+- MMSI 338145695: 2 recorded sighting(s)
+- MMSI 338145697: 2 recorded sighting(s)
+- MMSI 338145698: 2 recorded sighting(s)
+- MMSI 338146692: 2 recorded sighting(s)
+- MMSI 338147343: 1 recorded sighting(s)
+- MMSI 338148873: 2 recorded sighting(s)
+- MMSI 338153627: 2 recorded sighting(s)
+- MMSI 338155798: 2 recorded sighting(s)
+- MMSI 338155803: 2 recorded sighting(s)
+- MMSI 338159691: 2 recorded sighting(s)
+- MMSI 338159837: 2 recorded sighting(s)
+- MMSI 338160457: 2 recorded sighting(s)
+- MMSI 338161249: 1 recorded sighting(s)
+- MMSI 338161281: 2 recorded sighting(s)
+- MMSI 338162425: 2 recorded sighting(s)
+- MMSI 338163002: 2 recorded sighting(s)
+- MMSI 338165676: 2 recorded sighting(s)
+- MMSI 338167544: 2 recorded sighting(s)
+- MMSI 338167955: 2 recorded sighting(s)
+- MMSI 338168135: 2 recorded sighting(s)
+- MMSI 338169044: 2 recorded sighting(s)
+- MMSI 338169328: 2 recorded sighting(s)
+- MMSI 338170298: 2 recorded sighting(s)
+- MMSI 338170547: 2 recorded sighting(s)
+- MMSI 338172029: 2 recorded sighting(s)
+- MMSI 338174439: 2 recorded sighting(s)
+- MMSI 338174777: 2 recorded sighting(s)
+- MMSI 338177481: 2 recorded sighting(s)
+- MMSI 338180011: 2 recorded sighting(s)
+- MMSI 338181167: 2 recorded sighting(s)
+- MMSI 338181288: 2 recorded sighting(s)
+- MMSI 338183593: 2 recorded sighting(s)
+- MMSI 338184024: 2 recorded sighting(s)
+- MMSI 338184371: 2 recorded sighting(s)
+- MMSI 338185679: 2 recorded sighting(s)
+- MMSI 338185756: 2 recorded sighting(s)
+- MMSI 338186088: 2 recorded sighting(s)
+- MMSI 338186376: 2 recorded sighting(s)
+- MMSI 338187752: 2 recorded sighting(s)
+- MMSI 338190325: 2 recorded sighting(s)
+- MMSI 338192696: 2 recorded sighting(s)
+- MMSI 338194954: 2 recorded sighting(s)
+- MMSI 338196375: 2 recorded sighting(s)
+- MMSI 338197083: 2 recorded sighting(s)
+- MMSI 338200813: 2 recorded sighting(s)
+- MMSI 338201527: 2 recorded sighting(s)
+- MMSI 338204125: 1 recorded sighting(s)
+- MMSI 338204396: 2 recorded sighting(s)
+- MMSI 338206407: 2 recorded sighting(s)
+- MMSI 338207261: 2 recorded sighting(s)
+- MMSI 338207912: 2 recorded sighting(s)
+- MMSI 338208108: 2 recorded sighting(s)
+- MMSI 338208173: 2 recorded sighting(s)
+- MMSI 338208221: 2 recorded sighting(s)
+- MMSI 338208224: 2 recorded sighting(s)
+- MMSI 338208464: 2 recorded sighting(s)
+- MMSI 338208967: 2 recorded sighting(s)
+- MMSI 338209202: 2 recorded sighting(s)
+- MMSI 338209606: 2 recorded sighting(s)
+- MMSI 338210443: 2 recorded sighting(s)
+- MMSI 338210474: 2 recorded sighting(s)
+- MMSI 338210835: 2 recorded sighting(s)
+- MMSI 338211221: 2 recorded sighting(s)
+- MMSI 338211696: 2 recorded sighting(s)
+- MMSI 338212055: 2 recorded sighting(s)
+- MMSI 338213723: 2 recorded sighting(s)
+- MMSI 338213838: 2 recorded sighting(s)
+- MMSI 338216763: 2 recorded sighting(s)
+- MMSI 338217339: 1 recorded sighting(s)
+- MMSI 338218142: 2 recorded sighting(s)
+- MMSI 338218237: 2 recorded sighting(s)
+- MMSI 338218665: 2 recorded sighting(s)
+- MMSI 338219272: 2 recorded sighting(s)
+- MMSI 338219386: 2 recorded sighting(s)
+- MMSI 338219395: 2 recorded sighting(s)
+- MMSI 338219524: 2 recorded sighting(s)
+- MMSI 338223365: 2 recorded sighting(s)
+- MMSI 338224785: 2 recorded sighting(s)
+- MMSI 338225409: 2 recorded sighting(s)
+- MMSI 338225947: 2 recorded sighting(s)
+- MMSI 338226056: 2 recorded sighting(s)
+- MMSI 338226153: 2 recorded sighting(s)
+- MMSI 338226227: 2 recorded sighting(s)
+- MMSI 338226823: 2 recorded sighting(s)
+- MMSI 338226906: 2 recorded sighting(s)
+- MMSI 338227246: 2 recorded sighting(s)
+- MMSI 338227269: 2 recorded sighting(s)
+- MMSI 338228367: 2 recorded sighting(s)
+- MMSI 338228403: 2 recorded sighting(s)
+- MMSI 338228692: 2 recorded sighting(s)
+- MMSI 338229302: 2 recorded sighting(s)
+- MMSI 338229581: 2 recorded sighting(s)
+- MMSI 338230906: 2 recorded sighting(s)
+- MMSI 338232506: 2 recorded sighting(s)
+- MMSI 338236803: 2 recorded sighting(s)
+- MMSI 338236902: 2 recorded sighting(s)
+- MMSI 338237068: 2 recorded sighting(s)
+- MMSI 338237293: 2 recorded sighting(s)
+- MMSI 338238296: 2 recorded sighting(s)
+- MMSI 338239156: 2 recorded sighting(s)
+- MMSI 338240395: 2 recorded sighting(s)
+- MMSI 338240893: 2 recorded sighting(s)
+- MMSI 338241094: 2 recorded sighting(s)
+- MMSI 338241104: 2 recorded sighting(s)
+- MMSI 338241559: 2 recorded sighting(s)
+- MMSI 338241831: 2 recorded sighting(s)
+- MMSI 338244418: 2 recorded sighting(s)
+- MMSI 338247729: 2 recorded sighting(s)
+- MMSI 338247851: 2 recorded sighting(s)
+- MMSI 338249576: 2 recorded sighting(s)
+- MMSI 338250356: 2 recorded sighting(s)
+- MMSI 338252856: 2 recorded sighting(s)
+- MMSI 338301498: 2 recorded sighting(s)
+- MMSI 338303738: 2 recorded sighting(s)
+- MMSI 338304048: 2 recorded sighting(s)
+- MMSI 338304692: 2 recorded sighting(s)
+- MMSI 338305604: 2 recorded sighting(s)
+- MMSI 338307941: 2 recorded sighting(s)
+- MMSI 338310229: 1 recorded sighting(s)
+- MMSI 338310725: 2 recorded sighting(s)
+- MMSI 338310827: 2 recorded sighting(s)
+- MMSI 338310836: 2 recorded sighting(s)
+- MMSI 338311935: 2 recorded sighting(s)
+- MMSI 338312617: 2 recorded sighting(s)
+- MMSI 338313039: 2 recorded sighting(s)
+- MMSI 338313696: 2 recorded sighting(s)
+- MMSI 338314431: 2 recorded sighting(s)
+- MMSI 338316385: 2 recorded sighting(s)
+- MMSI 338316866: 2 recorded sighting(s)
+- MMSI 338316876: 2 recorded sighting(s)
+- MMSI 338316979: 2 recorded sighting(s)
+- MMSI 338318302: 2 recorded sighting(s)
+- MMSI 338319175: 2 recorded sighting(s)
+- MMSI 338320694: 2 recorded sighting(s)
+- MMSI 338321715: 2 recorded sighting(s)
+- MMSI 338322198: 2 recorded sighting(s)
+- MMSI 338322293: 2 recorded sighting(s)
+- MMSI 338322535: 2 recorded sighting(s)
+- MMSI 338324023: 2 recorded sighting(s)
+- MMSI 338324182: 2 recorded sighting(s)
+- MMSI 338324407: 2 recorded sighting(s)
+- MMSI 338325903: 2 recorded sighting(s)
+- MMSI 338326507: 1 recorded sighting(s)
+- MMSI 338326628: 2 recorded sighting(s)
+- MMSI 338328028: 2 recorded sighting(s)
+- MMSI 338328095: 2 recorded sighting(s)
+- MMSI 338328296: 2 recorded sighting(s)
+- MMSI 338328735: 2 recorded sighting(s)
+- MMSI 338328935: 2 recorded sighting(s)
+- MMSI 338329002: 2 recorded sighting(s)
+- MMSI 338329694: 2 recorded sighting(s)
+- MMSI 338330108: 2 recorded sighting(s)
+- MMSI 338331408: 2 recorded sighting(s)
+- MMSI 338332392: 2 recorded sighting(s)
+- MMSI 338334114: 2 recorded sighting(s)
+- MMSI 338334245: 2 recorded sighting(s)
+- MMSI 338335196: 2 recorded sighting(s)
+- MMSI 338336807: 2 recorded sighting(s)
+- MMSI 338338181: 2 recorded sighting(s)
+- MMSI 338339572: 2 recorded sighting(s)
+- MMSI 338339656: 2 recorded sighting(s)
+- MMSI 338339764: 2 recorded sighting(s)
+- MMSI 338340003: 2 recorded sighting(s)
+- MMSI 338344191: 2 recorded sighting(s)
+- MMSI 338347484: 2 recorded sighting(s)
+- MMSI 338347938: 2 recorded sighting(s)
+- MMSI 338349648: 2 recorded sighting(s)
+- MMSI 338351332: 2 recorded sighting(s)
+- MMSI 338351509: 2 recorded sighting(s)
+- MMSI 338352228: 2 recorded sighting(s)
+- MMSI 338352671: 2 recorded sighting(s)
+- MMSI 338353025: 2 recorded sighting(s)
+- MMSI 338360074: 1 recorded sighting(s)
+- MMSI 338360087: 2 recorded sighting(s)
+- MMSI 338362503: 2 recorded sighting(s)
+- MMSI 338362994: 2 recorded sighting(s)
+- MMSI 338362999: 2 recorded sighting(s)
+- MMSI 338364441: 2 recorded sighting(s)
+- MMSI 338364492: 2 recorded sighting(s)
+- MMSI 338364968: 2 recorded sighting(s)
+- MMSI 338366226: 2 recorded sighting(s)
+- MMSI 338367692: 2 recorded sighting(s)
+- MMSI 338368009: 2 recorded sighting(s)
+- MMSI 338369616: 2 recorded sighting(s)
+- MMSI 338369901: 2 recorded sighting(s)
+- MMSI 338374404: 2 recorded sighting(s)
+- MMSI 338376964: 2 recorded sighting(s)
+- MMSI 338379027: 2 recorded sighting(s)
+- MMSI 338379949: 2 recorded sighting(s)
+- MMSI 338382138: 2 recorded sighting(s)
+- MMSI 338382691: 2 recorded sighting(s)
+- MMSI 338383211: 2 recorded sighting(s)
+- MMSI 338383472: 2 recorded sighting(s)
+- MMSI 338384682: 2 recorded sighting(s)
+- MMSI 338384774: 2 recorded sighting(s)
+- MMSI 338384947: 2 recorded sighting(s)
+- MMSI 338385638: 2 recorded sighting(s)
+- MMSI 338387252: 2 recorded sighting(s)
+- MMSI 338387554: 2 recorded sighting(s)
+- MMSI 338388274: 2 recorded sighting(s)
+- MMSI 338388692: 2 recorded sighting(s)
+- MMSI 338389013: 2 recorded sighting(s)
+- MMSI 338390977: 2 recorded sighting(s)
+- MMSI 338391094: 2 recorded sighting(s)
+- MMSI 338391781: 2 recorded sighting(s)
+- MMSI 338391906: 2 recorded sighting(s)
+- MMSI 338392066: 2 recorded sighting(s)
+- MMSI 338392093: 2 recorded sighting(s)
+- MMSI 338392384: 2 recorded sighting(s)
+- MMSI 338392389: 2 recorded sighting(s)
+- MMSI 338392591: 2 recorded sighting(s)
+- MMSI 338392952: 2 recorded sighting(s)
+- MMSI 338392988: 2 recorded sighting(s)
+- MMSI 338393021: 2 recorded sighting(s)
+- MMSI 338393177: 2 recorded sighting(s)
+- MMSI 338393234: 2 recorded sighting(s)
+- MMSI 338393312: 2 recorded sighting(s)
+- MMSI 338393343: 2 recorded sighting(s)
+- MMSI 338393441: 2 recorded sighting(s)
+- MMSI 338393719: 2 recorded sighting(s)
+- MMSI 338393843: 2 recorded sighting(s)
+- MMSI 338393998: 2 recorded sighting(s)
+- MMSI 338394366: 2 recorded sighting(s)
+- MMSI 338394408: 2 recorded sighting(s)
+- MMSI 338394593: 2 recorded sighting(s)
+- MMSI 338394625: 2 recorded sighting(s)
+- MMSI 338394797: 2 recorded sighting(s)
+- MMSI 338394819: 2 recorded sighting(s)
+- MMSI 338395119: 2 recorded sighting(s)
+- MMSI 338395124: 2 recorded sighting(s)
+- MMSI 338395415: 2 recorded sighting(s)
+- MMSI 338397179: 2 recorded sighting(s)
+- MMSI 338397741: 2 recorded sighting(s)
+- MMSI 338397829: 2 recorded sighting(s)
+- MMSI 338398145: 2 recorded sighting(s)
+- MMSI 338398811: 2 recorded sighting(s)
+- MMSI 338399818: 2 recorded sighting(s)
+- MMSI 338400066: 2 recorded sighting(s)
+- MMSI 338400362: 1 recorded sighting(s)
+- MMSI 338400762: 2 recorded sighting(s)
+- MMSI 338401645: 2 recorded sighting(s)
+- MMSI 338404249: 2 recorded sighting(s)
+- MMSI 338404645: 2 recorded sighting(s)
+- MMSI 338407131: 2 recorded sighting(s)
+- MMSI 338408513: 2 recorded sighting(s)
+- MMSI 338409987: 2 recorded sighting(s)
+- MMSI 338410617: 2 recorded sighting(s)
+- MMSI 338417818: 2 recorded sighting(s)
+- MMSI 338418221: 2 recorded sighting(s)
+- MMSI 338419418: 2 recorded sighting(s)
+- MMSI 338421899: 2 recorded sighting(s)
+- MMSI 338422171: 2 recorded sighting(s)
+- MMSI 338422232: 2 recorded sighting(s)
+- MMSI 338423141: 2 recorded sighting(s)
+- MMSI 338423701: 2 recorded sighting(s)
+- MMSI 338424122: 2 recorded sighting(s)
+- MMSI 338424255: 2 recorded sighting(s)
+- MMSI 338424258: 2 recorded sighting(s)
+- MMSI 338424989: 2 recorded sighting(s)
+- MMSI 338425955: 2 recorded sighting(s)
+- MMSI 338426046: 2 recorded sighting(s)
+- MMSI 338426907: 2 recorded sighting(s)
+- MMSI 338427007: 2 recorded sighting(s)
+- MMSI 338623000: 2 recorded sighting(s)
+- MMSI 338926431: 2 recorded sighting(s)
+- MMSI 338926978: 2 recorded sighting(s)
+- MMSI 339318000: 2 recorded sighting(s)
+- MMSI 339409000: 2 recorded sighting(s)
+- MMSI 339559000: 2 recorded sighting(s)
+- MMSI 341774000: 2 recorded sighting(s)
+- MMSI 351848000: 2 recorded sighting(s)
+- MMSI 352111000: 2 recorded sighting(s)
+- MMSI 352927000: 2 recorded sighting(s)
+- MMSI 354053000: 2 recorded sighting(s)
+- MMSI 354194000: 2 recorded sighting(s)
+- MMSI 354212000: 2 recorded sighting(s)
+- MMSI 354277000: 2 recorded sighting(s)
+- MMSI 355232000: 2 recorded sighting(s)
+- MMSI 355400000: 2 recorded sighting(s)
+- MMSI 357104000: 2 recorded sighting(s)
+- MMSI 366081959: 2 recorded sighting(s)
+- MMSI 366328490: 2 recorded sighting(s)
+- MMSI 366554000: 2 recorded sighting(s)
+- MMSI 366629000: 2 recorded sighting(s)
+- MMSI 366745470: 2 recorded sighting(s)
+- MMSI 366745490: 2 recorded sighting(s)
+- MMSI 366755010: 2 recorded sighting(s)
+- MMSI 366755020: 2 recorded sighting(s)
+- MMSI 366760650: 2 recorded sighting(s)
+- MMSI 366760710: 2 recorded sighting(s)
+- MMSI 366762020: 2 recorded sighting(s)
+- MMSI 366768030: 2 recorded sighting(s)
+- MMSI 366773480: 2 recorded sighting(s)
+- MMSI 366785290: 2 recorded sighting(s)
+- MMSI 366823250: 2 recorded sighting(s)
+- MMSI 366829140: 2 recorded sighting(s)
+- MMSI 366829990: 2 recorded sighting(s)
+- MMSI 366849310: 2 recorded sighting(s)
+- MMSI 366855060: 2 recorded sighting(s)
+- MMSI 366857070: 2 recorded sighting(s)
+- MMSI 366870830: 1 recorded sighting(s)
+- MMSI 366886630: 2 recorded sighting(s)
+- MMSI 366892000: 2 recorded sighting(s)
+- MMSI 366897980: 2 recorded sighting(s)
+- MMSI 366926740: 2 recorded sighting(s)
+- MMSI 366938510: 2 recorded sighting(s)
+- MMSI 366943940: 2 recorded sighting(s)
+- MMSI 366943960: 2 recorded sighting(s)
+- MMSI 366943970: 2 recorded sighting(s)
+- MMSI 366951730: 2 recorded sighting(s)
+- MMSI 366953660: 2 recorded sighting(s)
+- MMSI 366958230: 2 recorded sighting(s)
+- MMSI 366972660: 2 recorded sighting(s)
+- MMSI 366977270: 2 recorded sighting(s)
+- MMSI 366977380: 2 recorded sighting(s)
+- MMSI 366978720: 2 recorded sighting(s)
+- MMSI 366979370: 2 recorded sighting(s)
+- MMSI 366983530: 2 recorded sighting(s)
+- MMSI 366988960: 2 recorded sighting(s)
+- MMSI 366998830: 2 recorded sighting(s)
+- MMSI 366998840: 2 recorded sighting(s)
+- MMSI 367004260: 2 recorded sighting(s)
+- MMSI 367006280: 2 recorded sighting(s)
+- MMSI 367006770: 2 recorded sighting(s)
+- MMSI 367006790: 2 recorded sighting(s)
+- MMSI 367008990: 2 recorded sighting(s)
+- MMSI 367014480: 2 recorded sighting(s)
+- MMSI 367017440: 2 recorded sighting(s)
+- MMSI 367034960: 2 recorded sighting(s)
+- MMSI 367044560: 2 recorded sighting(s)
+- MMSI 367049470: 2 recorded sighting(s)
+- MMSI 367095040: 2 recorded sighting(s)
+- MMSI 367101530: 2 recorded sighting(s)
+- MMSI 367104040: 2 recorded sighting(s)
+- MMSI 367104080: 2 recorded sighting(s)
+- MMSI 367110020: 2 recorded sighting(s)
+- MMSI 367113620: 2 recorded sighting(s)
+- MMSI 367133910: 2 recorded sighting(s)
+- MMSI 367134240: 2 recorded sighting(s)
+- MMSI 367136030: 2 recorded sighting(s)
+- MMSI 367150450: 1 recorded sighting(s)
+- MMSI 367152940: 2 recorded sighting(s)
+- MMSI 367168570: 2 recorded sighting(s)
+- MMSI 367169120: 2 recorded sighting(s)
+- MMSI 367189890: 2 recorded sighting(s)
+- MMSI 367192940: 2 recorded sighting(s)
+- MMSI 367196000: 2 recorded sighting(s)
+- MMSI 367199310: 2 recorded sighting(s)
+- MMSI 367302540: 2 recorded sighting(s)
+- MMSI 367303000: 2 recorded sighting(s)
+- MMSI 367308610: 2 recorded sighting(s)
+- MMSI 367309330: 2 recorded sighting(s)
+- MMSI 367309970: 2 recorded sighting(s)
+- MMSI 367311590: 2 recorded sighting(s)
+- MMSI 367314820: 2 recorded sighting(s)
+- MMSI 367327340: 1 recorded sighting(s)
+- MMSI 367328510: 1 recorded sighting(s)
+- MMSI 367337510: 2 recorded sighting(s)
+- MMSI 367345050: 2 recorded sighting(s)
+- MMSI 367352670: 2 recorded sighting(s)
+- MMSI 367367880: 2 recorded sighting(s)
+- MMSI 367368180: 2 recorded sighting(s)
+- MMSI 367378410: 2 recorded sighting(s)
+- MMSI 367380940: 2 recorded sighting(s)
+- MMSI 367381750: 2 recorded sighting(s)
+- MMSI 367393250: 2 recorded sighting(s)
+- MMSI 367393270: 2 recorded sighting(s)
+- MMSI 367394780: 2 recorded sighting(s)
+- MMSI 367395280: 2 recorded sighting(s)
+- MMSI 367396790: 2 recorded sighting(s)
+- MMSI 367404740: 2 recorded sighting(s)
+- MMSI 367404860: 2 recorded sighting(s)
+- MMSI 367408930: 2 recorded sighting(s)
+- MMSI 367414180: 2 recorded sighting(s)
+- MMSI 367417780: 2 recorded sighting(s)
+- MMSI 367422010: 2 recorded sighting(s)
+- MMSI 367430660: 2 recorded sighting(s)
+- MMSI 367452280: 2 recorded sighting(s)
+- MMSI 367461940: 2 recorded sighting(s)
+- MMSI 367467080: 2 recorded sighting(s)
+- MMSI 367467120: 2 recorded sighting(s)
+- MMSI 367468890: 2 recorded sighting(s)
+- MMSI 367470460: 2 recorded sighting(s)
+- MMSI 367472050: 2 recorded sighting(s)
+- MMSI 367476990: 2 recorded sighting(s)
+- MMSI 367486370: 2 recorded sighting(s)
+- MMSI 367492920: 2 recorded sighting(s)
+- MMSI 367493670: 2 recorded sighting(s)
+- MMSI 367500580: 1 recorded sighting(s)
+- MMSI 367503980: 2 recorded sighting(s)
+- MMSI 367506190: 2 recorded sighting(s)
+- MMSI 367507960: 2 recorded sighting(s)
+- MMSI 367510010: 2 recorded sighting(s)
+- MMSI 367520510: 2 recorded sighting(s)
+- MMSI 367525340: 2 recorded sighting(s)
+- MMSI 367531160: 2 recorded sighting(s)
+- MMSI 367533910: 2 recorded sighting(s)
+- MMSI 367538260: 2 recorded sighting(s)
+- MMSI 367550710: 2 recorded sighting(s)
+- MMSI 367559940: 2 recorded sighting(s)
+- MMSI 367565520: 2 recorded sighting(s)
+- MMSI 367570320: 2 recorded sighting(s)
+- MMSI 367574410: 2 recorded sighting(s)
+- MMSI 367574860: 2 recorded sighting(s)
+- MMSI 367576240: 2 recorded sighting(s)
+- MMSI 367580930: 2 recorded sighting(s)
+- MMSI 367586220: 2 recorded sighting(s)
+- MMSI 367588190: 2 recorded sighting(s)
+- MMSI 367589030: 1 recorded sighting(s)
+- MMSI 367593450: 2 recorded sighting(s)
+- MMSI 367599960: 2 recorded sighting(s)
+- MMSI 367602170: 2 recorded sighting(s)
+- MMSI 367606290: 2 recorded sighting(s)
+- MMSI 367606790: 2 recorded sighting(s)
+- MMSI 367616090: 2 recorded sighting(s)
+- MMSI 367616390: 2 recorded sighting(s)
+- MMSI 367616930: 2 recorded sighting(s)
+- MMSI 367621070: 2 recorded sighting(s)
+- MMSI 367621160: 2 recorded sighting(s)
+- MMSI 367621460: 2 recorded sighting(s)
+- MMSI 367625810: 2 recorded sighting(s)
+- MMSI 367627130: 2 recorded sighting(s)
+- MMSI 367627850: 2 recorded sighting(s)
+- MMSI 367632190: 2 recorded sighting(s)
+- MMSI 367632370: 2 recorded sighting(s)
+- MMSI 367636660: 2 recorded sighting(s)
+- MMSI 367637390: 2 recorded sighting(s)
+- MMSI 367641760: 2 recorded sighting(s)
+- MMSI 367642530: 2 recorded sighting(s)
+- MMSI 367642570: 2 recorded sighting(s)
+- MMSI 367642860: 2 recorded sighting(s)
+- MMSI 367642960: 2 recorded sighting(s)
+- MMSI 367644720: 2 recorded sighting(s)
+- MMSI 367645910: 2 recorded sighting(s)
+- MMSI 367647270: 2 recorded sighting(s)
+- MMSI 367650150: 2 recorded sighting(s)
+- MMSI 367653670: 2 recorded sighting(s)
+- MMSI 367654170: 2 recorded sighting(s)
+- MMSI 367655170: 2 recorded sighting(s)
+- MMSI 367656250: 2 recorded sighting(s)
+- MMSI 367657060: 2 recorded sighting(s)
+- MMSI 367660860: 2 recorded sighting(s)
+- MMSI 367661090: 2 recorded sighting(s)
+- MMSI 367661930: 2 recorded sighting(s)
+- MMSI 367663980: 2 recorded sighting(s)
+- MMSI 367666020: 2 recorded sighting(s)
+- MMSI 367666080: 2 recorded sighting(s)
+- MMSI 367669070: 2 recorded sighting(s)
+- MMSI 367669230: 2 recorded sighting(s)
+- MMSI 367670040: 2 recorded sighting(s)
+- MMSI 367672140: 2 recorded sighting(s)
+- MMSI 367676540: 2 recorded sighting(s)
+- MMSI 367681720: 2 recorded sighting(s)
+- MMSI 367682780: 2 recorded sighting(s)
+- MMSI 367682910: 2 recorded sighting(s)
+- MMSI 367688000: 2 recorded sighting(s)
+- MMSI 367691110: 2 recorded sighting(s)
+- MMSI 367692520: 2 recorded sighting(s)
+- MMSI 367693690: 2 recorded sighting(s)
+- MMSI 367697580: 2 recorded sighting(s)
+- MMSI 367702980: 2 recorded sighting(s)
+- MMSI 367704790: 2 recorded sighting(s)
+- MMSI 367705180: 2 recorded sighting(s)
+- MMSI 367709320: 2 recorded sighting(s)
+- MMSI 367711690: 2 recorded sighting(s)
+- MMSI 367717020: 2 recorded sighting(s)
+- MMSI 367719100: 2 recorded sighting(s)
+- MMSI 367719640: 2 recorded sighting(s)
+- MMSI 367724740: 2 recorded sighting(s)
+- MMSI 367727960: 2 recorded sighting(s)
+- MMSI 367732480: 2 recorded sighting(s)
+- MMSI 367733880: 2 recorded sighting(s)
+- MMSI 367743280: 2 recorded sighting(s)
+- MMSI 367744470: 2 recorded sighting(s)
+- MMSI 367751940: 2 recorded sighting(s)
+- MMSI 367753570: 2 recorded sighting(s)
+- MMSI 367755610: 2 recorded sighting(s)
+- MMSI 367758240: 2 recorded sighting(s)
+- MMSI 367763560: 2 recorded sighting(s)
+- MMSI 367765860: 2 recorded sighting(s)
+- MMSI 367767350: 2 recorded sighting(s)
+- MMSI 367769740: 2 recorded sighting(s)
+- MMSI 367770690: 2 recorded sighting(s)
+- MMSI 367776050: 2 recorded sighting(s)
+- MMSI 367778930: 2 recorded sighting(s)
+- MMSI 367790860: 2 recorded sighting(s)
+- MMSI 367791180: 2 recorded sighting(s)
+- MMSI 367791650: 2 recorded sighting(s)
+- MMSI 367791820: 2 recorded sighting(s)
+- MMSI 367796460: 2 recorded sighting(s)
+- MMSI 368000890: 2 recorded sighting(s)
+- MMSI 368006740: 2 recorded sighting(s)
+- MMSI 368008180: 2 recorded sighting(s)
+- MMSI 368010330: 2 recorded sighting(s)
+- MMSI 368011010: 2 recorded sighting(s)
+- MMSI 368011930: 2 recorded sighting(s)
+- MMSI 368014440: 2 recorded sighting(s)
+- MMSI 368021110: 2 recorded sighting(s)
+- MMSI 368024590: 2 recorded sighting(s)
+- MMSI 368024740: 2 recorded sighting(s)
+- MMSI 368027890: 2 recorded sighting(s)
+- MMSI 368031490: 2 recorded sighting(s)
+- MMSI 368032550: 2 recorded sighting(s)
+- MMSI 368032910: 2 recorded sighting(s)
+- MMSI 368036440: 2 recorded sighting(s)
+- MMSI 368037690: 2 recorded sighting(s)
+- MMSI 368040680: 2 recorded sighting(s)
+- MMSI 368047040: 2 recorded sighting(s)
+- MMSI 368048380: 2 recorded sighting(s)
+- MMSI 368051830: 1 recorded sighting(s)
+- MMSI 368059280: 2 recorded sighting(s)
+- MMSI 368064650: 2 recorded sighting(s)
+- MMSI 368066260: 2 recorded sighting(s)
+- MMSI 368067370: 2 recorded sighting(s)
+- MMSI 368071660: 2 recorded sighting(s)
+- MMSI 368073090: 2 recorded sighting(s)
+- MMSI 368073410: 2 recorded sighting(s)
+- MMSI 368073680: 2 recorded sighting(s)
+- MMSI 368074370: 2 recorded sighting(s)
+- MMSI 368076520: 2 recorded sighting(s)
+- MMSI 368078070: 2 recorded sighting(s)
+- MMSI 368084540: 2 recorded sighting(s)
+- MMSI 368085340: 2 recorded sighting(s)
+- MMSI 368088820: 2 recorded sighting(s)
+- MMSI 368089050: 2 recorded sighting(s)
+- MMSI 368090330: 2 recorded sighting(s)
+- MMSI 368090380: 2 recorded sighting(s)
+- MMSI 368092130: 2 recorded sighting(s)
+- MMSI 368101520: 2 recorded sighting(s)
+- MMSI 368104220: 2 recorded sighting(s)
+- MMSI 368106450: 2 recorded sighting(s)
+- MMSI 368106540: 2 recorded sighting(s)
+- MMSI 368111810: 2 recorded sighting(s)
+- MMSI 368112360: 2 recorded sighting(s)
+- MMSI 368114150: 2 recorded sighting(s)
+- MMSI 368117610: 2 recorded sighting(s)
+- MMSI 368117820: 2 recorded sighting(s)
+- MMSI 368117830: 2 recorded sighting(s)
+- MMSI 368118630: 2 recorded sighting(s)
+- MMSI 368119780: 2 recorded sighting(s)
+- MMSI 368121180: 2 recorded sighting(s)
+- MMSI 368121980: 2 recorded sighting(s)
+- MMSI 368125540: 2 recorded sighting(s)
+- MMSI 368126590: 2 recorded sighting(s)
+- MMSI 368129380: 2 recorded sighting(s)
+- MMSI 368131680: 2 recorded sighting(s)
+- MMSI 368136440: 2 recorded sighting(s)
+- MMSI 368136950: 2 recorded sighting(s)
+- MMSI 368139590: 2 recorded sighting(s)
+- MMSI 368141710: 2 recorded sighting(s)
+- MMSI 368146890: 2 recorded sighting(s)
+- MMSI 368148950: 2 recorded sighting(s)
+- MMSI 368152670: 2 recorded sighting(s)
+- MMSI 368153940: 2 recorded sighting(s)
+- MMSI 368154350: 2 recorded sighting(s)
+- MMSI 368155570: 2 recorded sighting(s)
+- MMSI 368158150: 2 recorded sighting(s)
+- MMSI 368159190: 2 recorded sighting(s)
+- MMSI 368164530: 2 recorded sighting(s)
+- MMSI 368164540: 2 recorded sighting(s)
+- MMSI 368165770: 2 recorded sighting(s)
+- MMSI 368171260: 2 recorded sighting(s)
+- MMSI 368171390: 2 recorded sighting(s)
+- MMSI 368172870: 2 recorded sighting(s)
+- MMSI 368174350: 2 recorded sighting(s)
+- MMSI 368180040: 2 recorded sighting(s)
+- MMSI 368180390: 2 recorded sighting(s)
+- MMSI 368190590: 2 recorded sighting(s)
+- MMSI 368192980: 2 recorded sighting(s)
+- MMSI 368200240: 2 recorded sighting(s)
+- MMSI 368202310: 2 recorded sighting(s)
+- MMSI 368204860: 2 recorded sighting(s)
+- MMSI 368208010: 2 recorded sighting(s)
+- MMSI 368208950: 2 recorded sighting(s)
+- MMSI 368212610: 2 recorded sighting(s)
+- MMSI 368214080: 2 recorded sighting(s)
+- MMSI 368215830: 2 recorded sighting(s)
+- MMSI 368215840: 2 recorded sighting(s)
+- MMSI 368216620: 2 recorded sighting(s)
+- MMSI 368850000: 2 recorded sighting(s)
+- MMSI 368948000: 2 recorded sighting(s)
+- MMSI 369322000: 2 recorded sighting(s)
+- MMSI 369725000: 2 recorded sighting(s)
+- MMSI 369970408: 2 recorded sighting(s)
+- MMSI 370892000: 2 recorded sighting(s)
+- MMSI 370930000: 2 recorded sighting(s)
+- MMSI 371274000: 2 recorded sighting(s)
+- MMSI 371713000: 2 recorded sighting(s)
+- MMSI 372914000: 2 recorded sighting(s)
+- MMSI 373069000: 2 recorded sighting(s)
+- MMSI 374136000: 2 recorded sighting(s)
+- MMSI 374158000: 2 recorded sighting(s)
+- MMSI 374527000: 2 recorded sighting(s)
+- MMSI 376404000: 2 recorded sighting(s)
+- MMSI 377769000: 2 recorded sighting(s)
+- MMSI 378113463: 2 recorded sighting(s)
+- MMSI 414239000: 2 recorded sighting(s)
+- MMSI 414348000: 2 recorded sighting(s)
+- MMSI 414349000: 2 recorded sighting(s)
+- MMSI 414366000: 2 recorded sighting(s)
+- MMSI 431027000: 2 recorded sighting(s)
+- MMSI 431080000: 2 recorded sighting(s)
+- MMSI 431772000: 2 recorded sighting(s)
+- MMSI 441487000: 2 recorded sighting(s)
+- MMSI 477056400: 2 recorded sighting(s)
+- MMSI 477096300: 2 recorded sighting(s)
+- MMSI 477107200: 2 recorded sighting(s)
+- MMSI 477110700: 2 recorded sighting(s)
+- MMSI 477139200: 2 recorded sighting(s)
+- MMSI 477189300: 2 recorded sighting(s)
+- MMSI 477271300: 2 recorded sighting(s)
+- MMSI 477293900: 2 recorded sighting(s)
+- MMSI 477620700: 2 recorded sighting(s)
+- MMSI 477634700: 2 recorded sighting(s)
+- MMSI 477637600: 2 recorded sighting(s)
+- MMSI 477654500: 2 recorded sighting(s)
+- MMSI 477684600: 2 recorded sighting(s)
+- MMSI 477686700: 2 recorded sighting(s)
+- MMSI 477830800: 2 recorded sighting(s)
+- MMSI 477845600: 2 recorded sighting(s)
+- MMSI 477914200: 2 recorded sighting(s)
+- MMSI 518100533: 1 recorded sighting(s)
+- MMSI 538001664: 2 recorded sighting(s)
+- MMSI 538002953: 2 recorded sighting(s)
+- MMSI 538002955: 2 recorded sighting(s)
+- MMSI 538003817: 2 recorded sighting(s)
+- MMSI 538004329: 2 recorded sighting(s)
+- MMSI 538004784: 2 recorded sighting(s)
+- MMSI 538005503: 2 recorded sighting(s)
+- MMSI 538005592: 2 recorded sighting(s)
+- MMSI 538005994: 2 recorded sighting(s)
+- MMSI 538006207: 2 recorded sighting(s)
+- MMSI 538007596: 2 recorded sighting(s)
+- MMSI 538007622: 2 recorded sighting(s)
+- MMSI 538007692: 2 recorded sighting(s)
+- MMSI 538009073: 2 recorded sighting(s)
+- MMSI 538071492: 2 recorded sighting(s)
+- MMSI 563022200: 2 recorded sighting(s)
+- MMSI 563048400: 2 recorded sighting(s)
+- MMSI 563052600: 2 recorded sighting(s)
+- MMSI 563075900: 2 recorded sighting(s)
+- MMSI 563076400: 2 recorded sighting(s)
+- MMSI 563079000: 2 recorded sighting(s)
+- MMSI 563118100: 2 recorded sighting(s)
+- MMSI 563131600: 2 recorded sighting(s)
+- MMSI 563313000: 2 recorded sighting(s)
+- MMSI 564853000: 2 recorded sighting(s)
+- MMSI 565155000: 2 recorded sighting(s)
+- MMSI 565425000: 2 recorded sighting(s)
+- MMSI 565565000: 2 recorded sighting(s)
+- MMSI 565747000: 2 recorded sighting(s)
+- MMSI 566828000: 2 recorded sighting(s)
+- MMSI 636013530: 2 recorded sighting(s)
+- MMSI 636014128: 2 recorded sighting(s)
+- MMSI 636014430: 2 recorded sighting(s)
+- MMSI 636014690: 2 recorded sighting(s)
+- MMSI 636015660: 2 recorded sighting(s)
+- MMSI 636015806: 2 recorded sighting(s)
+- MMSI 636015950: 2 recorded sighting(s)
+- MMSI 636016179: 2 recorded sighting(s)
+- MMSI 636016203: 2 recorded sighting(s)
+- MMSI 636016988: 2 recorded sighting(s)
+- MMSI 636017730: 2 recorded sighting(s)
+- MMSI 636017857: 2 recorded sighting(s)
+- MMSI 636018271: 2 recorded sighting(s)
+- MMSI 636018276: 2 recorded sighting(s)
+- MMSI 636018471: 2 recorded sighting(s)
+- MMSI 636019086: 2 recorded sighting(s)
+- MMSI 636019984: 2 recorded sighting(s)
+- MMSI 636020912: 2 recorded sighting(s)
+- MMSI 636021005: 2 recorded sighting(s)
+- MMSI 636090862: 2 recorded sighting(s)
+- MMSI 636091232: 2 recorded sighting(s)
+- MMSI 636091385: 2 recorded sighting(s)
+- MMSI 636091473: 2 recorded sighting(s)
+- MMSI 636091959: 2 recorded sighting(s)
+
+## Forecast (Stage 3)
+- Mode: reanalysis-backtest
+- +24h: spread 24.499973865408997 km², beached 0.0
+- +48h: spread 37.999960631859494 km², beached 0.0
+
+## Response priority
+- Priority: high
+- protected area 1.5 km away
+- 47 IUCN-threatened species recorded nearby
+- Nearest protected area: Least Tern Natural Preserve (1.52 km)
+- Species recorded: 3679, IUCN-threatened: 47 — Haliotis fulgens (CR), Haliotis corrugata (CR), Sebastes paucispinis (CR), Haliotis cracherodii (CR), Stereolepis gigas (CR)
+- Fishing effort (2025-12-15/2026-12-15): 535.6 h, 18 vessels
+
+## Response tactics
+- Sea state at detection: wind 4.665 m/s, waves 0.86 m, current 0.051 m/s
+- dispersant: marginal (ITOPF TIP 4 (dispersants); NOAA ORR 'Characteristics of Response Strategies' (oil viscosity unknown, not checked))
+- in_situ_burn: meets threshold (NOAA ORR 'Characteristics of Response Strategies' (oil thickness not modeled by this pipeline))
+- natural_attenuation: not recommended (ITOPF TIP 2 (weathering) (too slow to rely on for short-term response))
+
+## Uncertainty
+- heuristic: posteriors are uncalibrated scenario weights, not measured probabilities
+- [caveat/metocean_fallback] Metocean download failed (HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/d61d9909-e477-47de-ac7f-d6133acb0250/results
+The job has been rejected
+Maximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially); zero wind/current used, drift is diffusion only.
+- [info/dense_traffic] Dense traffic (49754 candidates): particles per candidate cut to 10.
+- [info/other] Dense traffic: some vessel reaches fit 0.91 against displaced copies of the slick by coincidence alone, so a good fit is weak evidence and the no-vessel hypothesis is scored against it.
+- [info/ais_gap] MMSI 338222231: AIS silent 2021-10-02T18:48:34+00:00 to 2021-10-02T23:19:55+00:00; track interpolated as a straight line.
+- [info/ais_gap] MMSI 367720740: AIS silent 2021-10-02T18:49:32+00:00 to 2021-10-02T23:58:27+00:00; track interpolated as a straight line.
+- [info/ais_gap] MMSI 367468470: AIS silent 2021-10-02T16:19:06+00:00 to 2021-10-03T01:42:21+00:00; track interpolated as a straight line.
+- [caveat/response_data_gap] Response data unavailable — coordinating_authority: slick is outside Indian waters, no ICG region applies
+- [caveat/detector_method] Slick outlines come from rule-based SAR dark-spot detection (at least 4 dB of backscatter damping with a sharp boundary, not touching land or swath edges), not from a trained classifier. Natural films and sharp low-wind areas can still pass; faint sheens damping less than ~3 dB are not detected.
+
+## Scope
+- Investigative evidence packet, not proof of liability.
+
+## Chain of custody
+- stage1.geojson (6119 bytes): sha256 9aa00d167fdc06ba946e578e3f1c22ef53c8be919c614a2b5b5dad4c53bde8a4
+- attribution.json (4951710 bytes): sha256 03eba9f58931ab7871a392ca2a2f853d96226865aca154ad9f9eefc847a991ae
+
+## Certification
+- Document ID: 20211003T014952_33.621_-117.981-2026-12-20T17:08:12.853162+00:00
+- This packet was compiled automatically from the pipeline artifacts listed under Chain of custody. It is an investigative aid, not a certified survey or a legal determination of liability.

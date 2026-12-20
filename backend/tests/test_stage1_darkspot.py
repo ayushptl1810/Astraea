@@ -33,6 +33,23 @@ def test_sharp_slick_accepted_soft_lowwind_patch_and_coastal_lee_rejected():
     assert "touches_no_data" in reasons
 
 
+def test_calm_harbour_behind_land_is_rejected_but_identical_open_water_slick_is_kept():
+    vv = _sea(shape=(700, 700), seed=3)
+    valid = np.ones(vv.shape, bool)
+    valid[:200, :] = False  # land along the whole top edge, ~4 km of it
+    vv[250:262, 200:420] -= 7.0  # dark sharp blob 1 km below the land: a sheltered harbour basin
+    vv[600:612, 200:420] -= 7.0  # identical blob in open water, 8 km from land
+
+    mask, candidates = darkspot.detect(vv, valid, res_m=20.0)
+
+    assert mask[600:612, 220:400].mean() > 0.7
+    assert not mask[250:262, 200:420].any()
+    sheltered = [c for c in candidates if "sheltered_by_land" in c["rejected_because"]]
+    assert sheltered and all(c["shelter_frac"] > darkspot.MAX_SHELTER_FRAC for c in sheltered)
+    open_water = [c for c in candidates if c["accepted"]]
+    assert open_water and all(c["shelter_frac"] == 0.0 for c in open_water)
+
+
 def test_plain_sea_gives_nothing():
     vv = _sea(seed=1)
     mask, candidates = darkspot.detect(vv, np.ones(vv.shape, bool), res_m=20.0)

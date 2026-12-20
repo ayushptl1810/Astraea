@@ -1,0 +1,34 @@
+{
+  "location": {
+    "longitude": -117.98093,
+    "latitude": 33.62146
+  },
+  "at_time": "2021-10-03T01:49:52+00:00",
+  "conditions": {
+    "wind_speed_ms": 4.665,
+    "wave_height_m": 0.86,
+    "current_speed_ms": 0.051
+  },
+  "tactics": [
+    {
+      "tactic": "dispersant",
+      "confidence": "marginal",
+      "source": "ITOPF TIP 4 (dispersants); NOAA ORR 'Characteristics of Response Strategies' (oil viscosity unknown, not checked)"
+    },
+    {
+      "tactic": "in_situ_burn",
+      "confidence": "meets threshold",
+      "source": "NOAA ORR 'Characteristics of Response Strategies' (oil thickness not modeled by this pipeline)"
+    },
+    {
+      "tactic": "natural_attenuation",
+      "confidence": "not recommended",
+      "source": "ITOPF TIP 2 (weathering) (too slow to rely on for short-term response)"
+    }
+  ],
+  "coordinating_authority": null,
+  "cross_border": null,
+  "gaps": [
+    "coordinating_authority: slick is outside Indian waters, no ICG region applies"
+  ]
+}

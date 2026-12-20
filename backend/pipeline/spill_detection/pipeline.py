@@ -34,9 +34,15 @@ def _pixel_size_m(transform, crs) -> float:
 
 
 def _detect_darkspot(img, valid, transform, crs):
-    from backend.pipeline.spill_detection import darkspot
+    from backend.pipeline.spill_detection import darkspot, harbours
 
-    mask, candidates = darkspot.detect(img[..., 0], valid, _pixel_size_m(transform, crs))
+    exclude, harbour_filter = None, "disabled"
+    if harbours.enabled():
+        try:
+            exclude, harbour_filter = harbours.zone_mask(valid.shape, transform, crs), "applied"
+        except Exception as error:  # reported in quality, never silently skipped
+            harbour_filter = f"unavailable: {type(error).__name__}: {error}"
+    mask, candidates = darkspot.detect(img[..., 0], valid, _pixel_size_m(transform, crs), exclude)
     features = darkspot.features(mask, candidates, transform, crs)
     # a real slick in a ~40 km AOI can cover several % of it; the U-Net's 0.5% "broad
     # output" limit and VH-floor check guard against model failure modes, not this one
@@ -47,7 +53,12 @@ def _detect_darkspot(img, valid, transform, crs):
     for c in candidates:
         for reason in c["rejected_because"]:
             rejected[reason] = rejected.get(reason, 0) + 1
-    quality.update(detector="darkspot", candidates_considered=len(candidates), candidates_rejected=rejected)
+    quality.update(
+        detector="darkspot",
+        candidates_considered=len(candidates),
+        candidates_rejected=rejected,
+        harbour_filter=harbour_filter,
+    )
     return mask, features, quality
 
 

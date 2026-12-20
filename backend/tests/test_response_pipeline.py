@@ -113,3 +113,19 @@ def test_respond_reports_metocean_failure_as_gap(tmp_path, monkeypatch):
     assert result["tactics"] is None and result["coordinating_authority"] is None
     assert any("CDS unreachable" in gap for gap in result["gaps"])
     assert any("outside Indian waters" in gap for gap in result["gaps"])
+
+
+def test_covering_cache_reuses_stage2_file_that_contains_the_slick(tmp_path):
+    import pandas as pd
+    from shapely.geometry import Point
+
+    from backend.pipeline.response.pipeline import _covering
+
+    when = pd.Timestamp("2021-10-03T01:49:52", tz="UTC")
+    inside = tmp_path / "20211003T014952_33.711_-118.170_wind.nc"
+    xr.Dataset(
+        {"u10": (("time", "latitude", "longitude"), np.zeros((2, 2, 2)))},
+        coords={"time": pd.to_datetime(["2021-10-02", "2021-10-04"]), "latitude": [33.0, 34.0], "longitude": [-119.0, -117.0]},
+    ).to_netcdf(inside)
+    assert _covering(str(tmp_path), when, "wind", Point(-117.98, 33.62)) == str(inside)
+    assert _covering(str(tmp_path), when, "wind", Point(-110.0, 33.62)) is None

@@ -36,17 +36,18 @@ def _register_fake_run(app, label=ULYSSE):
 
 
 GRANDE = "GRANDE-AMERICA-2019-03-12"
+HUNTINGTON = "HUNTINGTON-BEACH-2021-10-03"
 
 
-def test_catalog_serves_both_scenes(tmp_path):
+def test_catalog_serves_all_scenes(tmp_path):
     response = TestClient(create_app(tmp_path)).get("/api/v1/demo-scenes")
 
     assert response.status_code == 200
     scenes = response.json()["scenes"]
-    assert [scene["id"] for scene in scenes] == [ULYSSE, GRANDE]
+    assert [scene["id"] for scene in scenes] == [ULYSSE, GRANDE, HUNTINGTON]
     for scene in scenes:
         backend = scene["backend"]
-        assert backend["sarProductAvailable"] is True and backend["quicklookAvailable"] is True
+        assert backend["quicklookAvailable"] is True  # bundled with the seed, so CI has it
         assert backend["pipelineReady"] is False and scene["pipeline"] is None  # nothing registered in tmp store
         assert "path" not in backend
         assert scene["image"] == f"/api/v1/demo-scenes/{scene['id']}/quicklook"
@@ -58,7 +59,7 @@ def test_hidden_scene_is_not_listed_or_served(tmp_path, monkeypatch):
     hidden = [dict(scene, hidden=True) if scene["id"] == GRANDE else scene for scene in demo_scenes._SCENES]
     monkeypatch.setattr(demo_scenes, "_SCENES", hidden)
     client = TestClient(create_app(tmp_path))
-    assert [s["id"] for s in client.get("/api/v1/demo-scenes").json()["scenes"]] == [ULYSSE]
+    assert [s["id"] for s in client.get("/api/v1/demo-scenes").json()["scenes"]] == [ULYSSE, HUNTINGTON]
     assert client.get(f"/api/v1/demo-scenes/{GRANDE}/quicklook").status_code == 404
 
 

@@ -355,7 +355,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
     true,
   );
   const traceMode = scene.aisRecords > 0 ? "AIS" : "VALIDATION";
-  const selectedMarkerLabel = scene.aisRecords > 0 ? "DOCUMENTED AIS" : "SOURCE ID";
+  const selectedMarkerLabel = scene.aisRecords > 0 ? "AIS TRACK" : "SOURCE ID";
 
   useEffect(() => {
     initialHoursRef.current = hours;
@@ -549,7 +549,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
       slickLabelRef.current = slickLabel;
       markerGroups.slick.push(slickLabel.element);
 
-      const sourceFixLabel = makeLabelMarker(`${scene.selectedVessel} / INCIDENT FIX`, "accent");
+      const sourceFixLabel = makeLabelMarker(scene.finding?.releaseLabel ?? `${scene.selectedVessel} / INCIDENT FIX`, "accent");
       sourceFixLabel.marker.setLngLat(scene.focus).addTo(map);
       sourceFixRef.current = sourceFixLabel;
       markerGroups.vessels.push(sourceFixLabel.element);
@@ -740,7 +740,8 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
         hours < scene.sourceArrivalHour ?
           `PREDICTED RELEASE ZONE / EVENT IN ${displayHours(scene.sourceArrivalHour - hours)}H`
         : hours === scene.sourceArrivalHour ?
-          `${scene.selectedVessel} / RELEASE EVENT`
+          `${scene.finding?.releaseLabel ?? scene.selectedVessel} / RELEASE EVENT`
+        : scene.finding ? scene.finding.releaseLabel
         : `${scene.selectedVessel} / REACHED FIX ${displayHours(hours - scene.sourceArrivalHour)}H AGO`;
     }
     if (approachLabelRef.current) {
@@ -785,7 +786,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
         <span>
           <i /> {replayDirection(hours)}
         </span>
-        <span>{scene.selectedVessel} / {selectedMarkerLabel}</span>
+        <span>{scene.finding ? "NO LISTED VESSEL" : scene.selectedVessel} / {selectedMarkerLabel}</span>
       </div>
       <div className="cesium-runtime-proof" aria-live="polite">
         <div className="cesium-runtime-proof-heading">

@@ -119,6 +119,15 @@ export type IncidentScene = {
   context: string;
   limitation: string;
   motionDisclosure: string;
+  finding?: {
+    headline: string;
+    cardLabel: string;
+    cardName: string;
+    cardMeta: string;
+    cardFoot: string;
+    releaseLabel: string;
+    story: string;
+  };
   vessels: RealVessel[];
   selectedVesselData: RealVessel;
   backend: BackendSceneStatus;

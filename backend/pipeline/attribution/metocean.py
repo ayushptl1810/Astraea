@@ -101,10 +101,49 @@ def fetch_wind(bbox, t_start, t_end, path) -> str:
     return path
 
 
+CMEMS_WAVE_DATASET = "cmems_mod_glo_wav_my_0.2deg_PT3H-i"
+
+
 def fetch_waves(bbox, t_start, t_end, path) -> str:
-    """Fetch ERA5 significant combined wave height into a cached NetCDF file."""
+    """Significant wave height cached as ``swh``: ERA5 first, CMEMS wave reanalysis if CDS fails.
+
+    CDS queues can reject or stall; the CMEMS reanalysis (VHM0) is an independent source
+    of the same quantity, so a CDS outage does not blank the sea state.
+    """
     if os.path.exists(path):
         return path
+    try:
+        return _fetch_waves_era5(bbox, t_start, t_end, path)
+    except Exception:
+        return _fetch_waves_cmems(bbox, t_start, t_end, path)
+
+
+def _fetch_waves_cmems(bbox, t_start, t_end, path) -> str:
+    import copernicusmarine
+
+    raw = path + ".cmems.nc"
+    pad = pd.Timedelta(hours=6)
+    copernicusmarine.subset(
+        dataset_id=CMEMS_WAVE_DATASET,
+        variables=["VHM0"],
+        minimum_longitude=bbox[0],
+        maximum_longitude=bbox[2],
+        minimum_latitude=bbox[1],
+        maximum_latitude=bbox[3],
+        start_datetime=(t_start - pad).strftime("%Y-%m-%dT%H:%M:%S"),
+        end_datetime=(t_end + pad).strftime("%Y-%m-%dT%H:%M:%S"),
+        output_filename=os.path.basename(raw),
+        output_directory=os.path.dirname(raw) or ".",
+    )
+    with xr.open_dataset(raw) as ds:
+        out = ds.load().rename({"VHM0": "swh"})
+    out["swh"].attrs.update(standard_name="sea_surface_wave_significant_height", units="m")
+    out.to_netcdf(path)
+    os.remove(raw)
+    return path
+
+
+def _fetch_waves_era5(bbox, t_start, t_end, path) -> str:
     import cdsapi
 
     days = pd.date_range(t_start.normalize(), t_end.normalize(), freq="D")

@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 import xarray as xr
 from pyproj import Transformer
+from shapely.affinity import translate
 from shapely.geometry import shape
 from shapely.ops import transform as shapely_transform
 from shapely.ops import unary_union
@@ -120,8 +121,15 @@ def run(
             best[candidate.mmsi] = {**score, "candidate": candidate, "slice": particle_slice}
 
     features = {mmsi: ais.behaviour_features(tracks[mmsi], cfg) for mmsi in best}
-    ranking, null_posterior = posterior.rank(best, features, cfg)
+    chance_fit = _chance_fit(slick, footprint, bounds, len(hypotheses), longitude, latitude, cfg)
+    ranking, null_posterior = posterior.rank(best, features, cfg, chance_fit)
     output["null_hypothesis"]["posterior"] = null_posterior
+    output["null_hypothesis"]["chance_fit"] = chance_fit
+    if chance_fit is not None and chance_fit > cfg.null_fit:
+        disclosures.append(
+            f"Dense traffic: some vessel reaches fit {chance_fit:.2f} against displaced copies of the slick by "
+            "coincidence alone, so a good fit is weak evidence and the no-vessel hypothesis is scored against it."
+        )
     output["ranking"] = [
         _vessel_record(item, best[item["mmsi"]], tracks[item["mmsi"]], cfg) for item in ranking
     ]
@@ -131,6 +139,36 @@ def run(
                 f"MMSI {record['mmsi']}: AIS silent {start} to {end}; track interpolated as a straight line."
             )
     return _finish(output, out_dir, _particles(ranking, best, seeds, longitude, latitude, detection_time), started)
+
+
+def _chance_fit(slick, footprint, bounds, n_hypotheses, longitude, latitude, cfg) -> float | None:
+    """Mean over displaced slick copies of the best fit any candidate reaches (the look-elsewhere null).
+
+    Copies that land on land or outside the scene are skipped; returns None if none stay in open water.
+    """
+    centroid = slick.centroid
+    projection = f"+proj=aeqd +lat_0={centroid.y} +lon_0={centroid.x} +units=m"
+    forward = Transformer.from_crs("EPSG:4326", projection, always_xy=True).transform
+    back = Transformer.from_crs(projection, "EPSG:4326", always_xy=True).transform
+    slick_m = shapely_transform(forward, slick)
+    rng = np.random.default_rng(cfg.seed + 1)
+    fits: list[float] = []
+    for _ in range(cfg.null_shifts * 5):
+        distance = rng.uniform(cfg.null_shift_min_m, cfg.null_shift_max_m)
+        angle = rng.uniform(0.0, 2 * np.pi)
+        moved = shapely_transform(back, translate(slick_m, distance * np.cos(angle), distance * np.sin(angle)))
+        if footprint is not None and not footprint.contains(moved):
+            continue
+        scorer = Scorer(moved, footprint, cfg)
+        fits.append(
+            max(
+                scorer.score(longitude[int(bounds[i]) : int(bounds[i + 1])], latitude[int(bounds[i]) : int(bounds[i + 1])])["fit"]
+                for i in range(n_hypotheses)
+            )
+        )
+        if len(fits) == cfg.null_shifts:
+            break
+    return float(np.mean(fits)) if fits else None
 
 
 def cluster_features(features: list[dict], gap_m: float) -> list[list[dict]]:

@@ -25,16 +25,20 @@ from backend.services.pipeline_runner import (
     run_tracking,
 )
 
-CASES = ("grande-america", "felicity-ace", "ulysse-csl-virginia")
+CASES = ("grande-america", "felicity-ace", "ulysse-csl-virginia", "huntington-beach-2021")
 REAL_CASES = DATA_ROOT / "real_cases"
 TRACKING_DB = REAL_CASES / "run_tracking.db"
 
 
-def run_case(case: str) -> dict:
+def run_case(case: str, constant_current=None, constant_wind=None) -> dict:
     case_dir = REAL_CASES / case
     run_dir = case_dir / "run"
-    scene = run_scene(str(run_dir / "stage1.geojson"), str(case_dir / "ais.synthetic.csv"), str(run_dir / "stage2"))
-    options = PipelineOptions(is_synthetic=True)
+    real_ais = case_dir / "ais.csv"  # real NOAA AIS (fetch_noaa_ais.py) wins over the synthetic harness
+    ais_path = real_ais if real_ais.is_file() else case_dir / "ais.synthetic.csv"
+    scene = run_scene(str(run_dir / "stage1.geojson"), str(ais_path), str(run_dir / "stage2"))
+    options = PipelineOptions(
+        is_synthetic=not real_ais.is_file(), constant_current=constant_current, constant_wind=constant_wind
+    )
     summary = {"case": case, "metocean": scene["metocean"], "disclosures": scene["disclosures"], "incidents": []}
     for incident in scene["incidents"]:
         incident_dir = run_dir / "stage2" / incident["incident"]
@@ -61,8 +65,12 @@ def run_case(case: str) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("cases", nargs="*", default=list(CASES))
-    for case in parser.parse_args().cases:
-        run_case(case)
+    # Skip the forecast-window ERA5/CMEMS download (the CDS queue can stall for hours).
+    parser.add_argument("--constant-current", nargs=2, type=float, metavar=("U", "V"))
+    parser.add_argument("--constant-wind", nargs=2, type=float, metavar=("U", "V"))
+    args = parser.parse_args()
+    for case in args.cases:
+        run_case(case, args.constant_current and tuple(args.constant_current), args.constant_wind and tuple(args.constant_wind))
 
 
 if __name__ == "__main__":

@@ -290,9 +290,7 @@
     "window": "2025-09-22/2026-09-22"
   },
   "protected_areas": [],
-  "gaps": [
-    "protected_areas: RuntimeError: Overpass unavailable: The read operation timed out"
-  ],
+  "gaps": [],
   "sources": {
     "protected_areas": "OpenStreetMap (Overpass)",
     "species": "OBIS (IUCN red-list categories)",
