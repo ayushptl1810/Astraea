@@ -56,6 +56,11 @@ function replayDirection(hours: number) {
 }
 
 function slickState(scene: IncidentScene, hours: number) {
+  if (scene.finding) {
+    if (hours < 0) return "PIPELINE LEAK / BEFORE THE SAR PASS";
+    if (hours === 0) return "OIL FOOTPRINT / SAR ANCHOR";
+    return `OIL DRIFTING / ${displayHours(hours)}H AFTER SAR`;
+  }
   if (hours < scene.sourceArrivalHour) {
     return `PREDICTED SPILL ZONE / EVENT IN ${displayHours(scene.sourceArrivalHour - hours)}H`;
   }
@@ -507,6 +512,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
       // --- vessel tracks ---
       const trackFeatures: GeoJSON.Feature[] = [];
       scene.vessels.forEach((vessel) => {
+        if (scene.finding) return; // no vessel is attributed, so no vessel track is drawn
         if (vessel.selected) {
           const { approach, forward } = incidentPathParts(vessel, scene.focus);
           trackFeatures.push({
@@ -555,6 +561,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
       markerGroups.vessels.push(sourceFixLabel.element);
 
       scene.vessels.forEach((vessel) => {
+        if (scene.finding) return;
         if (vessel.selected) {
           const { approach, forward } = incidentPathParts(vessel, scene.focus);
           const approach0 = makeLabelMarker(`BACKWARD / ${approach.length} ${traceMode} FIXES`, "accent");
@@ -722,7 +729,8 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
         slickLabelRef.current.marker.setLngLat([oilLongitude, oilLatitude]);
       }
       slickLabelRef.current.element.textContent =
-        hours < scene.sourceArrivalHour ?
+        scene.finding ? slickState(scene, hours)
+        : hours < scene.sourceArrivalHour ?
           `PREDICTED SPILL ZONE / EVENT IN ${displayHours(scene.sourceArrivalHour - hours)}H`
         : hours === scene.sourceArrivalHour ?
           "SPILL RELEASE / SOURCE AT FIX"
@@ -790,7 +798,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
       </div>
       <div className="cesium-runtime-proof" aria-live="polite">
         <div className="cesium-runtime-proof-heading">
-          <i /> {traceMode} TRACE ACTIVE
+          <i /> {scene.finding ? "SLICK DRIFT" : `${traceMode} TRACE`} ACTIVE
         </div>
         <strong>{slickState(scene, hours)}</strong>
         <span>
@@ -798,8 +806,9 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
           {formatCoordinate(selectedPosition[1], "N", "S")}
         </span>
         <small>
-          {scene.motionDisclosure} · {scene.selectedVesselData.path.length} sampled
-          route fixes · {scene.aisEvidenceLabel} · {replayMoment(hours)}
+          {scene.motionDisclosure} ·{" "}
+          {scene.finding ? "" : `${scene.selectedVesselData.path.length} sampled route fixes · `}
+          {scene.aisEvidenceLabel} · {replayMoment(hours)}
         </small>
       </div>
       <div className="cesium-map-legend" aria-label="Map layer legend">
@@ -814,14 +823,18 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
         <span>
           <i className="legend-swatch legend-swatch--oil" /> {scene.pipeline ? "Forecast 50% / 90% particle cells / Stage 3" : scene.slickPath.length > 1 ? "Oil footprint / forward" : "Documented oil footprint"}
         </span>
-        <span>
-          <i className="legend-swatch legend-swatch--approach" /> {traceMode} approach /
-          backward
-        </span>
-        <span>
-          <i className="legend-swatch legend-swatch--forward" /> {traceMode} after fix /
-          forward
-        </span>
+        {!scene.finding && (
+          <>
+            <span>
+              <i className="legend-swatch legend-swatch--approach" /> {traceMode} approach /
+              backward
+            </span>
+            <span>
+              <i className="legend-swatch legend-swatch--forward" /> {traceMode} after fix /
+              forward
+            </span>
+          </>
+        )}
       </div>
       <div className="map-attribution">© Esri World Imagery · OpenStreetMap boundary data</div>
     </div>

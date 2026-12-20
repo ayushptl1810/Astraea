@@ -71,7 +71,7 @@ export type PipelineSummary = {
   /** Oil from the source into the SAR slick: backtracked particles, 2 h frames up to 0 h. */
   hindcast: {
     method: string;
-    reconnection: { median_gap_km: number; within_2km: number; within_5km: number; within_10km: number };
+    reconnection: { median_gap_km: number; within_2km: number; within_5km: number; within_10km: number } | null;
     frames: Array<{ hours: number; points: GeoPoint[] }>;
   } | null;
 };

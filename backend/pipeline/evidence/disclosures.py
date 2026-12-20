@@ -76,6 +76,17 @@ UNSEEN_RELEASE_MIN_H = 6.0  # below this the observed oil spans essentially the 
 def replay_disclosures(hindcast: dict) -> list[Disclosure]:
     """What the source -> SAR replay imposes, and which release period SAR cannot confirm."""
 
+    if hindcast.get("source") is None:
+        return [
+            Disclosure(
+                severity="caveat",
+                category="forward_replay_only",
+                message=(
+                    "Forward replay only: the release point is not published, so the oil is not traced back to a "
+                    "source. Particles are seeded in the detected slick and drifted under the forecast's metocean."
+                ),
+            )
+        ]
     reconnection = hindcast.get("reconnection") or {}
     items = [
         Disclosure(

@@ -2195,6 +2195,10 @@ a {
 .candidate-bar span { display: block; width: 72%; height: 100%; background: var(--workbench-cyan); }
 .candidate-foot { display: flex; justify-content: space-between; margin-top: 0.65rem; color: var(--quiet); font-family: var(--font-ui); font-size: 0.57rem; }
 .candidate-foot strong { color: var(--muted); font-weight: 500; }
+.candidate-ranking { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; gap: 0.3rem; }
+.candidate-ranking li { display: flex; justify-content: space-between; color: var(--quiet); font-family: var(--font-ui); font-size: 0.6rem; }
+.candidate-ranking strong { color: var(--muted); font-weight: 500; }
+.candidate-case-link { display: inline-block; margin-top: 0.8rem; color: var(--workbench-cyan); font-family: var(--font-ui); font-size: 0.57rem; letter-spacing: 0.08em; text-decoration: none; }
 
 .null-posterior { margin-top: 1px; padding: 0.95rem; border: 1px solid var(--workbench-line-soft); background: rgba(255, 255, 255, 0.018); }
 .null-posterior-top { color: var(--workbench-rose); }

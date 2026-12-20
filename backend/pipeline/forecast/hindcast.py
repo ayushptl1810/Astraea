@@ -198,3 +198,41 @@ def run_incident(
     with open(os.path.join(incident_dir, "hindcast.json"), "w") as file:
         json.dump(result, file)
     return result
+
+
+def run_forward_only(
+    incident_dir: str, forward_readers, forward_hours: float = 48, n_particles: int = 1500, display_particles: int = 600,
+) -> dict:
+    """Particle replay forward from the SAR slick when the release point is not published.
+
+    No backtrack and no bridge: ``source`` is null and ``reconnection`` is null, so nothing
+    implies the oil was traced to a source. Writes hindcast.json in the same frame format.
+    """
+    with open(os.path.join(incident_dir, "attribution.json")) as file:
+        attribution = json.load(file)
+    with open(os.path.join(incident_dir, "stage1.geojson")) as file:
+        features = [f for f in json.load(file).get("features", []) if f.get("geometry")]
+    if not features:
+        raise ValueError("no Stage 1 slick to drift forward")
+    slick = unary_union([shape(f["geometry"]) for f in features])
+    T = pd.Timestamp(attribution["detection_time"])
+    lon, lat = seed_in_slick(slick, n_particles, np.random.default_rng(0))
+    shown = slice(0, min(display_particles, n_particles))
+    FLON, FLAT = forward(lon[shown], lat[shown], forward_readers, T, forward_hours)
+    frames = [_frame(0, lon[shown], lat[shown])]
+    for hours in range(DISPLAY_STEP_H, int(forward_hours) + 1, DISPLAY_STEP_H):
+        k = min(hours * FRAMES_PER_HOUR, FLON.shape[1] - 1)
+        frames.append(_frame(hours, FLON[:, k], FLAT[:, k]))
+    result = {
+        "method": "forward from SAR slick only (OpenDrift, Stage 3 drift); release point unpublished, so no backtrack",
+        "source": None,
+        "leadHours": 0.0,
+        "forwardHours": float(forward_hours),
+        "observedFromHours": 0,
+        "particles": int(n_particles),
+        "frames": frames,
+        "reconnection": None,
+    }
+    with open(os.path.join(incident_dir, "hindcast.json"), "w") as file:
+        json.dump(result, file)
+    return result

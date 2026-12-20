@@ -93,3 +93,10 @@ def test_no_unseen_release_disclosure_when_oil_is_visible_from_the_start():
 
     items = {d.category for d in replay_disclosures(dict(HINDCAST, observedFromHours=-26))}
     assert items == {"replay_bridge"}
+
+
+def test_forward_only_replay_does_not_claim_a_bridged_source():
+    from backend.pipeline.evidence.disclosures import replay_disclosures
+
+    items = replay_disclosures({"source": None, "reconnection": None, "leadHours": 0.0, "observedFromHours": 0})
+    assert [item.category for item in items] == ["forward_replay_only"]

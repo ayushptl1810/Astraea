@@ -202,13 +202,21 @@ export function IncidentWorkbench() {
           <div className="candidate-card-top"><span>{scene.finding?.cardLabel ?? "DOCUMENTED SOURCE VESSEL"}</span><span>SAR + CONTEXT</span></div>
           <div className="candidate-name">{scene.finding?.cardName ?? scene.selectedVessel}</div>
           <div className="candidate-meta">{scene.finding?.cardMeta ?? <>MMSI {scene.mmsi}&nbsp;&nbsp;·&nbsp;&nbsp;{scene.vesselType}</>}</div>
-          <div className="candidate-bar"><span style={{ width: "100%" }} /></div>
+          <div className="candidate-bar"><span style={{ width: scene.finding && scene.pipeline?.nullPosterior != null ? `${Math.round(scene.pipeline.nullPosterior * 100)}%` : "100%" }} /></div>
+          {scene.finding && scene.pipeline && (
+            <ul className="candidate-ranking" aria-label="Top ranked vessels">
+              {scene.pipeline.topCandidates.slice(0, 3).map((candidate) => (
+                <li key={candidate.mmsi}><span>{candidate.name ?? candidate.mmsi}</span><strong>{(candidate.posterior * 100).toFixed(1)}%</strong></li>
+              ))}
+            </ul>
+          )}
           <div className="candidate-foot"><span>{scene.finding ? "Context" : "Evidence window"}</span><strong>{scene.finding?.cardFoot ?? scene.lastPing}</strong></div>
           <div className="scene-selector-wrap scene-selector-wrap--card">
             <label htmlFor="incident-scene">CHOOSE A DOCUMENTED SCENE</label>
             <select id="incident-scene" className="scene-selector" value={scene.id} onChange={(event) => { setSceneId(event.target.value); setHours(0); setIsPlaying(false); }}>
               {scenes.map((candidate, index) => <option key={candidate.id} value={candidate.id}>{String(index + 1).padStart(2, "0")} / {candidate.name}</option>)}
             </select>
+            {scene.pipeline && <a className="candidate-case-link" href={`/case-files?case=${scene.id}`}>OPEN FULL CASE FILE →</a>}
             <small>BACKEND / {scene.backend.mode.toUpperCase()} · {scene.aisEvidenceLabel}</small>
           </div>
         </div>
@@ -244,7 +252,7 @@ export function IncidentWorkbench() {
         </aside>
 
         <section className="globe-panel" aria-label={`${scene.name} evidence replay`}>
-          <div className="globe-panel-header"><div><p className="workbench-kicker">02 / {traceMode} TRACE FROM THE SPILL</p><h2 className="globe-question">Trace backward. Trace forward.</h2><p className="globe-story">{replayStory(scene, hours)}</p><div className="globe-trace-logic" aria-label="Trace direction"><span className="globe-trace-logic-item globe-trace-logic-item--back"><i /> BACKWARD / APPROACH</span><span className="globe-trace-logic-anchor"><i /> SPILL ANCHOR</span><span className="globe-trace-logic-item globe-trace-logic-item--forward"><i /> FORWARD / AFTER</span></div><p className="globe-coordinates">{scene.eventTime} &nbsp; / &nbsp; {scene.latitude} &nbsp; {scene.longitude}</p></div><div className="globe-panel-actions"><button className="workbench-run-button" type="button" onClick={() => { setHours(TRACE_START_HOURS); setIsPlaying(true); }}><span className="workbench-run-icon" aria-hidden="true">↻</span>Trace both ways</button><button className={`layer-toggle ${showLayers ? "is-active" : ""}`} type="button" onClick={() => setShowLayers((current) => !current)} aria-expanded={showLayers}><span className="layer-toggle-icon" aria-hidden="true">◌</span>Layers</button></div></div>
+          <div className="globe-panel-header"><div><p className="workbench-kicker">02 / {scene.finding ? "SLICK DRIFT FROM THE SAR PASS" : `${traceMode} TRACE FROM THE SPILL`}</p><h2 className="globe-question">{scene.finding ? "Where the oil goes next." : "Trace backward. Trace forward."}</h2><p className="globe-story">{replayStory(scene, hours)}</p>{!scene.finding && <div className="globe-trace-logic" aria-label="Trace direction"><span className="globe-trace-logic-item globe-trace-logic-item--back"><i /> BACKWARD / APPROACH</span><span className="globe-trace-logic-anchor"><i /> SPILL ANCHOR</span><span className="globe-trace-logic-item globe-trace-logic-item--forward"><i /> FORWARD / AFTER</span></div>}<p className="globe-coordinates">{scene.eventTime} &nbsp; / &nbsp; {scene.latitude} &nbsp; {scene.longitude}</p></div><div className="globe-panel-actions"><button className="workbench-run-button" type="button" onClick={() => { setHours(TRACE_START_HOURS); setIsPlaying(true); }}><span className="workbench-run-icon" aria-hidden="true">↻</span>Trace both ways</button><button className={`layer-toggle ${showLayers ? "is-active" : ""}`} type="button" onClick={() => setShowLayers((current) => !current)} aria-expanded={showLayers}><span className="layer-toggle-icon" aria-hidden="true">◌</span>Layers</button></div></div>
 
           {showLayers && <div className="layer-popover"><p className="layer-popover-title">VISIBLE ON MAP</p>{layerOptions.map((layer) => <button className="layer-option" type="button" key={layer.id} onClick={() => toggleLayer(layer.id)} aria-pressed={layers[layer.id]}><span className={`layer-swatch layer-swatch--${layer.color}`} /><span>{layerLabel(layer.id, layer.label)}</span><span className={`layer-check ${layers[layer.id] ? "is-on" : ""}`}>{layers[layer.id] ? "✓" : ""}</span></button>)}</div>}
 

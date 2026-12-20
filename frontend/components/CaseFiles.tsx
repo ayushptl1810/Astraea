@@ -62,7 +62,12 @@ export function CaseFiles() {
           setState("empty");
           finish();
         } else {
-          setSelectedId(withRuns.find((candidate) => candidate.id === DEFAULT_DEMO_SCENE_ID)?.id ?? withRuns[0].id);
+          const requested = new URLSearchParams(window.location.search).get("case");
+          setSelectedId(
+            withRuns.find((candidate) => candidate.id === requested)?.id ??
+              withRuns.find((candidate) => candidate.id === DEFAULT_DEMO_SCENE_ID)?.id ??
+              withRuns[0].id,
+          );
         }
       })
       .catch((reason: unknown) => {
