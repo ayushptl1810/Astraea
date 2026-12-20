@@ -2,7 +2,7 @@
 
 Smart India Hackathon 2026 project (problem statement SIH26143). It takes a Sentinel-1 SAR scene, finds oil slicks, and simulates where each candidate vessel's discharge would have drifted. It then ranks the vessels by how well their simulated slick matches the one observed, and produces an evidence packet.
 
-**Live demo:** https://astraea-sih-26.vercel.app (backend on a free Render tier, so the first request after idle is slow)
+**Live demo:** https://astraea-sih-26.vercel.app · **API:** https://sih26-147.onrender.com (free Render tier, so the first request after idle is slow)
 
 ![Incident view for the Huntington Beach case: real Sentinel-1 scene, detected slick and the attribution result](assets/incident-huntington.png)
 
