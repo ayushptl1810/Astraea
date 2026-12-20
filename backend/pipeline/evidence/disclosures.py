@@ -76,7 +76,7 @@ UNSEEN_RELEASE_MIN_H = 6.0  # below this the observed oil spans essentially the 
 def replay_disclosures(hindcast: dict) -> list[Disclosure]:
     """What the source -> SAR replay imposes, and which release period SAR cannot confirm."""
 
-    if hindcast.get("source") is None:
+    if "source" in hindcast and hindcast["source"] is None:  # forward-only replay: explicit null, not just absent
         return [
             Disclosure(
                 severity="caveat",
