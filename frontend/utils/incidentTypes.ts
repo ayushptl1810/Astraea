@@ -119,6 +119,7 @@ export type IncidentScene = {
   context: string;
   limitation: string;
   motionDisclosure: string;
+  realAis?: boolean;
   finding?: {
     headline: string;
     cardLabel: string;

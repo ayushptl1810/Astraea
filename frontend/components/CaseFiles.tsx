@@ -159,7 +159,7 @@ export function CaseFiles() {
                 <label htmlFor="case-file-scene">CHOOSE A CASE</label>
                 <select id="case-file-scene" className="scene-selector" value={selectedId} onChange={(event) => setSelectedId(event.target.value)}>
                   {cases.map((candidate, index) => (
-                    <option key={candidate.id} value={candidate.id}>{String(index + 1).padStart(2, "0")} / {candidate.name}</option>
+                    <option key={candidate.id} value={candidate.id}>{String(index + 1).padStart(2, "0")} / {candidate.name}{candidate.realAis ? " · REAL CASE, real AIS" : ""}</option>
                   ))}
                 </select>
               </div>

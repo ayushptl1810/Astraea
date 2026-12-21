@@ -214,7 +214,7 @@ export function IncidentWorkbench() {
           <div className="scene-selector-wrap scene-selector-wrap--card">
             <label htmlFor="incident-scene">CHOOSE A DOCUMENTED SCENE</label>
             <select id="incident-scene" className="scene-selector" value={scene.id} onChange={(event) => { setSceneId(event.target.value); setHours(0); setIsPlaying(false); }}>
-              {scenes.map((candidate, index) => <option key={candidate.id} value={candidate.id}>{String(index + 1).padStart(2, "0")} / {candidate.name}</option>)}
+              {scenes.map((candidate, index) => <option key={candidate.id} value={candidate.id}>{String(index + 1).padStart(2, "0")} / {candidate.name}{candidate.realAis ? " · REAL CASE, real AIS" : ""}</option>)}
             </select>
             {scene.pipeline && <a className="candidate-case-link" href={`/case-files?case=${scene.id}`}>OPEN FULL CASE FILE →</a>}
             <small>BACKEND / {scene.backend.mode.toUpperCase()} · {scene.aisEvidenceLabel}</small>

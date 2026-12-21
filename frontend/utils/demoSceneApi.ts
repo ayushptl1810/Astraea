@@ -2,7 +2,7 @@ import type { IncidentScene } from "@/utils/incidentTypes";
 
 const DEFAULT_BACKEND_URL = "http://localhost:8000";
 
-export const DEFAULT_DEMO_SCENE_ID = "ULYSSE-CSL-VIRGINIA-2018-10-07";
+export const DEFAULT_DEMO_SCENE_ID = "HUNTINGTON-BEACH-2021-10-03";
 
 export function backendUrl() {
   return (process.env.NEXT_PUBLIC_BACKEND_URL ?? DEFAULT_BACKEND_URL).replace(/\/$/, "");

@@ -1,5 +1,5 @@
 # Evidence Packet — 20211003T014952_33.621_-117.981
-*Generated 2026-12-20T18:15:51.041812+00:00*
+*Generated 2026-12-21T16:44:04.397078+00:00*
 
 > Investigative evidence packet, not proof of liability.
 
@@ -3810,8 +3810,8 @@
 
 ## Forecast (Stage 3)
 - Mode: reanalysis-backtest
-- +24h: spread 24.499973865408997 km², beached 0.0
-- +48h: spread 37.999960631859494 km², beached 0.0
+- +24h: spread 19.499978069216578 km², beached 0.0
+- +48h: spread 25.499985069083927 km², beached 0.0
 
 ## Response priority
 - Priority: high
@@ -3854,5 +3854,5 @@ Maximum number queued requests for this dataset has been reached. Please configu
 - attribution.json (4951710 bytes): sha256 03eba9f58931ab7871a392ca2a2f853d96226865aca154ad9f9eefc847a991ae
 
 ## Certification
-- Document ID: 20211003T014952_33.621_-117.981-2026-12-20T18:15:51.041812+00:00
+- Document ID: 20211003T014952_33.621_-117.981-2026-12-21T16:44:04.397078+00:00
 - This packet was compiled automatically from the pipeline artifacts listed under Chain of custody. It is an investigative aid, not a certified survey or a legal determination of liability.
