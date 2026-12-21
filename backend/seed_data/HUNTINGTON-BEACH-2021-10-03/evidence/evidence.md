@@ -1,5 +1,5 @@
 # Evidence Packet — 20211003T014952_33.621_-117.981
-*Generated 2026-12-21T16:44:04.397078+00:00*
+*Generated 2026-12-21T17:17:16.761346+00:00*
 
 > Investigative evidence packet, not proof of liability.
 
@@ -3828,8 +3828,8 @@
 - natural_attenuation: not recommended (ITOPF TIP 2 (weathering) (too slow to rely on for short-term response))
 
 ## Source-to-SAR replay
-- Method: forward from SAR slick only (OpenDrift, Stage 3 drift); release point unpublished, so no backtrack
-- Source event 0.0 h before the SAR pass; oil visible on SAR from 0 h
+- Method: backtrack from the SAR slick (advection only) and forward drift (OpenDrift, Stage 3 metocean); release point unpublished, so no bridge to a source
+- Source event 26.0 h before the SAR pass; oil visible on SAR from -26 h
 - Reconnection to the source: median correction None km, 0% of particles within 5 km on drift alone
 
 ## Uncertainty
@@ -3844,7 +3844,7 @@ Maximum number queued requests for this dataset has been reached. Please configu
 - [info/ais_gap] MMSI 367468470: AIS silent 2021-10-02T16:19:06+00:00 to 2021-10-03T01:42:21+00:00; track interpolated as a straight line.
 - [caveat/response_data_gap] Response data unavailable — coordinating_authority: slick is outside Indian waters, no ICG region applies
 - [caveat/detector_method] Slick outlines come from rule-based SAR dark-spot detection (at least 4 dB of backscatter damping with a sharp boundary, not touching land or swath edges), not from a trained classifier. Natural films and sharp low-wind areas can still pass; faint sheens damping less than ~3 dB are not detected.
-- [caveat/forward_replay_only] Forward replay only: the release point is not published, so the oil is not traced back to a source. Particles are seeded in the detected slick and drifted under the forecast's metocean.
+- [caveat/unbridged_replay] The release point is not published, so the oil is not traced to a source. Particles seeded in the detected slick are backtracked (advection only) before the SAR pass and drifted forward after it, under CMEMS/ERA5; the backtrack shows where this oil came from, not who released it.
 
 ## Scope
 - Investigative evidence packet, not proof of liability.
@@ -3854,5 +3854,5 @@ Maximum number queued requests for this dataset has been reached. Please configu
 - attribution.json (4951710 bytes): sha256 03eba9f58931ab7871a392ca2a2f853d96226865aca154ad9f9eefc847a991ae
 
 ## Certification
-- Document ID: 20211003T014952_33.621_-117.981-2026-12-21T16:44:04.397078+00:00
+- Document ID: 20211003T014952_33.621_-117.981-2026-12-21T17:17:16.761346+00:00
 - This packet was compiled automatically from the pipeline artifacts listed under Chain of custody. It is an investigative aid, not a certified survey or a legal determination of liability.

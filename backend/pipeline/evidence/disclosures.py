@@ -80,10 +80,11 @@ def replay_disclosures(hindcast: dict) -> list[Disclosure]:
         return [
             Disclosure(
                 severity="caveat",
-                category="forward_replay_only",
+                category="unbridged_replay",
                 message=(
-                    "Forward replay only: the release point is not published, so the oil is not traced back to a "
-                    "source. Particles are seeded in the detected slick and drifted under the forecast's metocean."
+                    "The release point is not published, so the oil is not traced to a source. Particles seeded in the "
+                    "detected slick are backtracked (advection only) before the SAR pass and drifted forward after it, "
+                    "under CMEMS/ERA5; the backtrack shows where this oil came from, not who released it."
                 ),
             )
         ]

@@ -276,7 +276,7 @@ _SCENES = [
             "releaseLabel": "PIPELINE LEAK (APPROX. POSITION)",
             "story": "The leak alarm sounded about 27H before this SAR pass. The cause was a displaced pipeline, so no vessel is traced to the release; the slick position stands in for the break.",
         },
-        "motionDisclosure": "Forward replay only: the pipeline break location is not published as a point, so the slick position stands in for it.",
+        "motionDisclosure": "The pipeline break location is not published as a point, so the oil is backtracked from the slick but not traced to a source.",
         "vessels": [_hb_rotterdam, _hb_top, _hb_makai],
         "selectedVesselData": _hb_rotterdam,
         "backend": {
@@ -404,7 +404,7 @@ def _scene_with_status(scene: dict, store=None) -> dict:
                     if pipeline["hindcast"] and pipeline["hindcast"]["reconnection"] else ""
                 )
                 + (
-                    "Oil particles seeded in the detected slick and drifted forward (no backtrack: release point unpublished). "
+                    "Oil particles seeded in the detected slick, backtracked before the SAR pass and drifted forward after it (release point unpublished, so no source is traced). "
                     if pipeline["hindcast"] and not pipeline["hindcast"]["reconnection"] else ""
                 )
                 + "After SAR: Stage 3 forecast, 500 m cells holding 50% (solid) and 90% (faint) of particles."

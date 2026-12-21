@@ -99,4 +99,4 @@ def test_forward_only_replay_does_not_claim_a_bridged_source():
     from backend.pipeline.evidence.disclosures import replay_disclosures
 
     items = replay_disclosures({"source": None, "reconnection": None, "leadHours": 0.0, "observedFromHours": 0})
-    assert [item.category for item in items] == ["forward_replay_only"]
+    assert [item.category for item in items] == ["unbridged_replay"]

@@ -360,7 +360,7 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
     true,
   );
   const traceMode = scene.aisRecords > 0 ? "AIS" : "VALIDATION";
-  const selectedMarkerLabel = scene.aisRecords > 0 ? "AIS TRACK" : "SOURCE ID";
+  const selectedMarkerLabel = scene.finding ? "BACKTRACKED OIL" : scene.aisRecords > 0 ? "AIS TRACK" : "SOURCE ID";
 
   useEffect(() => {
     initialHoursRef.current = hours;
@@ -459,7 +459,8 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
       // --- forecast contours (pipeline scenes only) ---
       map.addSource("forecast", {
         type: "geojson",
-        data: isPipeline ?
+        // a drifting particle cloud replaces the 500 m cells where the scene has one and no source is traced
+        data: isPipeline && !(scene.finding && scene.pipeline?.hindcast) ?
           {
             type: "FeatureCollection",
             features: scene.pipeline!.forecast.flatMap((horizon) => [
@@ -817,12 +818,12 @@ export function IncidentMap({ hours, layers, scene }: IncidentMapProps) {
         </span>
         {scene.pipeline?.hindcast && (
           <span>
-            <i className="legend-swatch legend-swatch--spill" /> Oil particles / source → SAR → forecast
+            <i className="legend-swatch legend-swatch--spill" /> Oil particles / {scene.finding ? "backtracked → SAR → forecast" : "source → SAR → forecast"}
           </span>
         )}
-        <span>
+        {!(scene.finding && scene.pipeline?.hindcast) && <span>
           <i className="legend-swatch legend-swatch--oil" /> {scene.pipeline ? "Forecast 50% / 90% particle cells / Stage 3" : scene.slickPath.length > 1 ? "Oil footprint / forward" : "Documented oil footprint"}
-        </span>
+        </span>}
         {!scene.finding && (
           <>
             <span>
