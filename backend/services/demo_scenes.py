@@ -274,7 +274,7 @@ _SCENES = [
             "cardMeta": "no-vessel hypothesis 80% · best vessel 3%",
             "cardFoot": "Rotterdam Express (boarded by USCG) ranks 169th",
             "releaseLabel": "PIPELINE LEAK (APPROX. POSITION)",
-            "story": "The leak alarm sounded about 27H before this SAR pass. The cause was a displaced pipeline, so no vessel is traced to the release; the slick position stands in for the break.",
+            "story": "The leak alarm sounded about 27H before this SAR pass. The NTSB traced the rupture to anchor strikes on the pipeline by the container ships MSC Danit and Beijing in a January 2021 storm; the damaged line cracked slowly and burst about nine months later. No vessel was at the break in October, so none is traced to the release; the slick position stands in for it.",
         },
         "motionDisclosure": "The pipeline break location is not published as a point, so the oil is backtracked from the slick but not traced to a source.",
         "vessels": [_hb_rotterdam, _hb_top, _hb_makai],

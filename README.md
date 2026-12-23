@@ -30,7 +30,7 @@ Frontend: Next.js and MapLibre, with an incident workbench, case files and a pri
 
 ### Huntington Beach, with real AIS
 
-This is the one case that runs on real traffic data. A subsea pipeline displaced by earlier anchor strikes began leaking around 4:10 p.m. PDT on 1 Oct 2021. The Coast Guard later boarded MSC Danit, Beijing and Rotterdam Express.
+This is the one case that runs on real traffic data. A subsea pipeline began leaking around 4:10 p.m. PDT on 1 Oct 2021. The NTSB later traced the rupture to anchor strikes on the line by the container ships MSC Danit and Beijing during a January 2021 storm; the damaged pipe developed progressive cracks and burst about nine months later. The Coast Guard boarded MSC Danit, Beijing and Rotterdam Express during the investigation.
 
 - **Detection:** one slick (0.33 km²) at the spill site. 59 other candidates are rejected, 29 of them as harbour lookalikes by an OpenStreetMap breakwater/pier filter and a land-shelter rule (before those filters two harbour blobs were also reported).
 - **Attribution:** the correct answer is "no listed vessel", since the cause was a pipeline, and the system now reaches it: the no-vessel hypothesis gets 80% and the best vessel 3%. The slick is tiny and traffic dense, so a vessel fits a displaced copy of the slick at 0.91 by chance; the null is scored against that chance fit, so a good fit alone is weak evidence. MSC Danit and Beijing are not in the AIS window (their anchor strikes were months earlier). Rotterdam Express was at anchor 13 km west of the slick and ranks 169th of 947. Sea state at detection (wind 4.7 m/s from ERA5, waves 0.86 m from CMEMS) feeds the response tactics.
